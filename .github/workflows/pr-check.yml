@@ -25,6 +25,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Unit tests
+        run: npm test
+
       - name: Copy data file
         run: cp web.json public/web.json
 
@@ -33,3 +36,12 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Check 404.html app shell
+        run: |
+          test -s dist/404.html
+          grep -q '<meta name="robots" content="noindex">' dist/404.html
+          grep -q '__INITIAL_STATE__' dist/404.html
+          grep -q '<header' dist/404.html
+          ! grep -q 'rel="canonical"' dist/404.html
+          ! grep -q 'og:url' dist/404.html
