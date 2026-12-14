@@ -66,14 +66,22 @@
         @select-topic="onSelectTopic"
       />
 
-      <!-- Loading state -->
-      <div
-        v-else-if="loading"
-        class="flex items-center justify-center py-24 text-gray-500"
-      >
-        <IconLoader class="w-8 h-8 animate-spin mr-3" />
-        Loading passages…
-      </div>
+      <!-- Loading state: prerendered shell content (build-generated, escaped), else a spinner -->
+      <template v-else-if="loading">
+        <!-- eslint-disable vue/no-v-html -->
+        <div
+          v-if="shellHtml"
+          v-html="shellHtml"
+        />
+        <!-- eslint-enable vue/no-v-html -->
+        <div
+          v-else
+          class="flex items-center justify-center py-24 text-gray-500"
+        >
+          <IconLoader class="w-8 h-8 animate-spin mr-3" />
+          Loading passages…
+        </div>
+      </template>
 
       <!-- Error state -->
       <div
@@ -186,6 +194,13 @@ const topicsError = ref(null)
 // plain `vite dev`).
 const initialWebData = inject('initialWebData', null)
 const initialTopicsData = inject('initialTopicsData', null)
+// Prerendered content belongs to the URL it was served for; drop it once the
+// user navigates elsewhere so it never shows under a different URL.
+const shellHtml = ref(inject('shellHtml', ''))
+const shellPath = typeof window !== 'undefined' ? window.location.pathname : ''
+function dropShellIfMoved() {
+  if (shellHtml.value && window.location.pathname !== shellPath) shellHtml.value = ''
+}
 const loading = ref(!initialWebData)
 const loadingTopics = ref(!initialTopicsData)
 if (initialWebData) {
@@ -276,6 +291,7 @@ function updateURL() {
 
   if (currentPage.value === 'about' || currentPage.value === 'themes') {
     window.history.pushState({}, '', `/${currentPage.value}`)
+    dropShellIfMoved()
     return
   }
 
@@ -288,6 +304,7 @@ function updateURL() {
         : chapterPath(slug, filterChapter.value)
     }
     window.history.pushState({}, '', path)
+    dropShellIfMoved()
     return
   }
 
@@ -295,6 +312,7 @@ function updateURL() {
   if (searchQuery.value) params.set('q', searchQuery.value)
   const qs = params.toString()
   window.history.pushState({}, '', qs ? `/?${qs}` : '/')
+  dropShellIfMoved()
 }
 
 // Sync filter-bar changes to URL immediately (they are instant UI selections).
@@ -456,6 +474,7 @@ function navigateTo(page) {
 // ── Lifecycle ───────────────────────────────────────────────────────────────
 
 function onPopState() {
+  dropShellIfMoved()
   routeSync.sync()
 }
 

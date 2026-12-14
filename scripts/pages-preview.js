@@ -6,8 +6,8 @@
 //   4. /dir/ → dir/index.html  → 200
 //   5. anything else           → 404.html with status 404
 import { createServer } from 'node:http'
-import { statSync, readFileSync } from 'node:fs'
-import { extname, resolve, sep } from 'node:path'
+import { statSync, readFileSync, readdirSync } from 'node:fs'
+import { extname, relative, resolve, sep } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const TYPES = {
@@ -21,17 +21,31 @@ const TYPES = {
   '.txt': 'text/plain; charset=utf-8',
 }
 
-function isFile(p) {
+// GitHub Pages is case-sensitive; macOS and Windows filesystems usually are not.
+function exactCase(root, p) {
+  let dir = root
+  for (const part of relative(root, p).split(sep).filter(Boolean)) {
+    try {
+      if (!readdirSync(dir).includes(part)) return false
+    } catch {
+      return false
+    }
+    dir = resolve(dir, part)
+  }
+  return true
+}
+
+function isFile(root, p) {
   try {
-    return statSync(p).isFile()
+    return statSync(p).isFile() && exactCase(root, p)
   } catch {
     return false
   }
 }
 
-function isDir(p) {
+function isDir(root, p) {
   try {
-    return statSync(p).isDirectory()
+    return statSync(p).isDirectory() && exactCase(root, p)
   } catch {
     return false
   }
@@ -59,10 +73,10 @@ export function resolveRequest(root, reqUrl) {
   if (target !== root && !target.startsWith(root + sep)) return notFound
 
   const slash = pathname.endsWith('/')
-  if (!slash && isFile(target)) return { status: 200, file: target }
-  if (!slash && isFile(target + '.html')) return { status: 200, file: target + '.html' }
-  if (!slash && isDir(target)) return { status: 301, location: `${url.pathname}/${url.search}` }
-  if (slash && isFile(resolve(target, 'index.html'))) return { status: 200, file: resolve(target, 'index.html') }
+  if (!slash && isFile(root, target)) return { status: 200, file: target }
+  if (!slash && isFile(root, target + '.html')) return { status: 200, file: target + '.html' }
+  if (!slash && isDir(root, target)) return { status: 301, location: `${url.pathname}/${url.search}` }
+  if (slash && isFile(root, resolve(target, 'index.html'))) return { status: 200, file: resolve(target, 'index.html') }
   return notFound
 }
 

@@ -52,3 +52,10 @@ test('traversal is rejected', () => {
 test('malformed encoding is a 404', () => {
   assert.equal(resolveRequest(root, '/%E0%A4%A').status, 404)
 })
+
+test('paths are case-sensitive like GitHub Pages', () => {
+  assert.equal(resolveRequest(root, '/A').status, 404)
+  assert.equal(resolveRequest(root, '/a/B').status, 404)
+  assert.equal(resolveRequest(root, '/WEB.json').status, 404)
+  assert.equal(resolveRequest(root, '/a/b').status, 200)
+})
