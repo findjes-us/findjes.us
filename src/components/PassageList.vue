@@ -55,6 +55,7 @@ import { computed } from 'vue'
 import { IconMoodSad } from '@tabler/icons-vue'
 import { renderJesusText } from '../utils/renderJesusText.js'
 import { bookToSlug } from '../utils/bookToSlug.js'
+import { versePath } from '../utils/routePaths.js'
 
 const props = defineProps({
   passages: { type: Array, default: () => [] },
@@ -63,7 +64,7 @@ const props = defineProps({
 const emit = defineEmits(['show-tips', 'navigate-to-verse'])
 
 function verseHref(book, chapter, verse) {
-  return `/${bookToSlug(book)}/${chapter}/${verse}`
+  return versePath(bookToSlug(book), chapter, verse)
 }
 
 function renderText(text) {

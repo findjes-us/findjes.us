@@ -51,9 +51,24 @@
 
     <!-- Main content -->
     <main class="max-w-6xl mx-auto px-4 py-6">
+      <!-- Pages that render without waiting for web.json -->
+      <NotFound
+        v-if="currentPage === 'notFound'"
+        :path="notFoundPath"
+        @go-home="navigateTo('home')"
+      />
+      <AboutPage v-else-if="currentPage === 'about'" />
+      <ThemesPage
+        v-else-if="currentPage === 'themes'"
+        :topics="topicsData"
+        :loading="loadingTopics"
+        :error="topicsError"
+        @select-topic="onSelectTopic"
+      />
+
       <!-- Loading state -->
       <div
-        v-if="loading"
+        v-else-if="loading"
         class="flex items-center justify-center py-24 text-gray-500"
       >
         <IconLoader class="w-8 h-8 animate-spin mr-3" />
@@ -68,16 +83,6 @@
         <IconAlertCircle class="w-8 h-8 mx-auto mb-2" />
         <p>{{ error }}</p>
       </div>
-
-      <!-- About page -->
-      <AboutPage v-else-if="currentPage === 'about'" />
-      <ThemesPage
-        v-else-if="currentPage === 'themes'"
-        :topics="topicsData"
-        :loading="loadingTopics"
-        :error="topicsError"
-        @select-topic="onSelectTopic"
-      />
 
       <!-- Home page -->
       <template v-else>
@@ -151,17 +156,21 @@ import { ref, computed, watch, inject, onMounted, onUnmounted, nextTick } from '
 import { IconBook, IconInfoCircle, IconLoader, IconAlertCircle, IconStar } from '@tabler/icons-vue'
 import { usePassages } from './composables/usePassages.js'
 import { parsePassageRange } from './utils/parsePassageRange.js'
-import { bookToSlug, slugToBook } from './utils/bookToSlug.js'
+import { bookToSlug } from './utils/bookToSlug.js'
+import { bookPath, chapterPath, versePath } from './utils/routePaths.js'
+import { createRouteSync } from './composables/useRouteSync.js'
 import SearchBar from './components/SearchBar.vue'
 import FilterBar from './components/FilterBar.vue'
 import PassageList from './components/PassageList.vue'
 import AboutPage from './components/AboutPage.vue'
 import ThemesPage from './components/ThemesPage.vue'
+import NotFound from './components/NotFound.vue'
 import SearchTipsModal from './components/SearchTipsModal.vue'
 import TranslateButton from './components/TranslateButton.vue'
 import BibleGatewayCard from './components/BibleGatewayCard.vue'
 
 const currentPage = ref('home')
+const notFoundPath = ref('')
 const showTips = ref(false)
 const error = ref(null)
 const redLetter = ref(false)
@@ -215,33 +224,68 @@ const displayPassages = computed(() => {
 
 // ── URL sync ────────────────────────────────────────────────────────────────
 
-// Guard to prevent update loops when syncing state from the URL.
-let syncing = false
+function clearState() {
+  searchQuery.value = ''
+  selectedTopic.value = ''
+  filterBook.value = ''
+  filterChapter.value = ''
+  filterVerse.value = ''
+}
 
-// Holds a pending { slug, chapter, verse } parsed from the URL path when
-// books have not yet loaded (client-side fetch path).
-let pendingBookSlug = null
+function applyRoute(result) {
+  clearState()
+  if (result.type === 'notFound') {
+    notFoundPath.value = result.path
+    currentPage.value = 'notFound'
+    return
+  }
+  // 'pending': a real reference while web.json is loading. The loading (or
+  // error) branch renders until onDataReady() re-resolves the URL.
+  if (result.type === 'pending') {
+    currentPage.value = 'home'
+    return
+  }
+  if (result.page === 'about' || result.page === 'themes') {
+    currentPage.value = result.page
+    return
+  }
+  currentPage.value = 'home'
+  if (result.page === 'search') {
+    searchQuery.value = result.q
+  } else if (result.page === 'passage') {
+    filterBook.value = result.book
+    filterChapter.value = result.chapter
+    filterVerse.value = result.verse
+  }
+}
+
+const routeSync = createRouteSync({
+  getLocation: () => window.location,
+  replaceState: (url) => window.history.replaceState({}, '', url),
+  // null (not the initial {}) while loading or after a failed load, so real
+  // references stay pending instead of being redirected to '/'.
+  getData: () => (loading.value || error.value ? null : rawData.value),
+  apply: applyRoute,
+  nextTick,
+  getPage: () => currentPage.value,
+  onError: (msg) => console.warn(msg),
+})
 
 function updateURL() {
-  if (syncing) return
+  if (!routeSync.canPushURL()) return
 
-  if (currentPage.value === 'about') {
-    window.history.pushState({}, '', '/about')
-    return
-  }
-  if (currentPage.value === 'themes') {
-    window.history.pushState({}, '', '/themes')
+  if (currentPage.value === 'about' || currentPage.value === 'themes') {
+    window.history.pushState({}, '', `/${currentPage.value}`)
     return
   }
 
-  // Use path-based URLs for book/chapter/verse filter navigation.
-  if (filterBook.value && !searchQuery.value && !selectedTopic.value && currentPage.value !== 'about' && currentPage.value !== 'themes') {
-    let path = '/' + bookToSlug(filterBook.value)
+  if (filterBook.value && !searchQuery.value && !selectedTopic.value) {
+    const slug = bookToSlug(filterBook.value)
+    let path = bookPath(slug)
     if (filterChapter.value) {
-      path += '/' + filterChapter.value
-      if (filterVerse.value) {
-        path += '/' + filterVerse.value
-      }
+      path = filterVerse.value
+        ? versePath(slug, filterChapter.value, filterVerse.value)
+        : chapterPath(slug, filterChapter.value)
     }
     window.history.pushState({}, '', path)
     return
@@ -249,114 +293,9 @@ function updateURL() {
 
   const params = new URLSearchParams()
   if (searchQuery.value) params.set('q', searchQuery.value)
-  if (currentPage.value === 'about') params.set('page', 'about')
-  if (currentPage.value === 'themes') params.set('page', 'themes')
   const qs = params.toString()
   window.history.pushState({}, '', qs ? `/?${qs}` : '/')
 }
-
-function syncStateFromURL() {
-  syncing = true
-  const params = new URLSearchParams(window.location.search)
-  const segments = window.location.pathname.split('/').filter(Boolean)
-  const pagePath = segments.length === 1 ? segments[0] : ''
-
-  if (pagePath === 'about' || pagePath === 'themes') {
-    searchQuery.value = ''
-    selectedTopic.value = ''
-    filterBook.value = ''
-    filterChapter.value = ''
-    filterVerse.value = ''
-    currentPage.value = pagePath
-    if (params.has('topic')) {
-      const normalized = new URLSearchParams(params)
-      normalized.delete('topic')
-      const qs = normalized.toString()
-      window.history.replaceState({}, '', qs ? `/${pagePath}?${qs}` : `/${pagePath}`)
-    }
-    nextTick(() => { syncing = false })
-    return
-  }
-
-  const legacyPage = params.get('page')
-  if (segments.length === 0 && (legacyPage === 'about' || legacyPage === 'themes')) {
-    searchQuery.value = ''
-    selectedTopic.value = ''
-    filterBook.value = ''
-    filterChapter.value = ''
-    filterVerse.value = ''
-    currentPage.value = legacyPage
-    window.history.replaceState({}, '', `/${legacyPage}`)
-    nextTick(() => { syncing = false })
-    return
-  }
-
-  // Path-based book/chapter/verse route: /{book}[/{chapter}[/{verse}]]
-  // Only treat as a book path when there are no recognised query params.
-  if (segments.length > 0 && !params.has('q') && !params.has('page')) {
-    const bookSlug = segments[0]
-    const matchedBook = slugToBook(bookSlug, books.value)
-    if (matchedBook) {
-      // Books are already loaded — resolve immediately.
-      selectedTopic.value = ''
-      filterBook.value = matchedBook
-      filterChapter.value = segments[1] ?? ''
-      filterVerse.value = segments[2] ?? ''
-      searchQuery.value = ''
-      currentPage.value = 'home'
-      nextTick(() => { syncing = false })
-      return
-    }
-    if (books.value.length > 0) {
-      // Books loaded but slug is invalid — redirect to home.
-      window.history.replaceState({}, '', '/')
-    } else {
-      // Books not yet loaded — stash the slug for deferred resolution.
-      pendingBookSlug = { slug: bookSlug, chapter: segments[1] ?? '', verse: segments[2] ?? '' }
-    }
-  }
-
-  // Fall back to query-string state.
-  const query = params.get('q')
-  const legacyTopic = params.get('topic')
-  searchQuery.value = query ?? legacyTopic ?? ''
-  selectedTopic.value = ''
-  filterBook.value = ''
-  filterChapter.value = ''
-  filterVerse.value = ''
-  const page = params.get('page')
-  currentPage.value = page === 'about' || page === 'themes' ? page : 'home'
-  if (legacyTopic && currentPage.value === 'home') {
-    const normalized = new URLSearchParams(params)
-    if (!query) normalized.set('q', legacyTopic)
-    normalized.delete('topic')
-    const qs = normalized.toString()
-    window.history.replaceState({}, '', qs ? `/?${qs}` : '/')
-  }
-  // Allow watchers triggered by the above assignments to fire before we clear
-  // the guard, so they don't call updateURL while we're loading from the URL.
-  nextTick(() => { syncing = false })
-}
-
-// Once the book list is populated (async data load), resolve any pending slug
-// that was parsed from the URL before the data arrived.
-const stopPendingSlugWatch = watch(books, (newBooks) => {
-  if (newBooks.length > 0 && pendingBookSlug) {
-    const matchedBook = slugToBook(pendingBookSlug.slug, newBooks)
-    if (matchedBook) {
-      syncing = true
-      filterBook.value = matchedBook
-      filterChapter.value = pendingBookSlug.chapter
-      filterVerse.value = pendingBookSlug.verse
-      nextTick(() => { syncing = false })
-    } else {
-      // Invalid slug — redirect to home.
-      window.history.replaceState({}, '', '/')
-    }
-    pendingBookSlug = null
-    stopPendingSlugWatch()
-  }
-})
 
 // Sync filter-bar changes to URL immediately (they are instant UI selections).
 watch([filterBook, filterChapter, filterVerse, selectedTopic], () => {
@@ -373,6 +312,7 @@ watch([filterBook, filterChapter, filterVerse, selectedTopic], () => {
 const DEFAULT_TITLE = 'FindJes.us – Words and Works of Jesus'
 
 const pageTitle = computed(() => {
+  if (currentPage.value === 'notFound') return 'Page not found – FindJes.us'
   if (currentPage.value === 'about') return DEFAULT_TITLE
   if (currentPage.value === 'themes') return 'Top Themes on FindJes.us'
 
@@ -440,6 +380,7 @@ const bibleGatewayRef = computed(() => {
 // ── Handlers ────────────────────────────────────────────────────────────────
 
 function onSearch(query) {
+  currentPage.value = 'home'
   const trimmed = query.trim()
 
   // If the query is an exact book name, navigate to the book path.
@@ -481,6 +422,7 @@ function onSearch(query) {
 }
 
 function onNavigateToVerse({ book, chapter, verse }) {
+  currentPage.value = 'home'
   searchQuery.value = ''
   selectedTopic.value = ''
   filterBook.value = book
@@ -514,12 +456,18 @@ function navigateTo(page) {
 // ── Lifecycle ───────────────────────────────────────────────────────────────
 
 function onPopState() {
-  syncStateFromURL()
+  routeSync.sync()
 }
+
+// Re-resolve a URL that was pending on web.json, but only after a successful
+// load: `error` is set before `loading` flips to false.
+watch(loading, (isLoading) => {
+  if (!isLoading && !error.value) routeSync.onDataReady()
+})
 
 onMounted(async () => {
   window.addEventListener('popstate', onPopState)
-  syncStateFromURL()
+  routeSync.sync()
 
   // Skip fetch when both datasets were already provided via SSR initialState.
   if (!loading.value && !loadingTopics.value) return
