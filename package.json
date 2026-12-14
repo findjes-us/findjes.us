@@ -13,6 +13,7 @@
     "test:e2e": "playwright test",
     "canon:build": "node scripts/build-bible-canon.js",
     "preview": "vite preview",
+    "verify:dist": "node scripts/verify-dist-routes.js",
     "preview:pages": "node scripts/pages-preview.js",
     "lint": "eslint . --ext .vue,.js",
     "lint:fix": "eslint . --ext .vue,.js --fix",

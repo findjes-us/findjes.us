@@ -9,7 +9,10 @@ const pathOf = (page) => {
 }
 
 test('direct verse load renders the verse @prod', async ({ page }) => {
-  await page.goto('/matthew/3/1')
+  const response = await page.goto('/matthew/3/1')
+  expect(response.status()).toBe(200)
+  await expect(page.locator('meta[property="og:description"]'))
+    .toHaveAttribute('content', /^Matthew 3:1 \(WEB\):/)
   await expect(page.locator('main')).toContainText(MATTHEW_3_1)
   await expect(page.locator('#filter-book')).toHaveValue('Matthew')
   await expect(page.locator('#filter-chapter')).toHaveValue('3')
@@ -98,7 +101,26 @@ test('malformed paths show the friendly 404 view @prod', async ({ page }) => {
   }
 })
 
-test('404 view and About render without waiting for a slow web.json', async ({ page }) => {
+test('404 view, About and shells render without waiting for a slow web.json', async ({ page }) => {
+  let release
+  const gate = new Promise((r) => { release = r })
+  await page.route('**/web.json', async (route) => {
+    await gate
+    await route.continue().catch(() => {})
+  })
+
+  await page.goto('/matthew/3/1', { waitUntil: 'commit' })
+  await expect(page.locator('[data-shell]')).toContainText(MATTHEW_3_1)
+  const headerBefore = await page.locator('header').boundingBox()
+  await page.waitForFunction(() => document.querySelector('#app')?.__vue_app__)
+  await expect(page.locator('[data-shell]')).toContainText(MATTHEW_3_1)
+  await expect(page.getByText('Loading passages')).toHaveCount(0)
+  expect(await page.locator('header').boundingBox()).toEqual(headerBefore)
+  release()
+  await expect(page.locator('#filter-verse')).toHaveValue('1')
+  expect(await page.locator('header').boundingBox()).toEqual(headerBefore)
+  await page.unrouteAll({ behavior: 'ignoreErrors' })
+
   await page.route('**/web.json', (route) => setTimeout(() => route.continue().catch(() => {}), 4000))
   await page.goto('/foo')
   await expect(page.getByRole('heading', { name: NOT_FOUND_HEADING })).toBeVisible({ timeout: 1000 })
@@ -110,6 +132,9 @@ test('404 view and About render without waiting for a slow web.json', async ({ p
 
 test('404 view and About render when web.json fails to load', async ({ page }) => {
   await page.route('**/web.json', (route) => route.abort())
+  await page.goto('/matthew/3/1')
+  await expect(page.locator('main .text-red-600')).toBeVisible()
+  await expect(page).toHaveURL(/\/matthew\/3\/1$/)
   await page.goto('/foo')
   await expect(page.getByRole('heading', { name: NOT_FOUND_HEADING })).toBeVisible()
   await page.goto('/about')
@@ -126,10 +151,10 @@ test('Go to homepage returns home, and Back returns to the 404 view @prod', asyn
   await expect(page.getByRole('heading', { name: NOT_FOUND_HEADING })).toBeVisible()
 })
 
-test('/about and /themes render when opened directly', async ({ page }) => {
-  await page.goto('/about')
+test('/about and /themes render when opened directly @prod', async ({ page }) => {
+  expect((await page.goto('/about')).status()).toBe(200)
   await expect(page.getByRole('heading', { name: 'About FindJes.us' })).toBeVisible()
-  await page.goto('/themes')
+  expect((await page.goto('/themes')).status()).toBe(200)
   await expect(page.getByRole('heading', { name: 'Top Themes' })).toBeVisible()
 })
 
@@ -139,4 +164,46 @@ test('clicking a verse link updates the URL and survives reload', async ({ page 
   await expect.poll(() => pathOf(page)).toBe(paths.verse('matthew', 3, 1))
   await page.reload()
   await expect(page.locator('#filter-verse')).toHaveValue('1')
+})
+
+test('canonical book and chapter URLs return 200 without redirects @prod', async ({ page }) => {
+  for (const path of [paths.book('matthew'), paths.chapter('matthew', 3)]) {
+    const response = await page.goto(path)
+    expect(response.status(), path).toBe(200)
+    expect(response.request().redirectedFrom(), path).toBeNull()
+    expect(pathOf(page)).toBe(path)
+  }
+})
+
+test('shell content and header are visible without JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false })
+  const page = await context.newPage()
+  await page.goto('/matthew/3/1')
+  await expect(page.locator('[data-shell] h2')).toHaveText('Matthew 3:1')
+  await expect(page.locator('[data-shell]')).toContainText(MATTHEW_3_1)
+  await expect(page.locator('header')).toBeVisible()
+  await context.close()
+})
+
+test('.html and index.html forms canonicalize', async ({ page }) => {
+  await page.goto('/matthew/3/1.html')
+  await expect.poll(() => pathOf(page)).toBe('/matthew/3/1')
+  await page.goto('/index.html')
+  await expect.poll(() => pathOf(page)).toBe('/')
+})
+
+test('shell content is not shown under another URL while web.json loads', async ({ page }) => {
+  await page.route('**/web.json', () => {})
+  await page.goto(paths.chapter('matthew', 3))
+  await page.waitForFunction(() => document.querySelector('#app')?.__vue_app__)
+  await expect(page.locator('[data-shell]')).toBeVisible()
+  await page.locator('header nav a[href="/themes"]').click()
+  await page.locator('header nav a[href="/"]').click()
+  await expect.poll(() => pathOf(page)).toBe('/')
+  await expect(page.locator('[data-shell]')).toHaveCount(0)
+  await expect(page.getByText('Loading passages')).toBeVisible()
+  await page.goBack()
+  await page.goBack()
+  await expect.poll(() => pathOf(page)).toBe(paths.chapter('matthew', 3))
+  await expect(page.locator('[data-shell]')).toHaveCount(0)
 })

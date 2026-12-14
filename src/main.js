@@ -16,4 +16,9 @@ export const createApp = ViteSSG(App, async ({ app, isClient, initialState }) =>
   // initialState from window.__INITIAL_STATE__ so no second fetch is needed.
   app.provide('initialWebData', initialState.webData ?? null)
   app.provide('initialTopicsData', initialState.topicsData ?? null)
+  // Prerendered route shells (dist/<route>.html) carry escaped, build-generated
+  // content in [data-shell]. Capture it before mount so the app can keep showing
+  // it while web.json loads instead of flashing a spinner.
+  const shell = isClient ? document.querySelector('#app [data-shell]') : null
+  app.provide('shellHtml', shell?.outerHTML ?? '')
 })
