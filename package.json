@@ -3,11 +3,17 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite-ssg build && node scripts/generate-static-routes.js",
     "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test",
+    "canon:build": "node scripts/build-bible-canon.js",
     "preview": "vite preview",
+    "preview:pages": "node scripts/pages-preview.js",
     "lint": "eslint . --ext .vue,.js",
     "lint:fix": "eslint . --ext .vue,.js --fix",
     "analyze": "node scripts/analyze-topics.js"
@@ -17,6 +23,7 @@
     "vue": "^3.4.0"
   },
   "devDependencies": {
+    "@playwright/test": "1.66.0",
     "@vitejs/plugin-vue": "^5.0.0",
     "autoprefixer": "^10.4.0",
     "eslint": "^8.57.0",

@@ -71,4 +71,4 @@ export function main(distDir = resolve('dist')) {
   console.log(`generate-static-routes: wrote 404.html (${(notFound.length / 1024).toFixed(1)} KiB)`)
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) main()
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main()
