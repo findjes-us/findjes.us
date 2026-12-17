@@ -162,6 +162,8 @@ const IRREGULAR_FORMS = {
   'done': 'do', 'doing': 'do',
   'called': 'call', 'calls': 'call', 'calling': 'call',
   'blessed': 'bless', 'blesses': 'bless', 'blessing': 'bless',
+  'killed': 'kill', 'kills': 'kill', 'killing': 'kill',
+  'delivered': 'deliver', 'delivers': 'deliver', 'delivering': 'deliver',
 
   // Irregular plurals
   'children': 'child',
@@ -174,6 +176,28 @@ const IRREGULAR_FORMS = {
   'oxen': 'ox',
   'geese': 'goose',
   'mice': 'mouse',
+}
+
+// Names are checked before suffix rules so, for example, Moses stays Moses.
+const PROPER_NAMES = new Map([
+  'God', 'Jerusalem', 'Pharisee', 'Moses', 'Abraham', 'Satan', 'John',
+  'Sabbath', 'Christ', 'David', 'Israel', 'Jonah', 'Gehenna', 'Gentile',
+  'Simon', 'Elijah', 'Lazarus', 'Jew', 'Passover', 'Sodom', 'Hades',
+  'Isaac', 'Jacob', 'Jesus', 'Judea', 'Sidon', 'Beelzebul', 'Mammon',
+  'Noah', 'Saul', 'Solomon', 'Tyre', 'Caesar', 'Capernaum', 'Galilee',
+  'Isaiah', 'Sardis', 'Siloam', 'Thyatira', 'Abel', 'Alpha', 'Ananias',
+  'Bethsaida', 'Chorazin', 'Daniel', 'Ephesus', 'Gomorrah', 'Laodicea',
+  'Mary', 'Nicolaitan', 'Nineveh', 'Omega', 'Pergamum', 'Peter',
+  'Philadelphia', 'Philip', 'Sadducee', 'Samaritan', 'Smyrna', 'Zachariah',
+  'Abba', 'Abiathar', 'Antipas', 'Balaam', 'Balak', 'Barachiah', 'Cephas',
+  'Damascus', 'Elisha', 'Galilean', 'Herod', 'Israelite', 'Jericho',
+  'Jezebel', 'Judah', 'Judas', 'Levite', 'Martha', 'Naaman', 'Nazareth',
+  'Ninevite', 'Paul', 'Rome', 'Samaria', 'Syrian', 'Tarsus', 'Zacchaeus',
+  'Zarephath',
+].map(name => [name.toLowerCase(), name]))
+
+for (const name of ['Pharisee', 'Gentile', 'Jew', 'Sadducee', 'Samaritan', 'Galilean', 'Israelite', 'Levite', 'Ninevite', 'Syrian', 'Nicolaitan']) {
+  PROPER_NAMES.set(`${name.toLowerCase()}s`, name)
 }
 
 // ---------------------------------------------------------------------------
@@ -218,6 +242,8 @@ const ENDS_CONS   = /[b-df-hj-np-tv-z]$/
  *   3. Return the word unchanged
  */
 function lemmatize(word) {
+  if (PROPER_NAMES.has(word)) return PROPER_NAMES.get(word)
+  if (word === 'gods') return word
   if (IRREGULAR_FORMS[word]) return IRREGULAR_FORMS[word]
 
   const len = word.length

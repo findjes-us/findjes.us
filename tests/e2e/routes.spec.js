@@ -133,6 +133,18 @@ test('/about and /themes render when opened directly', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Top Themes' })).toBeVisible()
 })
 
+test('corrected themes render and link to matching passages @prod', async ({ page }) => {
+  for (const topic of ['God', 'Moses', 'kill', 'deliver']) {
+    await page.goto('/themes')
+    const link = page.locator('main').getByRole('link', { name: topic, exact: true })
+    await expect(link).toBeVisible()
+    await link.click()
+    await expect.poll(() => pathOf(page)).toBe(`/?q=${topic}`)
+    await expect(page.locator('#passage-search')).toHaveValue(topic)
+    await expect(page.locator('main')).toContainText(/passages? found/)
+  }
+})
+
 test('clicking a verse link updates the URL and survives reload', async ({ page }) => {
   await page.goto(paths.chapter('matthew', 3))
   await page.locator('main sup a', { hasText: /^1$/ }).first().click()

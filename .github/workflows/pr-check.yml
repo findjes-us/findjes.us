@@ -34,6 +34,9 @@ jobs:
       - name: Generate topics.json
         run: npm run analyze
 
+      - name: Check generated topics are committed
+        run: git diff --exit-code -- public/topics.json
+
       - name: Build
         run: npm run build
 
