@@ -1,6 +1,6 @@
 [
   {
-    "topic": "come-",
+    "topic": "come",
     "count": 307,
     "verses": [
       "Matthew 4:19",
@@ -313,7 +313,7 @@
     ]
   },
   {
-    "topic": "man-",
+    "topic": "man",
     "count": 241,
     "verses": [
       "Matthew 4:4",
@@ -560,7 +560,7 @@
     ]
   },
   {
-    "topic": "say-",
+    "topic": "say",
     "count": 232,
     "verses": [
       "Matthew 5:11",
@@ -798,7 +798,7 @@
     ]
   },
   {
-    "topic": "tell-",
+    "topic": "tell",
     "count": 227,
     "verses": [
       "Matthew 5:18",
@@ -1031,7 +1031,7 @@
     ]
   },
   {
-    "topic": "father-",
+    "topic": "father",
     "count": 202,
     "verses": [
       "Matthew 5:16",
@@ -1239,8 +1239,8 @@
     ]
   },
   {
-    "topic": "go-",
-    "count": 188,
+    "topic": "go",
+    "count": 183,
     "verses": [
       "Matthew 5:24",
       "Matthew 5:41",
@@ -1254,13 +1254,11 @@
       "Matthew 10:7",
       "Matthew 10:11",
       "Matthew 10:14",
-      "Matthew 10:23",
       "Matthew 11:4",
       "Matthew 11:7",
       "Matthew 11:8",
       "Matthew 11:9",
       "Matthew 11:23",
-      "Matthew 12:43",
       "Matthew 12:45",
       "Matthew 13:3",
       "Matthew 13:25",
@@ -1272,7 +1270,6 @@
       "Matthew 17:21",
       "Matthew 17:27",
       "Matthew 18:12",
-      "Matthew 18:13",
       "Matthew 18:15",
       "Matthew 18:28",
       "Matthew 18:30",
@@ -1349,7 +1346,6 @@
       "Luke 8:5",
       "Luke 8:14",
       "Luke 8:22",
-      "Luke 8:46",
       "Luke 8:48",
       "Luke 9:60",
       "Luke 10:3",
@@ -1359,7 +1355,6 @@
       "Luke 10:31",
       "Luke 10:37",
       "Luke 11:5",
-      "Luke 11:24",
       "Luke 11:26",
       "Luke 12:58",
       "Luke 13:32",
@@ -1433,8 +1428,8 @@
     ]
   },
   {
-    "topic": "God-",
-    "count": 165,
+    "topic": "God",
+    "count": 164,
     "verses": [
       "Matthew 4:4",
       "Matthew 4:7",
@@ -1582,7 +1577,6 @@
       "John 8:54",
       "John 9:3",
       "John 9:35",
-      "John 10:34",
       "John 10:35",
       "John 10:36",
       "John 11:4",
@@ -1604,7 +1598,7 @@
     ]
   },
   {
-    "topic": "give-",
+    "topic": "give",
     "count": 161,
     "verses": [
       "Matthew 5:31",
@@ -1771,7 +1765,7 @@
     ]
   },
   {
-    "topic": "thing-",
+    "topic": "thing",
     "count": 155,
     "verses": [
       "Matthew 5:18",
@@ -1932,7 +1926,7 @@
     ]
   },
   {
-    "topic": "son-",
+    "topic": "son",
     "count": 141,
     "verses": [
       "Matthew 7:9",
@@ -2079,7 +2073,7 @@
     ]
   },
   {
-    "topic": "know-",
+    "topic": "know",
     "count": 134,
     "verses": [
       "Matthew 6:3",
@@ -2219,7 +2213,7 @@
     ]
   },
   {
-    "topic": "see-",
+    "topic": "see",
     "count": 134,
     "verses": [
       "Matthew 5:8",
@@ -2359,7 +2353,7 @@
     ]
   },
   {
-    "topic": "take-",
+    "topic": "take",
     "count": 106,
     "verses": [
       "Matthew 5:40",
@@ -2471,7 +2465,7 @@
     ]
   },
   {
-    "topic": "send-",
+    "topic": "send",
     "count": 103,
     "verses": [
       "Matthew 5:45",
@@ -2687,7 +2681,7 @@
     ]
   },
   {
-    "topic": "hear-",
+    "topic": "hear",
     "count": 95,
     "verses": [
       "Matthew 5:21",
@@ -2788,7 +2782,7 @@
     ]
   },
   {
-    "topic": "heaven-",
+    "topic": "heaven",
     "count": 95,
     "verses": [
       "Matthew 4:17",
@@ -2989,7 +2983,7 @@
     ]
   },
   {
-    "topic": "day-",
+    "topic": "day",
     "count": 90,
     "verses": [
       "Matthew 6:34",
@@ -3085,7 +3079,7 @@
     ]
   },
   {
-    "topic": "make-",
+    "topic": "make",
     "count": 83,
     "verses": [
       "Matthew 4:19",
@@ -3174,7 +3168,7 @@
     ]
   },
   {
-    "topic": "receive-",
+    "topic": "receive",
     "count": 77,
     "verses": [
       "Matthew 6:2",
@@ -3337,7 +3331,7 @@
     ]
   },
   {
-    "topic": "good-",
+    "topic": "good",
     "count": 73,
     "verses": [
       "Matthew 5:13",
@@ -3416,7 +3410,7 @@
     ]
   },
   {
-    "topic": "house-",
+    "topic": "house",
     "count": 73,
     "verses": [
       "Matthew 5:15",
@@ -3495,7 +3489,7 @@
     ]
   },
   {
-    "topic": "believe-",
+    "topic": "believe",
     "count": 71,
     "verses": [
       "Matthew 8:13",
@@ -3572,7 +3566,7 @@
     ]
   },
   {
-    "topic": "servant-",
+    "topic": "servant",
     "count": 69,
     "verses": [
       "Matthew 10:24",
@@ -3794,7 +3788,7 @@
     ]
   },
   {
-    "topic": "enter-",
+    "topic": "enter",
     "count": 67,
     "verses": [
       "Matthew 5:20",
@@ -3939,7 +3933,7 @@
     ]
   },
   {
-    "topic": "word-",
+    "topic": "word",
     "count": 63,
     "verses": [
       "Matthew 4:4",
@@ -4008,7 +4002,7 @@
     ]
   },
   {
-    "topic": "way-",
+    "topic": "way",
     "count": 62,
     "verses": [
       "Matthew 3:15",
@@ -4076,7 +4070,7 @@
     ]
   },
   {
-    "topic": "child-",
+    "topic": "child",
     "count": 59,
     "verses": [
       "Matthew 5:9",
@@ -4141,7 +4135,7 @@
     ]
   },
   {
-    "topic": "eat-",
+    "topic": "eat",
     "count": 58,
     "verses": [
       "Matthew 6:25",
@@ -4205,7 +4199,7 @@
     ]
   },
   {
-    "topic": "name-",
+    "topic": "name",
     "count": 58,
     "verses": [
       "Matthew 6:9",
@@ -4330,67 +4324,7 @@
     ]
   },
   {
-    "topic": "hand-",
-    "count": 54,
-    "verses": [
-      "Matthew 4:17",
-      "Matthew 5:30",
-      "Matthew 6:3",
-      "Matthew 10:7",
-      "Matthew 12:13",
-      "Matthew 15:20",
-      "Matthew 17:22",
-      "Matthew 18:8",
-      "Matthew 20:19",
-      "Matthew 20:23",
-      "Matthew 22:13",
-      "Matthew 22:44",
-      "Matthew 25:33",
-      "Matthew 25:34",
-      "Matthew 25:41",
-      "Matthew 26:18",
-      "Matthew 26:23",
-      "Matthew 26:45",
-      "Matthew 26:46",
-      "Matthew 26:64",
-      "Mark 1:15",
-      "Mark 3:5",
-      "Mark 7:13",
-      "Mark 9:31",
-      "Mark 9:43",
-      "Mark 10:40",
-      "Mark 12:36",
-      "Mark 14:41",
-      "Mark 14:42",
-      "Mark 14:62",
-      "Mark 16:18",
-      "Luke 6:10",
-      "Luke 9:44",
-      "Luke 9:62",
-      "Luke 15:22",
-      "Luke 20:42",
-      "Luke 21:8",
-      "Luke 21:12",
-      "Luke 21:16",
-      "Luke 21:20",
-      "Luke 22:21",
-      "Luke 22:53",
-      "Luke 22:69",
-      "Luke 23:46",
-      "Luke 24:39",
-      "John 10:12",
-      "John 10:13",
-      "John 10:28",
-      "John 10:29",
-      "John 20:27",
-      "John 21:18",
-      "Acts 9:12",
-      "Revelation 1:20",
-      "Revelation 2:1"
-    ]
-  },
-  {
-    "topic": "call-",
+    "topic": "call",
     "count": 53,
     "verses": [
       "Matthew 5:9",
@@ -4449,7 +4383,7 @@
     ]
   },
   {
-    "topic": "love-",
+    "topic": "love",
     "count": 53,
     "verses": [
       "Matthew 5:43",
@@ -4508,7 +4442,7 @@
     ]
   },
   {
-    "topic": "find-",
+    "topic": "find",
     "count": 52,
     "verses": [
       "Matthew 7:7",
@@ -4566,7 +4500,65 @@
     ]
   },
   {
-    "topic": "time-",
+    "topic": "hand",
+    "count": 52,
+    "verses": [
+      "Matthew 4:17",
+      "Matthew 5:30",
+      "Matthew 6:3",
+      "Matthew 10:7",
+      "Matthew 12:13",
+      "Matthew 15:20",
+      "Matthew 17:22",
+      "Matthew 18:8",
+      "Matthew 20:19",
+      "Matthew 20:23",
+      "Matthew 22:13",
+      "Matthew 22:44",
+      "Matthew 25:33",
+      "Matthew 25:34",
+      "Matthew 25:41",
+      "Matthew 26:18",
+      "Matthew 26:23",
+      "Matthew 26:45",
+      "Matthew 26:46",
+      "Matthew 26:64",
+      "Mark 1:15",
+      "Mark 3:5",
+      "Mark 9:31",
+      "Mark 9:43",
+      "Mark 10:40",
+      "Mark 12:36",
+      "Mark 14:41",
+      "Mark 14:42",
+      "Mark 14:62",
+      "Mark 16:18",
+      "Luke 6:10",
+      "Luke 9:44",
+      "Luke 9:62",
+      "Luke 15:22",
+      "Luke 20:42",
+      "Luke 21:8",
+      "Luke 21:12",
+      "Luke 21:20",
+      "Luke 22:21",
+      "Luke 22:53",
+      "Luke 22:69",
+      "Luke 23:46",
+      "Luke 24:39",
+      "John 10:12",
+      "John 10:13",
+      "John 10:28",
+      "John 10:29",
+      "John 20:27",
+      "John 21:18",
+      "Acts 9:12",
+      "Revelation 1:20",
+      "Revelation 2:1"
+    ]
+  },
+  {
+    "topic": "time",
     "count": 51,
     "verses": [
       "Matthew 13:8",
@@ -4623,8 +4615,8 @@
     ]
   },
   {
-    "topic": "work-",
-    "count": 51,
+    "topic": "work",
+    "count": 50,
     "verses": [
       "Matthew 5:16",
       "Matthew 7:22",
@@ -4644,7 +4636,6 @@
       "John 3:20",
       "John 3:21",
       "John 4:34",
-      "John 5:17",
       "John 5:20",
       "John 5:36",
       "John 6:27",
@@ -4733,7 +4724,7 @@
     ]
   },
   {
-    "topic": "spirit-",
+    "topic": "spirit",
     "count": 47,
     "verses": [
       "Matthew 5:3",
@@ -4786,7 +4777,7 @@
     ]
   },
   {
-    "topic": "speak-",
+    "topic": "speak",
     "count": 46,
     "verses": [
       "Matthew 6:7",
@@ -4838,7 +4829,7 @@
     ]
   },
   {
-    "topic": "prophet-",
+    "topic": "prophet",
     "count": 45,
     "verses": [
       "Matthew 5:12",
@@ -4889,7 +4880,7 @@
     ]
   },
   {
-    "topic": "write-",
+    "topic": "write",
     "count": 45,
     "verses": [
       "Matthew 4:4",
@@ -4937,56 +4928,6 @@
       "Revelation 3:7",
       "Revelation 3:12",
       "Revelation 3:14"
-    ]
-  },
-  {
-    "topic": "ask-",
-    "count": 44,
-    "verses": [
-      "Matthew 5:42",
-      "Matthew 6:8",
-      "Matthew 7:7",
-      "Matthew 7:8",
-      "Matthew 7:9",
-      "Matthew 7:10",
-      "Matthew 7:11",
-      "Matthew 13:28",
-      "Matthew 18:19",
-      "Matthew 20:22",
-      "Matthew 21:22",
-      "Matthew 21:24",
-      "Matthew 26:53",
-      "Mark 9:16",
-      "Mark 10:38",
-      "Mark 11:3",
-      "Mark 11:24",
-      "Mark 11:29",
-      "Luke 6:9",
-      "Luke 6:30",
-      "Luke 11:9",
-      "Luke 11:10",
-      "Luke 11:11",
-      "Luke 11:12",
-      "Luke 11:13",
-      "Luke 12:48",
-      "Luke 14:13",
-      "Luke 14:32",
-      "Luke 15:26",
-      "Luke 16:27",
-      "Luke 19:31",
-      "Luke 20:3",
-      "Luke 22:31",
-      "Luke 22:68",
-      "John 4:10",
-      "John 14:13",
-      "John 14:14",
-      "John 15:7",
-      "John 15:16",
-      "John 16:5",
-      "John 16:23",
-      "John 16:24",
-      "John 16:26",
-      "John 18:21"
     ]
   },
   {
@@ -5040,7 +4981,7 @@
     ]
   },
   {
-    "topic": "drink-",
+    "topic": "drink",
     "count": 43,
     "verses": [
       "Matthew 6:25",
@@ -5089,7 +5030,7 @@
     ]
   },
   {
-    "topic": "leave-",
+    "topic": "leave",
     "count": 43,
     "verses": [
       "Matthew 5:24",
@@ -5186,7 +5127,7 @@
     ]
   },
   {
-    "topic": "fall-",
+    "topic": "fall",
     "count": 41,
     "verses": [
       "Matthew 7:25",
@@ -5233,7 +5174,7 @@
     ]
   },
   {
-    "topic": "kill-",
+    "topic": "kill",
     "count": 41,
     "verses": [
       "Matthew 10:28",
@@ -5280,7 +5221,7 @@
     ]
   },
   {
-    "topic": "heart-",
+    "topic": "heart",
     "count": 40,
     "verses": [
       "Matthew 5:8",
@@ -5326,7 +5267,7 @@
     ]
   },
   {
-    "topic": "sin-",
+    "topic": "sin",
     "count": 40,
     "verses": [
       "Matthew 9:2",
@@ -5372,7 +5313,7 @@
     ]
   },
   {
-    "topic": "fruit-",
+    "topic": "fruit",
     "count": 37,
     "verses": [
       "Matthew 7:16",
@@ -5415,7 +5356,7 @@
     ]
   },
   {
-    "topic": "seek-",
+    "topic": "seek",
     "count": 37,
     "verses": [
       "Matthew 6:32",
@@ -5501,7 +5442,7 @@
     ]
   },
   {
-    "topic": "brother-",
+    "topic": "brother",
     "count": 36,
     "verses": [
       "Matthew 5:22",
@@ -5585,7 +5526,7 @@
     ]
   },
   {
-    "topic": "live-",
+    "topic": "live",
     "count": 36,
     "verses": [
       "Matthew 4:4",
@@ -5627,7 +5568,7 @@
     ]
   },
   {
-    "topic": "stand-",
+    "topic": "stand",
     "count": 36,
     "verses": [
       "Matthew 5:15",
@@ -5666,6 +5607,47 @@
       "Revelation 2:1",
       "Revelation 2:5",
       "Revelation 3:20"
+    ]
+  },
+  {
+    "topic": "ask",
+    "count": 35,
+    "verses": [
+      "Matthew 5:42",
+      "Matthew 6:8",
+      "Matthew 7:7",
+      "Matthew 7:8",
+      "Matthew 7:9",
+      "Matthew 7:10",
+      "Matthew 7:11",
+      "Matthew 18:19",
+      "Matthew 21:22",
+      "Matthew 21:24",
+      "Matthew 26:53",
+      "Mark 11:3",
+      "Mark 11:24",
+      "Mark 11:29",
+      "Luke 6:9",
+      "Luke 6:30",
+      "Luke 11:10",
+      "Luke 11:11",
+      "Luke 11:12",
+      "Luke 11:13",
+      "Luke 14:13",
+      "Luke 14:32",
+      "Luke 16:27",
+      "Luke 19:31",
+      "Luke 20:3",
+      "Luke 22:68",
+      "John 14:13",
+      "John 14:14",
+      "John 15:7",
+      "John 15:16",
+      "John 16:5",
+      "John 16:23",
+      "John 16:24",
+      "John 16:26",
+      "John 18:21"
     ]
   },
   {
@@ -5751,7 +5733,7 @@
     ]
   },
   {
-    "topic": "throw-",
+    "topic": "throw",
     "count": 34,
     "verses": [
       "Matthew 5:29",
@@ -5791,7 +5773,7 @@
     ]
   },
   {
-    "topic": "bless-",
+    "topic": "bless",
     "count": 33,
     "verses": [
       "Matthew 5:3",
@@ -5830,7 +5812,7 @@
     ]
   },
   {
-    "topic": "keep-",
+    "topic": "keep",
     "count": 33,
     "verses": [
       "Matthew 6:9",
@@ -5869,7 +5851,7 @@
     ]
   },
   {
-    "topic": "put-",
+    "topic": "put",
     "count": 33,
     "verses": [
       "Matthew 5:15",
@@ -5908,7 +5890,7 @@
     ]
   },
   {
-    "topic": "sit-",
+    "topic": "sit",
     "count": 33,
     "verses": [
       "Matthew 8:11",
@@ -5947,46 +5929,7 @@
     ]
   },
   {
-    "topic": "want-",
-    "count": 33,
-    "verses": [
-      "Matthew 8:3",
-      "Matthew 13:28",
-      "Matthew 15:32",
-      "Matthew 17:12",
-      "Matthew 18:23",
-      "Matthew 19:17",
-      "Matthew 19:21",
-      "Matthew 20:15",
-      "Matthew 20:21",
-      "Matthew 20:32",
-      "Mark 1:41",
-      "Mark 8:34",
-      "Mark 8:35",
-      "Mark 9:13",
-      "Mark 9:35",
-      "Mark 10:36",
-      "Mark 10:43",
-      "Mark 10:44",
-      "Mark 10:51",
-      "Mark 14:7",
-      "Luke 5:13",
-      "Luke 12:47",
-      "Luke 13:34",
-      "Luke 15:16",
-      "Luke 16:26",
-      "Luke 18:41",
-      "Luke 19:14",
-      "Luke 19:27",
-      "John 3:8",
-      "John 5:6",
-      "John 6:67",
-      "John 8:44",
-      "John 21:18"
-    ]
-  },
-  {
-    "topic": "angel-",
+    "topic": "angel",
     "count": 32,
     "verses": [
       "Matthew 13:39",
@@ -6024,7 +5967,7 @@
     ]
   },
   {
-    "topic": "bring-",
+    "topic": "bring",
     "count": 32,
     "verses": [
       "Matthew 6:13",
@@ -6062,7 +6005,7 @@
     ]
   },
   {
-    "topic": "cast-",
+    "topic": "cast",
     "count": 32,
     "verses": [
       "Matthew 5:13",
@@ -6100,7 +6043,7 @@
     ]
   },
   {
-    "topic": "desire-",
+    "topic": "desire",
     "count": 32,
     "verses": [
       "Matthew 5:42",
@@ -6138,7 +6081,7 @@
     ]
   },
   {
-    "topic": "light-",
+    "topic": "light",
     "count": 32,
     "verses": [
       "Matthew 5:14",
@@ -6176,7 +6119,7 @@
     ]
   },
   {
-    "topic": "city-",
+    "topic": "city",
     "count": 30,
     "verses": [
       "Matthew 5:14",
@@ -6212,7 +6155,7 @@
     ]
   },
   {
-    "topic": "eye-",
+    "topic": "eye",
     "count": 30,
     "verses": [
       "Matthew 5:29",
@@ -6284,7 +6227,7 @@
     ]
   },
   {
-    "topic": "hour-",
+    "topic": "hour",
     "count": 30,
     "verses": [
       "Matthew 10:19",
@@ -6320,7 +6263,7 @@
     ]
   },
   {
-    "topic": "nothing",
+    "topic": "nothe",
     "count": 30,
     "verses": [
       "Matthew 5:13",
@@ -6353,78 +6296,6 @@
       "John 16:24",
       "John 18:20",
       "Revelation 3:17"
-    ]
-  },
-  {
-    "topic": "pray-",
-    "count": 30,
-    "verses": [
-      "Matthew 5:44",
-      "Matthew 6:5",
-      "Matthew 6:6",
-      "Matthew 6:7",
-      "Matthew 6:9",
-      "Matthew 9:38",
-      "Matthew 24:20",
-      "Matthew 26:36",
-      "Matthew 26:41",
-      "Mark 11:24",
-      "Mark 11:25",
-      "Mark 13:18",
-      "Mark 13:33",
-      "Mark 14:32",
-      "Mark 14:38",
-      "Luke 6:28",
-      "Luke 10:2",
-      "Luke 11:2",
-      "Luke 18:10",
-      "Luke 18:11",
-      "Luke 21:36",
-      "Luke 22:32",
-      "Luke 22:40",
-      "Luke 22:46",
-      "John 14:16",
-      "John 16:26",
-      "John 17:9",
-      "John 17:15",
-      "John 17:20",
-      "Acts 9:11"
-    ]
-  },
-  {
-    "topic": "sow-",
-    "count": 30,
-    "verses": [
-      "Matthew 6:26",
-      "Matthew 13:3",
-      "Matthew 13:4",
-      "Matthew 13:19",
-      "Matthew 13:20",
-      "Matthew 13:22",
-      "Matthew 13:23",
-      "Matthew 13:24",
-      "Matthew 13:25",
-      "Matthew 13:27",
-      "Matthew 13:31",
-      "Matthew 13:37",
-      "Matthew 13:39",
-      "Matthew 25:24",
-      "Matthew 25:26",
-      "Mark 4:3",
-      "Mark 4:4",
-      "Mark 4:14",
-      "Mark 4:15",
-      "Mark 4:16",
-      "Mark 4:18",
-      "Mark 4:20",
-      "Mark 4:31",
-      "Mark 4:32",
-      "Luke 8:5",
-      "Luke 12:24",
-      "Luke 19:21",
-      "Luke 19:22",
-      "John 4:36",
-      "John 4:37"
     ]
   },
   {
@@ -6498,7 +6369,7 @@
     ]
   },
   {
-    "topic": "deliver-",
+    "topic": "deliver",
     "count": 29,
     "verses": [
       "Matthew 5:25",
@@ -6568,40 +6439,6 @@
     ]
   },
   {
-    "topic": "begin-",
-    "count": 28,
-    "verses": [
-      "Matthew 18:24",
-      "Matthew 19:4",
-      "Matthew 19:8",
-      "Matthew 20:8",
-      "Matthew 24:8",
-      "Matthew 24:21",
-      "Matthew 24:49",
-      "Mark 10:6",
-      "Mark 13:8",
-      "Mark 13:19",
-      "Luke 12:45",
-      "Luke 13:25",
-      "Luke 13:26",
-      "Luke 14:9",
-      "Luke 14:18",
-      "Luke 14:29",
-      "Luke 14:30",
-      "Luke 15:14",
-      "Luke 15:24",
-      "Luke 21:28",
-      "Luke 23:30",
-      "Luke 24:47",
-      "John 8:25",
-      "John 8:44",
-      "John 15:27",
-      "John 16:4",
-      "Revelation 3:14",
-      "Revelation 22:13"
-    ]
-  },
-  {
     "topic": "faith",
     "count": 28,
     "verses": [
@@ -6636,7 +6473,7 @@
     ]
   },
   {
-    "topic": "get-",
+    "topic": "get",
     "count": 28,
     "verses": [
       "Matthew 4:10",
@@ -6670,7 +6507,7 @@
     ]
   },
   {
-    "topic": "mother-",
+    "topic": "mother",
     "count": 28,
     "verses": [
       "Matthew 10:35",
@@ -6704,7 +6541,7 @@
     ]
   },
   {
-    "topic": "new-",
+    "topic": "new",
     "count": 28,
     "verses": [
       "Matthew 9:17",
@@ -6771,39 +6608,6 @@
     ]
   },
   {
-    "topic": "gather-",
-    "count": 27,
-    "verses": [
-      "Matthew 6:26",
-      "Matthew 7:16",
-      "Matthew 12:30",
-      "Matthew 13:28",
-      "Matthew 13:29",
-      "Matthew 13:30",
-      "Matthew 13:40",
-      "Matthew 13:41",
-      "Matthew 13:47",
-      "Matthew 13:48",
-      "Matthew 18:20",
-      "Matthew 22:10",
-      "Matthew 23:37",
-      "Matthew 24:28",
-      "Matthew 24:31",
-      "Matthew 25:24",
-      "Matthew 25:26",
-      "Matthew 25:32",
-      "Mark 13:27",
-      "Luke 6:44",
-      "Luke 11:23",
-      "Luke 13:34",
-      "Luke 15:13",
-      "Luke 17:37",
-      "John 4:36",
-      "John 6:12",
-      "John 15:6"
-    ]
-  },
-  {
     "topic": "greater",
     "count": 27,
     "verses": [
@@ -6837,7 +6641,7 @@
     ]
   },
   {
-    "topic": "judge-",
+    "topic": "judge",
     "count": 27,
     "verses": [
       "Matthew 5:25",
@@ -6870,7 +6674,7 @@
     ]
   },
   {
-    "topic": "sake-",
+    "topic": "sake",
     "count": 27,
     "verses": [
       "Matthew 5:10",
@@ -6903,7 +6707,7 @@
     ]
   },
   {
-    "topic": "stumble-",
+    "topic": "stumble",
     "count": 27,
     "verses": [
       "Matthew 5:29",
@@ -6933,6 +6737,39 @@
       "John 11:10",
       "John 16:1",
       "Revelation 2:14"
+    ]
+  },
+  {
+    "topic": "want",
+    "count": 27,
+    "verses": [
+      "Matthew 8:3",
+      "Matthew 13:28",
+      "Matthew 15:32",
+      "Matthew 19:17",
+      "Matthew 19:21",
+      "Matthew 20:15",
+      "Matthew 20:21",
+      "Matthew 20:32",
+      "Mark 1:41",
+      "Mark 8:34",
+      "Mark 8:35",
+      "Mark 9:35",
+      "Mark 10:36",
+      "Mark 10:43",
+      "Mark 10:44",
+      "Mark 10:51",
+      "Mark 14:7",
+      "Luke 5:13",
+      "Luke 16:26",
+      "Luke 18:41",
+      "Luke 19:14",
+      "Luke 19:27",
+      "John 3:8",
+      "John 5:6",
+      "John 6:67",
+      "John 8:44",
+      "John 21:18"
     ]
   },
   {
@@ -6969,38 +6806,6 @@
     ]
   },
   {
-    "topic": "follow-",
-    "count": 26,
-    "verses": [
-      "Matthew 8:22",
-      "Matthew 9:9",
-      "Matthew 10:38",
-      "Matthew 16:24",
-      "Matthew 19:21",
-      "Matthew 19:28",
-      "Mark 2:14",
-      "Mark 8:34",
-      "Mark 10:21",
-      "Mark 14:13",
-      "Luke 5:27",
-      "Luke 9:23",
-      "Luke 9:59",
-      "Luke 17:23",
-      "Luke 18:22",
-      "Luke 21:8",
-      "Luke 22:10",
-      "John 1:43",
-      "John 8:12",
-      "John 10:4",
-      "John 10:5",
-      "John 10:27",
-      "John 12:26",
-      "John 13:36",
-      "John 21:19",
-      "John 21:22"
-    ]
-  },
-  {
     "topic": "judgment",
     "count": 26,
     "verses": [
@@ -7033,7 +6838,7 @@
     ]
   },
   {
-    "topic": "rise-",
+    "topic": "rise",
     "count": 26,
     "verses": [
       "Matthew 5:45",
@@ -7065,38 +6870,7 @@
     ]
   },
   {
-    "topic": "become-",
-    "count": 25,
-    "verses": [
-      "Matthew 12:45",
-      "Matthew 13:22",
-      "Matthew 13:32",
-      "Matthew 18:3",
-      "Matthew 19:5",
-      "Matthew 20:26",
-      "Matthew 23:15",
-      "Matthew 23:26",
-      "Matthew 24:32",
-      "Mark 4:19",
-      "Mark 4:32",
-      "Mark 10:8",
-      "Mark 10:43",
-      "Mark 10:44",
-      "Mark 13:28",
-      "Luke 11:26",
-      "Luke 11:30",
-      "Luke 13:19",
-      "Luke 14:34",
-      "Luke 22:26",
-      "John 4:14",
-      "John 9:39",
-      "John 10:16",
-      "John 12:36",
-      "Revelation 3:18"
-    ]
-  },
-  {
-    "topic": "cause-",
+    "topic": "cause",
     "count": 25,
     "verses": [
       "Matthew 5:22",
@@ -7127,7 +6901,38 @@
     ]
   },
   {
-    "topic": "lose-",
+    "topic": "follow",
+    "count": 25,
+    "verses": [
+      "Matthew 8:22",
+      "Matthew 9:9",
+      "Matthew 10:38",
+      "Matthew 16:24",
+      "Matthew 19:21",
+      "Mark 2:14",
+      "Mark 8:34",
+      "Mark 10:21",
+      "Mark 14:13",
+      "Luke 5:27",
+      "Luke 9:23",
+      "Luke 9:59",
+      "Luke 17:23",
+      "Luke 18:22",
+      "Luke 21:8",
+      "Luke 22:10",
+      "John 1:43",
+      "John 8:12",
+      "John 10:4",
+      "John 10:5",
+      "John 10:27",
+      "John 12:26",
+      "John 13:36",
+      "John 21:19",
+      "John 21:22"
+    ]
+  },
+  {
+    "topic": "lose",
     "count": 25,
     "verses": [
       "Matthew 5:13",
@@ -7158,7 +6963,7 @@
     ]
   },
   {
-    "topic": "arise-",
+    "topic": "arise",
     "count": 24,
     "verses": [
       "Matthew 11:11",
@@ -7188,7 +6993,7 @@
     ]
   },
   {
-    "topic": "commandment-",
+    "topic": "commandment",
     "count": 24,
     "verses": [
       "Matthew 5:19",
@@ -7218,7 +7023,7 @@
     ]
   },
   {
-    "topic": "foot-",
+    "topic": "foot",
     "count": 24,
     "verses": [
       "Matthew 5:13",
@@ -7248,7 +7053,7 @@
     ]
   },
   {
-    "topic": "friend-",
+    "topic": "friend",
     "count": 24,
     "verses": [
       "Matthew 5:47",
@@ -7338,7 +7143,7 @@
     ]
   },
   {
-    "topic": "place-",
+    "topic": "place",
     "count": 24,
     "verses": [
       "Matthew 12:43",
@@ -7365,6 +7170,94 @@
       "John 14:3",
       "John 16:32",
       "Revelation 2:5"
+    ]
+  },
+  {
+    "topic": "pray",
+    "count": 24,
+    "verses": [
+      "Matthew 5:44",
+      "Matthew 6:5",
+      "Matthew 6:6",
+      "Matthew 6:9",
+      "Matthew 9:38",
+      "Matthew 24:20",
+      "Matthew 26:36",
+      "Matthew 26:41",
+      "Mark 11:24",
+      "Mark 13:18",
+      "Mark 13:33",
+      "Mark 14:32",
+      "Mark 14:38",
+      "Luke 6:28",
+      "Luke 10:2",
+      "Luke 11:2",
+      "Luke 18:10",
+      "Luke 22:40",
+      "Luke 22:46",
+      "John 14:16",
+      "John 16:26",
+      "John 17:9",
+      "John 17:15",
+      "John 17:20"
+    ]
+  },
+  {
+    "topic": "become",
+    "count": 23,
+    "verses": [
+      "Matthew 12:45",
+      "Matthew 13:22",
+      "Matthew 13:32",
+      "Matthew 18:3",
+      "Matthew 19:5",
+      "Matthew 20:26",
+      "Matthew 23:15",
+      "Matthew 23:26",
+      "Matthew 24:32",
+      "Mark 4:19",
+      "Mark 4:32",
+      "Mark 10:8",
+      "Mark 10:43",
+      "Mark 10:44",
+      "Mark 13:28",
+      "Luke 11:26",
+      "Luke 14:34",
+      "Luke 22:26",
+      "John 4:14",
+      "John 9:39",
+      "John 10:16",
+      "John 12:36",
+      "Revelation 3:18"
+    ]
+  },
+  {
+    "topic": "begin",
+    "count": 23,
+    "verses": [
+      "Matthew 19:4",
+      "Matthew 19:8",
+      "Matthew 20:8",
+      "Matthew 24:8",
+      "Matthew 24:21",
+      "Matthew 24:49",
+      "Mark 10:6",
+      "Mark 13:8",
+      "Mark 13:19",
+      "Luke 12:45",
+      "Luke 13:25",
+      "Luke 13:26",
+      "Luke 14:9",
+      "Luke 14:29",
+      "Luke 21:28",
+      "Luke 23:30",
+      "Luke 24:47",
+      "John 8:25",
+      "John 8:44",
+      "John 15:27",
+      "John 16:4",
+      "Revelation 3:14",
+      "Revelation 22:13"
     ]
   },
   {
@@ -7397,7 +7290,7 @@
     ]
   },
   {
-    "topic": "power-",
+    "topic": "power",
     "count": 23,
     "verses": [
       "Matthew 6:13",
@@ -7426,7 +7319,7 @@
     ]
   },
   {
-    "topic": "woman-",
+    "topic": "woman",
     "count": 23,
     "verses": [
       "Matthew 5:28",
@@ -7455,7 +7348,7 @@
     ]
   },
   {
-    "topic": "ear-",
+    "topic": "ear",
     "count": 22,
     "verses": [
       "Matthew 10:27",
@@ -7483,7 +7376,7 @@
     ]
   },
   {
-    "topic": "hate-",
+    "topic": "hate",
     "count": 22,
     "verses": [
       "Matthew 5:43",
@@ -7567,7 +7460,7 @@
     ]
   },
   {
-    "topic": "lay-",
+    "topic": "lay",
     "count": 22,
     "verses": [
       "Matthew 6:19",
@@ -7595,7 +7488,7 @@
     ]
   },
   {
-    "topic": "rich-",
+    "topic": "rich",
     "count": 22,
     "verses": [
       "Matthew 13:22",
@@ -7651,7 +7544,7 @@
     ]
   },
   {
-    "topic": "save-",
+    "topic": "save",
     "count": 22,
     "verses": [
       "Matthew 10:22",
@@ -7676,34 +7569,6 @@
       "John 10:9",
       "John 12:27",
       "John 12:47"
-    ]
-  },
-  {
-    "topic": "understand-",
-    "count": 22,
-    "verses": [
-      "Matthew 11:25",
-      "Matthew 13:13",
-      "Matthew 13:14",
-      "Matthew 13:15",
-      "Matthew 13:19",
-      "Matthew 13:23",
-      "Matthew 13:51",
-      "Matthew 15:10",
-      "Matthew 15:16",
-      "Matthew 15:17",
-      "Matthew 24:15",
-      "Mark 4:12",
-      "Mark 4:13",
-      "Mark 7:14",
-      "Mark 7:18",
-      "Mark 8:17",
-      "Mark 8:21",
-      "Luke 8:10",
-      "Luke 10:21",
-      "John 3:10",
-      "John 8:43",
-      "John 13:7"
     ]
   },
   {
@@ -7761,60 +7626,7 @@
     ]
   },
   {
-    "topic": "watch-",
-    "count": 21,
-    "verses": [
-      "Matthew 24:42",
-      "Matthew 24:43",
-      "Matthew 25:13",
-      "Matthew 26:38",
-      "Matthew 26:40",
-      "Matthew 26:41",
-      "Mark 13:9",
-      "Mark 13:23",
-      "Mark 13:33",
-      "Mark 13:34",
-      "Mark 13:35",
-      "Mark 13:37",
-      "Mark 14:34",
-      "Mark 14:37",
-      "Mark 14:38",
-      "Luke 12:36",
-      "Luke 12:37",
-      "Luke 12:38",
-      "Luke 12:39",
-      "Luke 21:8",
-      "Revelation 3:3"
-    ]
-  },
-  {
-    "topic": "answer-",
-    "count": 20,
-    "verses": [
-      "Matthew 20:13",
-      "Matthew 21:29",
-      "Matthew 21:30",
-      "Matthew 25:9",
-      "Matthew 25:12",
-      "Matthew 25:26",
-      "Matthew 25:37",
-      "Matthew 25:40",
-      "Matthew 25:44",
-      "Matthew 25:45",
-      "Mark 11:29",
-      "Mark 11:30",
-      "Luke 10:28",
-      "Luke 11:7",
-      "Luke 12:11",
-      "Luke 13:8",
-      "Luke 13:25",
-      "Luke 15:29",
-      "Luke 21:14",
-      "Luke 22:68"
-    ]
-  },
-  {
-    "topic": "assembly-",
+    "topic": "assembly",
     "count": 20,
     "verses": [
       "Matthew 16:18",
@@ -7840,7 +7652,7 @@
     ]
   },
   {
-    "topic": "authority-",
+    "topic": "authority",
     "count": 20,
     "verses": [
       "Matthew 9:6",
@@ -7866,7 +7678,7 @@
     ]
   },
   {
-    "topic": "clothe-",
+    "topic": "clothe",
     "count": 20,
     "verses": [
       "Matthew 6:25",
@@ -7944,7 +7756,7 @@
     ]
   },
   {
-    "topic": "hypocrite-",
+    "topic": "hypocrite",
     "count": 20,
     "verses": [
       "Matthew 6:2",
@@ -7996,7 +7808,7 @@
     ]
   },
   {
-    "topic": "nation-",
+    "topic": "nation",
     "count": 20,
     "verses": [
       "Matthew 10:18",
@@ -8022,7 +7834,7 @@
     ]
   },
   {
-    "topic": "Pharisee-",
+    "topic": "Pharisee",
     "count": 20,
     "verses": [
       "Matthew 5:20",
@@ -8048,59 +7860,7 @@
     ]
   },
   {
-    "topic": "repent-",
-    "count": 20,
-    "verses": [
-      "Matthew 4:17",
-      "Matthew 11:21",
-      "Matthew 12:41",
-      "Matthew 21:32",
-      "Mark 1:15",
-      "Luke 10:13",
-      "Luke 11:32",
-      "Luke 13:3",
-      "Luke 13:5",
-      "Luke 15:7",
-      "Luke 15:10",
-      "Luke 16:30",
-      "Luke 17:3",
-      "Luke 17:4",
-      "Revelation 2:5",
-      "Revelation 2:16",
-      "Revelation 2:21",
-      "Revelation 2:22",
-      "Revelation 3:3",
-      "Revelation 3:19"
-    ]
-  },
-  {
-    "topic": "show-",
-    "count": 20,
-    "verses": [
-      "Matthew 8:4",
-      "Matthew 12:4",
-      "Matthew 18:15",
-      "Matthew 22:19",
-      "Matthew 24:24",
-      "Mark 1:44",
-      "Mark 2:26",
-      "Mark 13:22",
-      "Mark 14:15",
-      "Luke 5:14",
-      "Luke 6:4",
-      "Luke 6:47",
-      "Luke 17:14",
-      "Luke 20:24",
-      "Luke 20:37",
-      "Luke 22:12",
-      "John 5:20",
-      "John 10:32",
-      "John 14:9",
-      "Acts 9:16"
-    ]
-  },
-  {
-    "topic": "stone-",
+    "topic": "stone",
     "count": 20,
     "verses": [
       "Matthew 7:9",
@@ -8123,32 +7883,6 @@
       "John 10:32",
       "John 11:39",
       "Revelation 2:17"
-    ]
-  },
-  {
-    "topic": "testify-",
-    "count": 20,
-    "verses": [
-      "Matthew 23:31",
-      "Luke 11:48",
-      "Luke 16:28",
-      "John 3:11",
-      "John 5:31",
-      "John 5:32",
-      "John 5:33",
-      "John 5:36",
-      "John 5:37",
-      "John 5:39",
-      "John 7:7",
-      "John 8:14",
-      "John 8:18",
-      "John 10:25",
-      "John 15:26",
-      "John 15:27",
-      "John 18:23",
-      "John 18:37",
-      "Acts 23:11",
-      "Revelation 22:16"
     ]
   },
   {
@@ -8178,7 +7912,7 @@
     ]
   },
   {
-    "topic": "tree-",
+    "topic": "tree",
     "count": 20,
     "verses": [
       "Matthew 7:17",
@@ -8280,7 +8014,7 @@
     ]
   },
   {
-    "topic": "bear-",
+    "topic": "bear",
     "count": 19,
     "verses": [
       "Matthew 13:23",
@@ -8305,7 +8039,7 @@
     ]
   },
   {
-    "topic": "farmer-",
+    "topic": "farmer",
     "count": 19,
     "verses": [
       "Matthew 13:3",
@@ -8330,7 +8064,7 @@
     ]
   },
   {
-    "topic": "king-",
+    "topic": "king",
     "count": 19,
     "verses": [
       "Matthew 5:35",
@@ -8455,31 +8189,6 @@
     ]
   },
   {
-    "topic": "walk-",
-    "count": 19,
-    "verses": [
-      "Matthew 9:5",
-      "Matthew 11:5",
-      "Mark 2:9",
-      "Mark 12:38",
-      "Luke 5:23",
-      "Luke 7:22",
-      "Luke 11:44",
-      "Luke 20:46",
-      "Luke 24:17",
-      "John 5:8",
-      "John 5:11",
-      "John 5:12",
-      "John 8:12",
-      "John 11:9",
-      "John 11:10",
-      "John 12:35",
-      "John 21:18",
-      "Revelation 2:1",
-      "Revelation 3:4"
-    ]
-  },
-  {
     "topic": "Abraham",
     "count": 18,
     "verses": [
@@ -8528,7 +8237,7 @@
     ]
   },
   {
-    "topic": "end-",
+    "topic": "end",
     "count": 18,
     "verses": [
       "Matthew 10:22",
@@ -8576,7 +8285,31 @@
     ]
   },
   {
-    "topic": "grow-",
+    "topic": "gather",
+    "count": 18,
+    "verses": [
+      "Matthew 6:26",
+      "Matthew 7:16",
+      "Matthew 12:30",
+      "Matthew 13:28",
+      "Matthew 13:29",
+      "Matthew 13:30",
+      "Matthew 13:41",
+      "Matthew 23:37",
+      "Matthew 24:28",
+      "Matthew 24:31",
+      "Matthew 25:26",
+      "Mark 13:27",
+      "Luke 6:44",
+      "Luke 11:23",
+      "Luke 13:34",
+      "John 4:36",
+      "John 6:12",
+      "John 15:6"
+    ]
+  },
+  {
+    "topic": "grow",
     "count": 18,
     "verses": [
       "Matthew 6:28",
@@ -8600,7 +8333,7 @@
     ]
   },
   {
-    "topic": "lamp-",
+    "topic": "lamp",
     "count": 18,
     "verses": [
       "Matthew 5:15",
@@ -8672,30 +8405,6 @@
     ]
   },
   {
-    "topic": "pass-",
-    "count": 18,
-    "verses": [
-      "Matthew 5:18",
-      "Matthew 12:43",
-      "Matthew 15:17",
-      "Matthew 24:34",
-      "Matthew 24:35",
-      "Matthew 26:39",
-      "Matthew 26:42",
-      "Mark 13:29",
-      "Mark 13:30",
-      "Mark 13:31",
-      "Luke 10:31",
-      "Luke 10:32",
-      "Luke 11:24",
-      "Luke 16:17",
-      "Luke 16:26",
-      "Luke 21:32",
-      "Luke 21:33",
-      "John 5:24"
-    ]
-  },
-  {
     "topic": "peace",
     "count": 18,
     "verses": [
@@ -8720,7 +8429,7 @@
     ]
   },
   {
-    "topic": "scribe-",
+    "topic": "scribe",
     "count": 18,
     "verses": [
       "Matthew 5:20",
@@ -8744,7 +8453,7 @@
     ]
   },
   {
-    "topic": "set-",
+    "topic": "set",
     "count": 18,
     "verses": [
       "Matthew 10:35",
@@ -8768,7 +8477,31 @@
     ]
   },
   {
-    "topic": "teach-",
+    "topic": "show",
+    "count": 18,
+    "verses": [
+      "Matthew 8:4",
+      "Matthew 12:4",
+      "Matthew 18:15",
+      "Matthew 22:19",
+      "Matthew 24:24",
+      "Mark 1:44",
+      "Mark 2:26",
+      "Mark 13:22",
+      "Mark 14:15",
+      "Luke 5:14",
+      "Luke 6:4",
+      "Luke 6:47",
+      "Luke 17:14",
+      "Luke 20:24",
+      "Luke 22:12",
+      "John 5:20",
+      "John 14:9",
+      "Acts 9:16"
+    ]
+  },
+  {
+    "topic": "teach",
     "count": 18,
     "verses": [
       "Matthew 5:19",
@@ -8792,7 +8525,31 @@
     ]
   },
   {
-    "topic": "think-",
+    "topic": "testify",
+    "count": 18,
+    "verses": [
+      "Matthew 23:31",
+      "Luke 11:48",
+      "Luke 16:28",
+      "John 3:11",
+      "John 5:31",
+      "John 5:32",
+      "John 5:36",
+      "John 5:39",
+      "John 7:7",
+      "John 8:14",
+      "John 8:18",
+      "John 10:25",
+      "John 15:26",
+      "John 15:27",
+      "John 18:23",
+      "John 18:37",
+      "Acts 23:11",
+      "Revelation 22:16"
+    ]
+  },
+  {
+    "topic": "think",
     "count": 18,
     "verses": [
       "Matthew 5:17",
@@ -8840,30 +8597,79 @@
     ]
   },
   {
-    "topic": "command-",
-    "count": 17,
+    "topic": "understand",
+    "count": 18,
     "verses": [
-      "Matthew 8:4",
-      "Matthew 15:4",
-      "Matthew 18:25",
-      "Matthew 28:20",
-      "Mark 1:44",
-      "Mark 9:25",
-      "Mark 10:3",
-      "Mark 13:34",
-      "Luke 5:14",
-      "Luke 14:22",
-      "Luke 17:9",
-      "Luke 17:10",
-      "Luke 19:15",
-      "John 14:31",
-      "John 15:14",
-      "John 15:17",
-      "Revelation 3:10"
+      "Matthew 13:13",
+      "Matthew 13:14",
+      "Matthew 13:15",
+      "Matthew 13:19",
+      "Matthew 13:23",
+      "Matthew 15:10",
+      "Matthew 15:16",
+      "Matthew 15:17",
+      "Matthew 24:15",
+      "Mark 4:12",
+      "Mark 4:13",
+      "Mark 7:14",
+      "Mark 8:17",
+      "Mark 8:21",
+      "Luke 8:10",
+      "John 3:10",
+      "John 8:43",
+      "John 13:7"
     ]
   },
   {
-    "topic": "field-",
+    "topic": "walk",
+    "count": 18,
+    "verses": [
+      "Matthew 9:5",
+      "Matthew 11:5",
+      "Mark 2:9",
+      "Mark 12:38",
+      "Luke 5:23",
+      "Luke 7:22",
+      "Luke 11:44",
+      "Luke 20:46",
+      "Luke 24:17",
+      "John 5:8",
+      "John 5:11",
+      "John 5:12",
+      "John 8:12",
+      "John 11:9",
+      "John 11:10",
+      "John 12:35",
+      "Revelation 2:1",
+      "Revelation 3:4"
+    ]
+  },
+  {
+    "topic": "watch",
+    "count": 18,
+    "verses": [
+      "Matthew 24:42",
+      "Matthew 24:43",
+      "Matthew 25:13",
+      "Matthew 26:38",
+      "Matthew 26:40",
+      "Matthew 26:41",
+      "Mark 13:9",
+      "Mark 13:23",
+      "Mark 13:33",
+      "Mark 13:34",
+      "Mark 13:35",
+      "Mark 13:37",
+      "Mark 14:34",
+      "Mark 14:37",
+      "Mark 14:38",
+      "Luke 12:38",
+      "Luke 21:8",
+      "Revelation 3:3"
+    ]
+  },
+  {
+    "topic": "field",
     "count": 17,
     "verses": [
       "Matthew 6:28",
@@ -8883,29 +8689,6 @@
       "Luke 17:7",
       "Luke 17:31",
       "John 4:35"
-    ]
-  },
-  {
-    "topic": "fulfill-",
-    "count": 17,
-    "verses": [
-      "Matthew 3:15",
-      "Matthew 5:17",
-      "Matthew 13:14",
-      "Matthew 26:54",
-      "Matthew 26:56",
-      "Mark 1:15",
-      "Mark 14:49",
-      "Luke 4:21",
-      "Luke 21:22",
-      "Luke 21:24",
-      "Luke 22:16",
-      "Luke 22:37",
-      "Luke 24:44",
-      "John 7:8",
-      "John 13:18",
-      "John 15:25",
-      "John 17:12"
     ]
   },
   {
@@ -8932,53 +8715,7 @@
     ]
   },
   {
-    "topic": "happen-",
-    "count": 17,
-    "verses": [
-      "Matthew 24:6",
-      "Matthew 26:56",
-      "Mark 9:21",
-      "Mark 11:23",
-      "Mark 13:7",
-      "Mark 13:30",
-      "Luke 12:54",
-      "Luke 12:55",
-      "Luke 21:9",
-      "Luke 21:28",
-      "Luke 21:31",
-      "Luke 21:36",
-      "John 5:14",
-      "John 13:19",
-      "John 14:29",
-      "John 15:25",
-      "Revelation 1:19"
-    ]
-  },
-  {
-    "topic": "remain-",
-    "count": 17,
-    "verses": [
-      "Matthew 11:23",
-      "Luke 10:7",
-      "John 6:27",
-      "John 8:31",
-      "John 8:35",
-      "John 9:41",
-      "John 12:24",
-      "John 12:46",
-      "John 15:4",
-      "John 15:5",
-      "John 15:6",
-      "John 15:7",
-      "John 15:9",
-      "John 15:10",
-      "John 15:11",
-      "John 15:16",
-      "Revelation 3:2"
-    ]
-  },
-  {
-    "topic": "righteous",
+    "topic": "righteou",
     "count": 17,
     "verses": [
       "Matthew 9:13",
@@ -9024,7 +8761,7 @@
     ]
   },
   {
-    "topic": "seed-",
+    "topic": "seed",
     "count": 17,
     "verses": [
       "Matthew 13:4",
@@ -9092,7 +8829,7 @@
     ]
   },
   {
-    "topic": "choose-",
+    "topic": "choose",
     "count": 16,
     "verses": [
       "Matthew 20:16",
@@ -9114,7 +8851,7 @@
     ]
   },
   {
-    "topic": "commit-",
+    "topic": "commit",
     "count": 16,
     "verses": [
       "Matthew 5:27",
@@ -9136,7 +8873,7 @@
     ]
   },
   {
-    "topic": "cup-",
+    "topic": "cup",
     "count": 16,
     "verses": [
       "Matthew 10:42",
@@ -9199,6 +8936,28 @@
       "Luke 21:3",
       "John 12:8",
       "Revelation 3:17"
+    ]
+  },
+  {
+    "topic": "remain",
+    "count": 16,
+    "verses": [
+      "Luke 10:7",
+      "John 6:27",
+      "John 8:31",
+      "John 8:35",
+      "John 9:41",
+      "John 12:24",
+      "John 12:46",
+      "John 15:4",
+      "John 15:5",
+      "John 15:6",
+      "John 15:7",
+      "John 15:9",
+      "John 15:10",
+      "John 15:11",
+      "John 15:16",
+      "Revelation 3:2"
     ]
   },
   {
@@ -9267,27 +9026,6 @@
     ]
   },
   {
-    "topic": "beat-",
-    "count": 15,
-    "verses": [
-      "Matthew 7:25",
-      "Matthew 7:27",
-      "Matthew 21:35",
-      "Matthew 24:49",
-      "Mark 12:3",
-      "Mark 12:5",
-      "Mark 13:9",
-      "Luke 10:30",
-      "Luke 12:45",
-      "Luke 12:47",
-      "Luke 12:48",
-      "Luke 18:13",
-      "Luke 20:10",
-      "Luke 20:11",
-      "John 18:23"
-    ]
-  },
-  {
     "topic": "blind",
     "count": 15,
     "verses": [
@@ -9309,7 +9047,7 @@
     ]
   },
   {
-    "topic": "break-",
+    "topic": "break",
     "count": 15,
     "verses": [
       "Matthew 5:19",
@@ -9330,28 +9068,7 @@
     ]
   },
   {
-    "topic": "die-",
-    "count": 15,
-    "verses": [
-      "Matthew 26:52",
-      "Mark 9:44",
-      "Mark 9:46",
-      "Mark 9:48",
-      "Luke 15:17",
-      "Luke 16:22",
-      "Luke 20:36",
-      "John 6:49",
-      "John 6:50",
-      "John 6:58",
-      "John 8:21",
-      "John 8:24",
-      "John 11:25",
-      "John 11:26",
-      "John 12:24"
-    ]
-  },
-  {
-    "topic": "disciple-",
+    "topic": "disciple",
     "count": 15,
     "verses": [
       "Matthew 10:24",
@@ -9372,7 +9089,28 @@
     ]
   },
   {
-    "topic": "hide-",
+    "topic": "fulfil",
+    "count": 15,
+    "verses": [
+      "Matthew 13:14",
+      "Matthew 26:54",
+      "Matthew 26:56",
+      "Mark 1:15",
+      "Mark 14:49",
+      "Luke 4:21",
+      "Luke 21:22",
+      "Luke 21:24",
+      "Luke 22:16",
+      "Luke 22:37",
+      "Luke 24:44",
+      "John 7:8",
+      "John 13:18",
+      "John 15:25",
+      "John 17:12"
+    ]
+  },
+  {
+    "topic": "hide",
     "count": 15,
     "verses": [
       "Matthew 5:14",
@@ -9390,27 +9128,6 @@
       "Luke 13:21",
       "Luke 19:42",
       "Revelation 2:17"
-    ]
-  },
-  {
-    "topic": "honor-",
-    "count": 15,
-    "verses": [
-      "Matthew 13:57",
-      "Matthew 15:4",
-      "Matthew 15:6",
-      "Matthew 15:8",
-      "Matthew 19:19",
-      "Matthew 23:6",
-      "Mark 6:4",
-      "Mark 7:6",
-      "Mark 7:10",
-      "Mark 10:19",
-      "Luke 14:10",
-      "Luke 18:20",
-      "John 5:23",
-      "John 8:49",
-      "John 12:26"
     ]
   },
   {
@@ -9435,28 +9152,28 @@
     ]
   },
   {
-    "topic": "open-",
+    "topic": "pass",
     "count": 15,
     "verses": [
-      "Matthew 7:7",
-      "Matthew 7:8",
-      "Matthew 17:27",
-      "Matthew 25:11",
-      "Mark 7:34",
-      "Luke 11:9",
-      "Luke 11:10",
-      "Luke 12:36",
-      "Luke 13:25",
-      "John 1:51",
-      "John 10:3",
-      "Acts 26:18",
-      "Revelation 3:7",
-      "Revelation 3:8",
-      "Revelation 3:20"
+      "Matthew 5:18",
+      "Matthew 12:43",
+      "Matthew 15:17",
+      "Matthew 24:34",
+      "Matthew 24:35",
+      "Matthew 26:39",
+      "Matthew 26:42",
+      "Mark 13:29",
+      "Mark 13:30",
+      "Mark 13:31",
+      "Luke 11:24",
+      "Luke 16:17",
+      "Luke 16:26",
+      "Luke 21:32",
+      "Luke 21:33"
     ]
   },
   {
-    "topic": "persecute-",
+    "topic": "persecute",
     "count": 15,
     "verses": [
       "Matthew 5:10",
@@ -9477,28 +9194,7 @@
     ]
   },
   {
-    "topic": "preach-",
-    "count": 15,
-    "verses": [
-      "Matthew 10:7",
-      "Matthew 11:5",
-      "Matthew 12:41",
-      "Matthew 24:14",
-      "Matthew 26:13",
-      "Mark 1:38",
-      "Mark 13:10",
-      "Mark 14:9",
-      "Mark 16:15",
-      "Luke 4:18",
-      "Luke 4:43",
-      "Luke 7:22",
-      "Luke 11:32",
-      "Luke 16:16",
-      "Luke 24:47"
-    ]
-  },
-  {
-    "topic": "raise-",
+    "topic": "raise",
     "count": 15,
     "verses": [
       "Matthew 11:5",
@@ -9519,24 +9215,24 @@
     ]
   },
   {
-    "topic": "reveal-",
+    "topic": "repent",
     "count": 15,
     "verses": [
-      "Matthew 10:26",
-      "Matthew 11:25",
-      "Matthew 11:27",
-      "Matthew 16:17",
-      "Luke 8:17",
-      "Luke 10:21",
-      "Luke 10:22",
-      "Luke 12:2",
-      "Luke 17:30",
-      "John 3:21",
-      "John 9:3",
-      "John 14:21",
-      "John 17:6",
-      "Acts 26:16",
-      "Revelation 3:18"
+      "Matthew 4:17",
+      "Matthew 21:32",
+      "Mark 1:15",
+      "Luke 13:3",
+      "Luke 13:5",
+      "Luke 15:7",
+      "Luke 16:30",
+      "Luke 17:3",
+      "Luke 17:4",
+      "Revelation 2:5",
+      "Revelation 2:16",
+      "Revelation 2:21",
+      "Revelation 2:22",
+      "Revelation 3:3",
+      "Revelation 3:19"
     ]
   },
   {
@@ -9561,7 +9257,7 @@
     ]
   },
   {
-    "topic": "synagogue-",
+    "topic": "synagogue",
     "count": 15,
     "verses": [
       "Matthew 6:2",
@@ -9603,7 +9299,7 @@
     ]
   },
   {
-    "topic": "weep-",
+    "topic": "weep",
     "count": 15,
     "verses": [
       "Matthew 8:12",
@@ -9621,27 +9317,6 @@
       "Luke 23:28",
       "John 16:20",
       "John 20:15"
-    ]
-  },
-  {
-    "topic": "wife-",
-    "count": 15,
-    "verses": [
-      "Matthew 5:31",
-      "Matthew 5:32",
-      "Matthew 18:25",
-      "Matthew 19:5",
-      "Matthew 19:8",
-      "Matthew 19:9",
-      "Matthew 19:29",
-      "Mark 10:7",
-      "Mark 10:11",
-      "Mark 10:29",
-      "Luke 14:20",
-      "Luke 14:26",
-      "Luke 16:18",
-      "Luke 17:32",
-      "Luke 18:29"
     ]
   },
   {
@@ -9686,7 +9361,7 @@
     ]
   },
   {
-    "topic": "build-",
+    "topic": "build",
     "count": 14,
     "verses": [
       "Matthew 7:24",
@@ -9703,26 +9378,6 @@
       "Luke 14:28",
       "Luke 14:30",
       "Luke 17:28"
-    ]
-  },
-  {
-    "topic": "Christ-",
-    "count": 14,
-    "verses": [
-      "Matthew 22:42",
-      "Matthew 23:8",
-      "Matthew 23:10",
-      "Matthew 24:5",
-      "Matthew 24:23",
-      "Matthew 24:24",
-      "Mark 9:41",
-      "Mark 12:35",
-      "Mark 13:21",
-      "Mark 13:22",
-      "Luke 20:41",
-      "Luke 24:26",
-      "Luke 24:46",
-      "John 17:3"
     ]
   },
   {
@@ -9746,26 +9401,6 @@
     ]
   },
   {
-    "topic": "deny-",
-    "count": 14,
-    "verses": [
-      "Matthew 10:33",
-      "Matthew 16:24",
-      "Matthew 26:34",
-      "Matthew 26:75",
-      "Mark 8:34",
-      "Mark 14:30",
-      "Mark 14:72",
-      "Luke 9:23",
-      "Luke 12:9",
-      "Luke 22:34",
-      "Luke 22:61",
-      "John 13:38",
-      "Revelation 2:13",
-      "Revelation 3:8"
-    ]
-  },
-  {
     "topic": "five",
     "count": 14,
     "verses": [
@@ -9786,27 +9421,27 @@
     ]
   },
   {
-    "topic": "glorify-",
+    "topic": "honor",
     "count": 14,
     "verses": [
-      "Matthew 5:16",
-      "John 8:54",
-      "John 11:4",
-      "John 12:23",
-      "John 12:28",
-      "John 13:31",
-      "John 13:32",
-      "John 14:13",
-      "John 15:8",
-      "John 16:14",
-      "John 17:1",
-      "John 17:4",
-      "John 17:5",
-      "John 17:10"
+      "Matthew 13:57",
+      "Matthew 15:4",
+      "Matthew 15:6",
+      "Matthew 15:8",
+      "Matthew 19:19",
+      "Matthew 23:6",
+      "Mark 6:4",
+      "Mark 7:6",
+      "Mark 7:10",
+      "Mark 10:19",
+      "Luke 18:20",
+      "John 5:23",
+      "John 8:49",
+      "John 12:26"
     ]
   },
   {
-    "topic": "lead-",
+    "topic": "lead",
     "count": 14,
     "verses": [
       "Matthew 7:13",
@@ -9823,26 +9458,6 @@
       "Luke 21:8",
       "Luke 21:24",
       "John 10:3"
-    ]
-  },
-  {
-    "topic": "listen-",
-    "count": 14,
-    "verses": [
-      "Matthew 18:15",
-      "Matthew 18:16",
-      "Matthew 18:17",
-      "Mark 4:3",
-      "Luke 10:16",
-      "Luke 16:29",
-      "Luke 16:31",
-      "Luke 18:6",
-      "John 10:3",
-      "John 10:8",
-      "John 11:41",
-      "John 11:42",
-      "John 12:47",
-      "John 18:37"
     ]
   },
   {
@@ -9866,7 +9481,7 @@
     ]
   },
   {
-    "topic": "prepare-",
+    "topic": "prepare",
     "count": 14,
     "verses": [
       "Matthew 11:10",
@@ -9906,7 +9521,7 @@
     ]
   },
   {
-    "topic": "rejoice-",
+    "topic": "rejoice",
     "count": 14,
     "verses": [
       "Matthew 5:12",
@@ -9926,7 +9541,7 @@
     ]
   },
   {
-    "topic": "sign-",
+    "topic": "sign",
     "count": 14,
     "verses": [
       "Matthew 12:39",
@@ -9946,7 +9561,7 @@
     ]
   },
   {
-    "topic": "sinner-",
+    "topic": "sinner",
     "count": 14,
     "verses": [
       "Matthew 9:13",
@@ -9963,6 +9578,26 @@
       "Luke 15:7",
       "Luke 15:10",
       "Luke 18:13"
+    ]
+  },
+  {
+    "topic": "sow",
+    "count": 14,
+    "verses": [
+      "Matthew 6:26",
+      "Matthew 13:3",
+      "Matthew 13:27",
+      "Matthew 13:37",
+      "Matthew 25:24",
+      "Matthew 25:26",
+      "Mark 4:3",
+      "Mark 4:14",
+      "Luke 8:5",
+      "Luke 12:24",
+      "Luke 19:21",
+      "Luke 19:22",
+      "John 4:36",
+      "John 4:37"
     ]
   },
   {
@@ -10006,7 +9641,27 @@
     ]
   },
   {
-    "topic": "adultery-",
+    "topic": "wife",
+    "count": 14,
+    "verses": [
+      "Matthew 5:31",
+      "Matthew 5:32",
+      "Matthew 18:25",
+      "Matthew 19:5",
+      "Matthew 19:9",
+      "Matthew 19:29",
+      "Mark 10:7",
+      "Mark 10:11",
+      "Mark 10:29",
+      "Luke 14:20",
+      "Luke 14:26",
+      "Luke 16:18",
+      "Luke 17:32",
+      "Luke 18:29"
+    ]
+  },
+  {
+    "topic": "adultery",
     "count": 13,
     "verses": [
       "Matthew 5:27",
@@ -10025,7 +9680,7 @@
     ]
   },
   {
-    "topic": "anxious",
+    "topic": "anxiou",
     "count": 13,
     "verses": [
       "Matthew 6:25",
@@ -10041,25 +9696,6 @@
       "Luke 12:25",
       "Luke 12:26",
       "Luke 12:29"
-    ]
-  },
-  {
-    "topic": "betray-",
-    "count": 13,
-    "verses": [
-      "Matthew 26:21",
-      "Matthew 26:23",
-      "Matthew 26:24",
-      "Matthew 26:45",
-      "Matthew 26:46",
-      "Mark 14:18",
-      "Mark 14:21",
-      "Mark 14:41",
-      "Mark 14:42",
-      "Luke 22:21",
-      "Luke 22:22",
-      "Luke 22:48",
-      "John 13:21"
     ]
   },
   {
@@ -10082,7 +9718,7 @@
     ]
   },
   {
-    "topic": "demon-",
+    "topic": "demon",
     "count": 13,
     "verses": [
       "Matthew 7:22",
@@ -10101,26 +9737,26 @@
     ]
   },
   {
-    "topic": "destroy-",
+    "topic": "deny",
     "count": 13,
     "verses": [
-      "Matthew 5:17",
-      "Matthew 10:28",
-      "Matthew 22:7",
-      "Mark 2:22",
-      "Mark 12:9",
-      "Luke 5:37",
-      "Luke 9:56",
-      "Luke 12:33",
-      "Luke 17:27",
-      "Luke 17:29",
-      "Luke 20:16",
-      "John 2:19",
-      "John 10:10"
+      "Matthew 10:33",
+      "Matthew 16:24",
+      "Matthew 26:34",
+      "Matthew 26:75",
+      "Mark 8:34",
+      "Mark 14:30",
+      "Mark 14:72",
+      "Luke 9:23",
+      "Luke 12:9",
+      "Luke 22:34",
+      "Luke 22:61",
+      "Revelation 2:13",
+      "Revelation 3:8"
     ]
   },
   {
-    "topic": "door-",
+    "topic": "door",
     "count": 13,
     "verses": [
       "Matthew 6:6",
@@ -10139,7 +9775,7 @@
     ]
   },
   {
-    "topic": "enemy-",
+    "topic": "enemy",
     "count": 13,
     "verses": [
       "Matthew 5:43",
@@ -10158,26 +9794,7 @@
     ]
   },
   {
-    "topic": "fast-",
-    "count": 13,
-    "verses": [
-      "Matthew 6:16",
-      "Matthew 6:17",
-      "Matthew 6:18",
-      "Matthew 9:15",
-      "Matthew 15:32",
-      "Matthew 17:21",
-      "Mark 2:19",
-      "Mark 2:20",
-      "Mark 8:3",
-      "Mark 9:29",
-      "Luke 5:34",
-      "Luke 5:35",
-      "Luke 18:12"
-    ]
-  },
-  {
-    "topic": "feast-",
+    "topic": "feast",
     "count": 13,
     "verses": [
       "Matthew 22:2",
@@ -10196,7 +9813,7 @@
     ]
   },
   {
-    "topic": "head-",
+    "topic": "head",
     "count": 13,
     "verses": [
       "Matthew 5:36",
@@ -10215,7 +9832,7 @@
     ]
   },
   {
-    "topic": "hundred",
+    "topic": "hundre",
     "count": 13,
     "verses": [
       "Matthew 13:8",
@@ -10253,7 +9870,26 @@
     ]
   },
   {
-    "topic": "master-",
+    "topic": "listen",
+    "count": 13,
+    "verses": [
+      "Matthew 18:15",
+      "Matthew 18:16",
+      "Matthew 18:17",
+      "Mark 4:3",
+      "Luke 10:16",
+      "Luke 16:29",
+      "Luke 16:31",
+      "Luke 18:6",
+      "John 10:3",
+      "John 10:8",
+      "John 11:42",
+      "John 12:47",
+      "John 18:37"
+    ]
+  },
+  {
+    "topic": "master",
     "count": 13,
     "verses": [
       "Matthew 6:24",
@@ -10272,45 +9908,7 @@
     ]
   },
   {
-    "topic": "rest-",
-    "count": 13,
-    "verses": [
-      "Matthew 11:28",
-      "Matthew 11:29",
-      "Matthew 12:43",
-      "Matthew 22:6",
-      "Matthew 26:45",
-      "Mark 6:31",
-      "Mark 14:41",
-      "Luke 8:10",
-      "Luke 10:6",
-      "Luke 11:24",
-      "Luke 12:26",
-      "Luke 18:11",
-      "Revelation 2:24"
-    ]
-  },
-  {
-    "topic": "return-",
-    "count": 13,
-    "verses": [
-      "Matthew 10:13",
-      "Matthew 12:44",
-      "Matthew 24:18",
-      "Mark 13:16",
-      "Luke 8:39",
-      "Luke 10:6",
-      "Luke 10:35",
-      "Luke 11:25",
-      "Luke 12:36",
-      "Luke 14:12",
-      "Luke 17:4",
-      "Luke 17:18",
-      "Luke 19:12"
-    ]
-  },
-  {
-    "topic": "scripture-",
+    "topic": "scripture",
     "count": 13,
     "verses": [
       "Matthew 21:42",
@@ -10329,26 +9927,7 @@
     ]
   },
   {
-    "topic": "suffer-",
-    "count": 13,
-    "verses": [
-      "Matthew 11:12",
-      "Matthew 17:12",
-      "Matthew 24:21",
-      "Matthew 24:29",
-      "Mark 9:12",
-      "Luke 9:22",
-      "Luke 13:2",
-      "Luke 17:25",
-      "Luke 22:15",
-      "Luke 24:26",
-      "Luke 24:46",
-      "Acts 9:16",
-      "Revelation 2:10"
-    ]
-  },
-  {
-    "topic": "treasure-",
+    "topic": "treasure",
     "count": 13,
     "verses": [
       "Matthew 6:19",
@@ -10404,7 +9983,7 @@
     ]
   },
   {
-    "topic": "anything",
+    "topic": "anythe",
     "count": 12,
     "verses": [
       "Matthew 5:23",
@@ -10440,21 +10019,39 @@
     ]
   },
   {
-    "topic": "condemn-",
+    "topic": "Christ",
     "count": 12,
     "verses": [
-      "Matthew 12:7",
-      "Matthew 12:37",
-      "Matthew 12:41",
-      "Matthew 12:42",
-      "Matthew 20:18",
-      "Mark 10:33",
-      "Mark 16:16",
-      "Luke 6:37",
-      "Luke 11:31",
-      "Luke 11:32",
-      "John 8:10",
-      "John 8:11"
+      "Matthew 22:42",
+      "Matthew 23:8",
+      "Matthew 23:10",
+      "Matthew 24:5",
+      "Matthew 24:23",
+      "Mark 9:41",
+      "Mark 12:35",
+      "Mark 13:21",
+      "Luke 20:41",
+      "Luke 24:26",
+      "Luke 24:46",
+      "John 17:3"
+    ]
+  },
+  {
+    "topic": "commande",
+    "count": 12,
+    "verses": [
+      "Matthew 8:4",
+      "Matthew 15:4",
+      "Matthew 18:25",
+      "Matthew 28:20",
+      "Mark 1:44",
+      "Mark 13:34",
+      "Luke 5:14",
+      "Luke 14:22",
+      "Luke 17:9",
+      "Luke 17:10",
+      "Luke 19:15",
+      "John 14:31"
     ]
   },
   {
@@ -10476,25 +10073,7 @@
     ]
   },
   {
-    "topic": "depart-",
-    "count": 12,
-    "verses": [
-      "Matthew 7:23",
-      "Matthew 25:41",
-      "Mark 6:10",
-      "Mark 6:11",
-      "Luke 9:4",
-      "Luke 9:5",
-      "Luke 10:30",
-      "Luke 10:35",
-      "Luke 13:27",
-      "Luke 21:21",
-      "Acts 1:4",
-      "Acts 22:21"
-    ]
-  },
-  {
-    "topic": "food-",
+    "topic": "food",
     "count": 12,
     "verses": [
       "Matthew 6:25",
@@ -10512,7 +10091,7 @@
     ]
   },
   {
-    "topic": "gift-",
+    "topic": "gift",
     "count": 12,
     "verses": [
       "Matthew 5:23",
@@ -10527,6 +10106,24 @@
       "Luke 12:33",
       "Luke 21:4",
       "John 4:10"
+    ]
+  },
+  {
+    "topic": "happen",
+    "count": 12,
+    "verses": [
+      "Matthew 24:6",
+      "Mark 13:7",
+      "Mark 13:30",
+      "Luke 12:54",
+      "Luke 12:55",
+      "Luke 21:9",
+      "Luke 21:28",
+      "Luke 21:36",
+      "John 5:14",
+      "John 13:19",
+      "John 14:29",
+      "Revelation 1:19"
     ]
   },
   {
@@ -10548,60 +10145,6 @@
     ]
   },
   {
-    "topic": "lift-",
-    "count": 12,
-    "verses": [
-      "Matthew 12:11",
-      "Matthew 23:4",
-      "Luke 11:46",
-      "Luke 16:23",
-      "Luke 18:13",
-      "Luke 21:28",
-      "John 3:14",
-      "John 4:35",
-      "John 8:28",
-      "John 12:32",
-      "John 12:34",
-      "John 13:18"
-    ]
-  },
-  {
-    "topic": "look-",
-    "count": 12,
-    "verses": [
-      "Mark 13:21",
-      "Luke 2:49",
-      "Luke 9:62",
-      "Luke 13:7",
-      "Luke 17:21",
-      "Luke 17:23",
-      "Luke 21:28",
-      "John 1:38",
-      "John 4:35",
-      "John 18:4",
-      "John 18:7",
-      "John 20:15"
-    ]
-  },
-  {
-    "topic": "marry-",
-    "count": 12,
-    "verses": [
-      "Matthew 5:32",
-      "Matthew 19:9",
-      "Matthew 22:30",
-      "Matthew 24:38",
-      "Mark 10:11",
-      "Mark 10:12",
-      "Mark 12:25",
-      "Luke 14:20",
-      "Luke 16:18",
-      "Luke 17:27",
-      "Luke 20:34",
-      "Luke 20:35"
-    ]
-  },
-  {
     "topic": "near",
     "count": 12,
     "verses": [
@@ -10620,25 +10163,7 @@
     ]
   },
   {
-    "topic": "perish-",
-    "count": 12,
-    "verses": [
-      "Matthew 5:29",
-      "Matthew 5:30",
-      "Matthew 18:14",
-      "Luke 11:51",
-      "Luke 13:3",
-      "Luke 13:5",
-      "Luke 13:33",
-      "Luke 21:18",
-      "John 3:15",
-      "John 3:16",
-      "John 6:27",
-      "John 10:28"
-    ]
-  },
-  {
-    "topic": "priest-",
+    "topic": "priest",
     "count": 12,
     "verses": [
       "Matthew 8:4",
@@ -10656,7 +10181,7 @@
     ]
   },
   {
-    "topic": "produce-",
+    "topic": "produce",
     "count": 12,
     "verses": [
       "Matthew 7:17",
@@ -10674,7 +10199,43 @@
     ]
   },
   {
-    "topic": "sell-",
+    "topic": "rest",
+    "count": 12,
+    "verses": [
+      "Matthew 11:28",
+      "Matthew 11:29",
+      "Matthew 12:43",
+      "Matthew 22:6",
+      "Mark 6:31",
+      "Mark 14:41",
+      "Luke 8:10",
+      "Luke 10:6",
+      "Luke 11:24",
+      "Luke 12:26",
+      "Luke 18:11",
+      "Revelation 2:24"
+    ]
+  },
+  {
+    "topic": "return",
+    "count": 12,
+    "verses": [
+      "Matthew 10:13",
+      "Matthew 12:44",
+      "Matthew 24:18",
+      "Mark 13:16",
+      "Luke 8:39",
+      "Luke 10:6",
+      "Luke 10:35",
+      "Luke 11:25",
+      "Luke 12:36",
+      "Luke 14:12",
+      "Luke 17:4",
+      "Luke 19:12"
+    ]
+  },
+  {
+    "topic": "sell",
     "count": 12,
     "verses": [
       "Matthew 10:29",
@@ -10692,7 +10253,7 @@
     ]
   },
   {
-    "topic": "serve-",
+    "topic": "serve",
     "count": 12,
     "verses": [
       "Matthew 4:10",
@@ -10746,21 +10307,37 @@
     ]
   },
   {
-    "topic": "turn-",
-    "count": 12,
+    "topic": "answer",
+    "count": 11,
     "verses": [
-      "Matthew 5:39",
-      "Matthew 5:42",
-      "Matthew 7:6",
-      "Matthew 13:15",
-      "Matthew 18:3",
-      "Mark 4:12",
-      "Luke 11:24",
-      "Luke 17:31",
-      "Luke 21:13",
-      "Luke 22:32",
-      "John 16:20",
-      "Acts 26:18"
+      "Matthew 25:37",
+      "Matthew 25:40",
+      "Matthew 25:44",
+      "Matthew 25:45",
+      "Mark 11:29",
+      "Mark 11:30",
+      "Luke 11:7",
+      "Luke 12:11",
+      "Luke 13:25",
+      "Luke 21:14",
+      "Luke 22:68"
+    ]
+  },
+  {
+    "topic": "beat",
+    "count": 11,
+    "verses": [
+      "Matthew 7:25",
+      "Matthew 7:27",
+      "Matthew 21:35",
+      "Matthew 24:49",
+      "Mark 12:3",
+      "Luke 10:30",
+      "Luke 12:45",
+      "Luke 18:13",
+      "Luke 20:10",
+      "Luke 20:11",
+      "John 18:23"
     ]
   },
   {
@@ -10781,7 +10358,24 @@
     ]
   },
   {
-    "topic": "divide-",
+    "topic": "die",
+    "count": 11,
+    "verses": [
+      "Matthew 26:52",
+      "Mark 9:44",
+      "Mark 9:46",
+      "Mark 9:48",
+      "Luke 20:36",
+      "John 6:50",
+      "John 8:21",
+      "John 8:24",
+      "John 11:25",
+      "John 11:26",
+      "John 12:24"
+    ]
+  },
+  {
+    "topic": "divide",
     "count": 11,
     "verses": [
       "Matthew 12:25",
@@ -10829,23 +10423,6 @@
       "Luke 6:26",
       "Luke 18:20",
       "Revelation 2:2"
-    ]
-  },
-  {
-    "topic": "fill-",
-    "count": 11,
-    "verses": [
-      "Matthew 5:6",
-      "Matthew 13:48",
-      "Matthew 22:10",
-      "Matthew 23:32",
-      "Mark 7:27",
-      "Luke 6:21",
-      "Luke 14:23",
-      "Luke 15:16",
-      "John 2:7",
-      "John 6:26",
-      "John 16:6"
     ]
   },
   {
@@ -10900,7 +10477,24 @@
     ]
   },
   {
-    "topic": "piece-",
+    "topic": "perish",
+    "count": 11,
+    "verses": [
+      "Matthew 5:29",
+      "Matthew 5:30",
+      "Matthew 18:14",
+      "Luke 13:3",
+      "Luke 13:5",
+      "Luke 13:33",
+      "Luke 21:18",
+      "John 3:15",
+      "John 3:16",
+      "John 6:27",
+      "John 10:28"
+    ]
+  },
+  {
+    "topic": "piece",
     "count": 11,
     "verses": [
       "Matthew 7:6",
@@ -10934,7 +10528,24 @@
     ]
   },
   {
-    "topic": "room-",
+    "topic": "reveale",
+    "count": 11,
+    "verses": [
+      "Matthew 10:26",
+      "Matthew 11:25",
+      "Matthew 16:17",
+      "Luke 8:17",
+      "Luke 10:21",
+      "Luke 12:2",
+      "Luke 17:30",
+      "John 3:21",
+      "John 9:3",
+      "John 17:6",
+      "Revelation 3:18"
+    ]
+  },
+  {
+    "topic": "room",
     "count": 11,
     "verses": [
       "Matthew 6:6",
@@ -10951,7 +10562,7 @@
     ]
   },
   {
-    "topic": "sleep-",
+    "topic": "sleep",
     "count": 11,
     "verses": [
       "Matthew 9:24",
@@ -11002,7 +10613,7 @@
     ]
   },
   {
-    "topic": "trouble-",
+    "topic": "trouble",
     "count": 11,
     "verses": [
       "Matthew 24:6",
@@ -11036,7 +10647,7 @@
     ]
   },
   {
-    "topic": "wedding",
+    "topic": "wed",
     "count": 11,
     "verses": [
       "Matthew 22:2",
@@ -11067,6 +10678,22 @@
       "Matthew 25:9",
       "Luke 10:21",
       "Luke 12:42"
+    ]
+  },
+  {
+    "topic": "aske",
+    "count": 10,
+    "verses": [
+      "Matthew 13:28",
+      "Matthew 20:22",
+      "Mark 9:16",
+      "Mark 10:38",
+      "Luke 11:9",
+      "Luke 12:48",
+      "Luke 15:26",
+      "Luke 22:31",
+      "John 4:10",
+      "John 16:24"
     ]
   },
   {
@@ -11102,22 +10729,6 @@
     ]
   },
   {
-    "topic": "buy-",
-    "count": 10,
-    "verses": [
-      "Matthew 13:44",
-      "Matthew 13:46",
-      "Matthew 25:9",
-      "Matthew 25:10",
-      "Luke 14:18",
-      "Luke 14:19",
-      "Luke 17:28",
-      "Luke 22:36",
-      "John 6:5",
-      "Revelation 3:18"
-    ]
-  },
-  {
     "topic": "clean",
     "count": 10,
     "verses": [
@@ -11134,7 +10745,7 @@
     ]
   },
   {
-    "topic": "collector-",
+    "topic": "collector",
     "count": 10,
     "verses": [
       "Matthew 5:46",
@@ -11150,7 +10761,23 @@
     ]
   },
   {
-    "topic": "fig-",
+    "topic": "depart",
+    "count": 10,
+    "verses": [
+      "Matthew 7:23",
+      "Matthew 25:41",
+      "Mark 6:10",
+      "Mark 6:11",
+      "Luke 9:4",
+      "Luke 9:5",
+      "Luke 13:27",
+      "Luke 21:21",
+      "Acts 1:4",
+      "Acts 22:21"
+    ]
+  },
+  {
+    "topic": "fig",
     "count": 10,
     "verses": [
       "Matthew 7:16",
@@ -11166,7 +10793,23 @@
     ]
   },
   {
-    "topic": "Gentile-",
+    "topic": "gathere",
+    "count": 10,
+    "verses": [
+      "Matthew 13:40",
+      "Matthew 13:47",
+      "Matthew 13:48",
+      "Matthew 18:20",
+      "Matthew 22:10",
+      "Matthew 23:37",
+      "Matthew 25:24",
+      "Matthew 25:32",
+      "Luke 15:13",
+      "Luke 17:37"
+    ]
+  },
+  {
+    "topic": "Gentile",
     "count": 10,
     "verses": [
       "Matthew 6:7",
@@ -11214,23 +10857,7 @@
     ]
   },
   {
-    "topic": "heal-",
-    "count": 10,
-    "verses": [
-      "Matthew 8:7",
-      "Matthew 10:8",
-      "Matthew 13:15",
-      "Luke 4:18",
-      "Luke 4:23",
-      "Luke 8:50",
-      "Luke 10:9",
-      "Luke 14:3",
-      "Luke 17:19",
-      "Luke 18:42"
-    ]
-  },
-  {
-    "topic": "hold-",
+    "topic": "hold",
     "count": 10,
     "verses": [
       "Mark 7:8",
@@ -11246,7 +10873,7 @@
     ]
   },
   {
-    "topic": "invite-",
+    "topic": "invite",
     "count": 10,
     "verses": [
       "Matthew 22:3",
@@ -11294,7 +10921,7 @@
     ]
   },
   {
-    "topic": "parable-",
+    "topic": "parable",
     "count": 10,
     "verses": [
       "Matthew 13:13",
@@ -11307,6 +10934,22 @@
       "Mark 13:28",
       "Luke 8:10",
       "Luke 8:11"
+    ]
+  },
+  {
+    "topic": "preache",
+    "count": 10,
+    "verses": [
+      "Matthew 11:5",
+      "Matthew 12:41",
+      "Matthew 24:14",
+      "Matthew 26:13",
+      "Mark 13:10",
+      "Mark 14:9",
+      "Luke 7:22",
+      "Luke 11:32",
+      "Luke 16:16",
+      "Luke 24:47"
     ]
   },
   {
@@ -11326,7 +10969,7 @@
     ]
   },
   {
-    "topic": "robber-",
+    "topic": "robber",
     "count": 10,
     "verses": [
       "Matthew 21:13",
@@ -11374,22 +11017,6 @@
     ]
   },
   {
-    "topic": "shake-",
-    "count": 10,
-    "verses": [
-      "Matthew 10:14",
-      "Matthew 11:7",
-      "Matthew 24:29",
-      "Mark 6:11",
-      "Mark 13:25",
-      "Luke 6:38",
-      "Luke 6:48",
-      "Luke 7:24",
-      "Luke 9:5",
-      "Luke 21:26"
-    ]
-  },
-  {
     "topic": "sick",
     "count": 10,
     "verses": [
@@ -11422,7 +11049,39 @@
     ]
   },
   {
-    "topic": "sword-",
+    "topic": "sown",
+    "count": 10,
+    "verses": [
+      "Matthew 13:19",
+      "Matthew 13:20",
+      "Matthew 13:22",
+      "Matthew 13:23",
+      "Mark 4:15",
+      "Mark 4:16",
+      "Mark 4:18",
+      "Mark 4:20",
+      "Mark 4:31",
+      "Mark 4:32"
+    ]
+  },
+  {
+    "topic": "suffer",
+    "count": 10,
+    "verses": [
+      "Matthew 11:12",
+      "Matthew 17:12",
+      "Mark 9:12",
+      "Luke 9:22",
+      "Luke 17:25",
+      "Luke 22:15",
+      "Luke 24:26",
+      "Luke 24:46",
+      "Acts 9:16",
+      "Revelation 2:10"
+    ]
+  },
+  {
+    "topic": "sword",
     "count": 10,
     "verses": [
       "Matthew 10:34",
@@ -11454,6 +11113,22 @@
     ]
   },
   {
+    "topic": "turn",
+    "count": 10,
+    "verses": [
+      "Matthew 5:39",
+      "Matthew 5:42",
+      "Matthew 7:6",
+      "Matthew 13:15",
+      "Matthew 18:3",
+      "Mark 4:12",
+      "Luke 11:24",
+      "Luke 17:31",
+      "Luke 21:13",
+      "Acts 26:18"
+    ]
+  },
+  {
     "topic": "age",
     "count": 9,
     "verses": [
@@ -11469,18 +11144,18 @@
     ]
   },
   {
-    "topic": "allow-",
+    "topic": "answere",
     "count": 9,
     "verses": [
-      "Matthew 3:15",
-      "Matthew 19:8",
-      "Matthew 19:14",
-      "Matthew 23:14",
-      "Matthew 24:43",
-      "Mark 7:12",
-      "Mark 10:14",
-      "Luke 12:39",
-      "Luke 18:16"
+      "Matthew 20:13",
+      "Matthew 21:29",
+      "Matthew 21:30",
+      "Matthew 25:9",
+      "Matthew 25:12",
+      "Matthew 25:26",
+      "Luke 10:28",
+      "Luke 13:8",
+      "Luke 15:29"
     ]
   },
   {
@@ -11499,7 +11174,7 @@
     ]
   },
   {
-    "topic": "bind-",
+    "topic": "bind",
     "count": 9,
     "verses": [
       "Matthew 12:29",
@@ -11514,7 +11189,7 @@
     ]
   },
   {
-    "topic": "branch-",
+    "topic": "branch",
     "count": 9,
     "verses": [
       "Matthew 13:32",
@@ -11544,6 +11219,21 @@
     ]
   },
   {
+    "topic": "condemn",
+    "count": 9,
+    "verses": [
+      "Matthew 12:41",
+      "Matthew 12:42",
+      "Matthew 20:18",
+      "Mark 10:33",
+      "Luke 6:37",
+      "Luke 11:31",
+      "Luke 11:32",
+      "John 8:10",
+      "John 8:11"
+    ]
+  },
+  {
     "topic": "cut",
     "count": 9,
     "verses": [
@@ -11559,7 +11249,7 @@
     ]
   },
   {
-    "topic": "daughter-",
+    "topic": "daughter",
     "count": 9,
     "verses": [
       "Matthew 9:22",
@@ -11589,7 +11279,7 @@
     ]
   },
   {
-    "topic": "feed-",
+    "topic": "feed",
     "count": 9,
     "verses": [
       "Matthew 6:26",
@@ -11634,7 +11324,7 @@
     ]
   },
   {
-    "topic": "land-",
+    "topic": "land",
     "count": 9,
     "verses": [
       "Matthew 10:15",
@@ -11664,6 +11354,21 @@
     ]
   },
   {
+    "topic": "marry",
+    "count": 9,
+    "verses": [
+      "Matthew 5:32",
+      "Matthew 19:9",
+      "Matthew 22:30",
+      "Mark 10:11",
+      "Mark 10:12",
+      "Mark 12:25",
+      "Luke 16:18",
+      "Luke 20:34",
+      "Luke 20:35"
+    ]
+  },
+  {
     "topic": "mean",
     "count": 9,
     "verses": [
@@ -11679,7 +11384,7 @@
     ]
   },
   {
-    "topic": "mountain-",
+    "topic": "mountain",
     "count": 9,
     "verses": [
       "Matthew 17:20",
@@ -11694,7 +11399,7 @@
     ]
   },
   {
-    "topic": "overcome-",
+    "topic": "overcome",
     "count": 9,
     "verses": [
       "Luke 11:22",
@@ -11709,7 +11414,7 @@
     ]
   },
   {
-    "topic": "pay-",
+    "topic": "pay",
     "count": 9,
     "verses": [
       "Matthew 5:26",
@@ -11724,7 +11429,7 @@
     ]
   },
   {
-    "topic": "perhaps",
+    "topic": "perhap",
     "count": 9,
     "verses": [
       "Matthew 5:25",
@@ -11739,7 +11444,7 @@
     ]
   },
   {
-    "topic": "prayer-",
+    "topic": "prayer",
     "count": 9,
     "verses": [
       "Matthew 17:21",
@@ -11754,7 +11459,7 @@
     ]
   },
   {
-    "topic": "prison-",
+    "topic": "prison",
     "count": 9,
     "verses": [
       "Matthew 5:25",
@@ -11781,51 +11486,6 @@
       "Acts 22:18",
       "Revelation 2:16",
       "Revelation 3:11"
-    ]
-  },
-  {
-    "topic": "reap-",
-    "count": 9,
-    "verses": [
-      "Matthew 6:26",
-      "Matthew 25:24",
-      "Matthew 25:26",
-      "Luke 12:24",
-      "Luke 19:21",
-      "Luke 19:22",
-      "John 4:36",
-      "John 4:37",
-      "John 4:38"
-    ]
-  },
-  {
-    "topic": "reason-",
-    "count": 9,
-    "verses": [
-      "Matthew 16:8",
-      "Mark 1:38",
-      "Mark 2:8",
-      "Mark 8:17",
-      "Luke 4:43",
-      "Luke 5:22",
-      "Luke 12:17",
-      "Luke 20:14",
-      "John 18:37"
-    ]
-  },
-  {
-    "topic": "scatter-",
-    "count": 9,
-    "verses": [
-      "Matthew 12:30",
-      "Matthew 21:44",
-      "Matthew 25:24",
-      "Matthew 25:26",
-      "Matthew 26:31",
-      "Mark 14:27",
-      "Luke 11:23",
-      "John 10:12",
-      "John 16:32"
     ]
   },
   {
@@ -11859,7 +11519,7 @@
     ]
   },
   {
-    "topic": "soul-",
+    "topic": "soul",
     "count": 9,
     "verses": [
       "Matthew 10:28",
@@ -11874,22 +11534,7 @@
     ]
   },
   {
-    "topic": "stay-",
-    "count": 9,
-    "verses": [
-      "Matthew 10:11",
-      "Matthew 26:38",
-      "Mark 6:10",
-      "Mark 8:2",
-      "Mark 14:34",
-      "Luke 9:4",
-      "Luke 19:5",
-      "John 21:22",
-      "John 21:23"
-    ]
-  },
-  {
-    "topic": "talent-",
+    "topic": "talent",
     "count": 9,
     "verses": [
       "Matthew 18:24",
@@ -11904,22 +11549,7 @@
     ]
   },
   {
-    "topic": "thief-",
-    "count": 9,
-    "verses": [
-      "Matthew 6:19",
-      "Matthew 6:20",
-      "Matthew 24:43",
-      "Luke 12:33",
-      "Luke 12:39",
-      "John 10:1",
-      "John 10:8",
-      "John 10:10",
-      "Revelation 3:3"
-    ]
-  },
-  {
-    "topic": "widow-",
+    "topic": "widow",
     "count": 9,
     "verses": [
       "Matthew 23:13",
@@ -11964,7 +11594,7 @@
     ]
   },
   {
-    "topic": "according",
+    "topic": "accorde",
     "count": 8,
     "verses": [
       "Matthew 9:29",
@@ -11992,7 +11622,7 @@
     ]
   },
   {
-    "topic": "baptize-",
+    "topic": "baptize",
     "count": 8,
     "verses": [
       "Matthew 20:22",
@@ -12006,7 +11636,21 @@
     ]
   },
   {
-    "topic": "cleanse-",
+    "topic": "betray",
+    "count": 8,
+    "verses": [
+      "Matthew 26:21",
+      "Matthew 26:23",
+      "Matthew 26:46",
+      "Mark 14:18",
+      "Mark 14:42",
+      "Luke 22:21",
+      "Luke 22:48",
+      "John 13:21"
+    ]
+  },
+  {
+    "topic": "cleanse",
     "count": 8,
     "verses": [
       "Matthew 10:8",
@@ -12020,7 +11664,7 @@
     ]
   },
   {
-    "topic": "crow-",
+    "topic": "crow",
     "count": 8,
     "verses": [
       "Matthew 26:34",
@@ -12034,7 +11678,7 @@
     ]
   },
   {
-    "topic": "defile-",
+    "topic": "defile",
     "count": 8,
     "verses": [
       "Matthew 15:11",
@@ -12048,35 +11692,63 @@
     ]
   },
   {
-    "topic": "free-",
+    "topic": "destroy",
     "count": 8,
     "verses": [
-      "Luke 6:37",
-      "Luke 13:12",
-      "Luke 13:15",
-      "Luke 13:16",
-      "John 8:32",
-      "John 8:33",
-      "John 8:36",
-      "John 11:44"
+      "Matthew 5:17",
+      "Matthew 10:28",
+      "Mark 12:9",
+      "Luke 9:56",
+      "Luke 12:33",
+      "Luke 20:16",
+      "John 2:19",
+      "John 10:10"
     ]
   },
   {
-    "topic": "gain-",
+    "topic": "fast",
     "count": 8,
     "verses": [
-      "Matthew 16:26",
-      "Matthew 18:15",
-      "Matthew 25:17",
-      "Matthew 25:20",
-      "Matthew 25:22",
-      "Mark 8:36",
-      "Luke 9:25",
-      "Luke 19:15"
+      "Matthew 6:16",
+      "Matthew 6:17",
+      "Matthew 9:15",
+      "Mark 2:19",
+      "Mark 2:20",
+      "Luke 5:34",
+      "Luke 5:35",
+      "Luke 18:12"
     ]
   },
   {
-    "topic": "laborer-",
+    "topic": "fil",
+    "count": 8,
+    "verses": [
+      "Matthew 5:6",
+      "Matthew 13:48",
+      "Matthew 22:10",
+      "Mark 7:27",
+      "Luke 6:21",
+      "Luke 14:23",
+      "John 6:26",
+      "John 16:6"
+    ]
+  },
+  {
+    "topic": "glorifi",
+    "count": 8,
+    "verses": [
+      "John 11:4",
+      "John 12:23",
+      "John 13:31",
+      "John 13:32",
+      "John 14:13",
+      "John 15:8",
+      "John 17:4",
+      "John 17:10"
+    ]
+  },
+  {
+    "topic": "laborer",
     "count": 8,
     "verses": [
       "Matthew 9:37",
@@ -12132,7 +11804,7 @@
     ]
   },
   {
-    "topic": "marketplace-",
+    "topic": "marketplace",
     "count": 8,
     "verses": [
       "Matthew 11:16",
@@ -12146,7 +11818,7 @@
     ]
   },
   {
-    "topic": "neighbor-",
+    "topic": "neighbor",
     "count": 8,
     "verses": [
       "Matthew 5:43",
@@ -12160,7 +11832,7 @@
     ]
   },
   {
-    "topic": "night-",
+    "topic": "night",
     "count": 8,
     "verses": [
       "Matthew 12:40",
@@ -12174,17 +11846,17 @@
     ]
   },
   {
-    "topic": "offer-",
+    "topic": "open",
     "count": 8,
     "verses": [
-      "Matthew 5:23",
-      "Matthew 5:24",
-      "Matthew 8:4",
-      "Matthew 19:18",
-      "Mark 1:44",
-      "Luke 5:14",
-      "Luke 6:29",
-      "John 16:2"
+      "Matthew 25:11",
+      "Luke 12:36",
+      "Luke 13:25",
+      "John 10:3",
+      "Acts 26:18",
+      "Revelation 3:7",
+      "Revelation 3:8",
+      "Revelation 3:20"
     ]
   },
   {
@@ -12202,7 +11874,7 @@
     ]
   },
   {
-    "topic": "perceive-",
+    "topic": "perceive",
     "count": 8,
     "verses": [
       "Matthew 13:14",
@@ -12241,20 +11913,6 @@
       "Luke 12:40",
       "Luke 14:17",
       "John 7:6"
-    ]
-  },
-  {
-    "topic": "reject-",
-    "count": 8,
-    "verses": [
-      "Matthew 21:42",
-      "Mark 7:9",
-      "Mark 12:10",
-      "Luke 9:22",
-      "Luke 10:16",
-      "Luke 17:25",
-      "Luke 20:17",
-      "John 12:48"
     ]
   },
   {
@@ -12300,7 +11958,7 @@
     ]
   },
   {
-    "topic": "shut-",
+    "topic": "shut",
     "count": 8,
     "verses": [
       "Matthew 6:6",
@@ -12314,7 +11972,7 @@
     ]
   },
   {
-    "topic": "star-",
+    "topic": "star",
     "count": 8,
     "verses": [
       "Matthew 24:29",
@@ -12325,6 +11983,20 @@
       "Revelation 2:28",
       "Revelation 3:1",
       "Revelation 22:16"
+    ]
+  },
+  {
+    "topic": "stay",
+    "count": 8,
+    "verses": [
+      "Matthew 10:11",
+      "Matthew 26:38",
+      "Mark 6:10",
+      "Mark 14:34",
+      "Luke 9:4",
+      "Luke 19:5",
+      "John 21:22",
+      "John 21:23"
     ]
   },
   {
@@ -12342,7 +12014,7 @@
     ]
   },
   {
-    "topic": "tooth-",
+    "topic": "tooth",
     "count": 8,
     "verses": [
       "Matthew 5:38",
@@ -12356,7 +12028,7 @@
     ]
   },
   {
-    "topic": "wind-",
+    "topic": "wind",
     "count": 8,
     "verses": [
       "Matthew 7:25",
@@ -12370,7 +12042,7 @@
     ]
   },
   {
-    "topic": "witness-",
+    "topic": "witness",
     "count": 8,
     "verses": [
       "Matthew 18:16",
@@ -12397,20 +12069,7 @@
     ]
   },
   {
-    "topic": "accomplish-",
-    "count": 7,
-    "verses": [
-      "Matthew 5:18",
-      "Matthew 24:34",
-      "Luke 12:50",
-      "Luke 21:32",
-      "John 4:34",
-      "John 5:36",
-      "John 17:4"
-    ]
-  },
-  {
-    "topic": "afterward-",
+    "topic": "afterward",
     "count": 7,
     "verses": [
       "Matthew 21:29",
@@ -12449,7 +12108,7 @@
     ]
   },
   {
-    "topic": "basket-",
+    "topic": "basket",
     "count": 7,
     "verses": [
       "Matthew 5:15",
@@ -12462,7 +12121,7 @@
     ]
   },
   {
-    "topic": "care-",
+    "topic": "care",
     "count": 7,
     "verses": [
       "Matthew 13:22",
@@ -12472,19 +12131,6 @@
       "Luke 10:35",
       "Luke 21:34",
       "John 10:13"
-    ]
-  },
-  {
-    "topic": "carry-",
-    "count": 7,
-    "verses": [
-      "Mark 14:13",
-      "Luke 10:4",
-      "Luke 11:46",
-      "Luke 15:5",
-      "Luke 16:22",
-      "Luke 22:10",
-      "John 21:18"
     ]
   },
   {
@@ -12498,19 +12144,6 @@
       "Luke 8:48",
       "John 16:33",
       "Acts 23:11"
-    ]
-  },
-  {
-    "topic": "consider-",
-    "count": 7,
-    "verses": [
-      "Matthew 6:28",
-      "Matthew 7:3",
-      "Luke 6:41",
-      "Luke 12:24",
-      "Luke 12:27",
-      "Luke 14:31",
-      "Luke 20:35"
     ]
   },
   {
@@ -12540,32 +12173,6 @@
     ]
   },
   {
-    "topic": "devour-",
-    "count": 7,
-    "verses": [
-      "Matthew 13:4",
-      "Matthew 23:13",
-      "Mark 4:4",
-      "Mark 12:40",
-      "Luke 8:5",
-      "Luke 15:30",
-      "Luke 20:47"
-    ]
-  },
-  {
-    "topic": "dwell-",
-    "count": 7,
-    "verses": [
-      "Matthew 12:45",
-      "Luke 11:21",
-      "Luke 11:26",
-      "Luke 13:4",
-      "Luke 21:35",
-      "Revelation 2:13",
-      "Revelation 3:10"
-    ]
-  },
-  {
     "topic": "easier",
     "count": 7,
     "verses": [
@@ -12592,7 +12199,7 @@
     ]
   },
   {
-    "topic": "flee-",
+    "topic": "flee",
     "count": 7,
     "verses": [
       "Matthew 10:23",
@@ -12631,7 +12238,7 @@
     ]
   },
   {
-    "topic": "garment-",
+    "topic": "garment",
     "count": 7,
     "verses": [
       "Matthew 9:16",
@@ -12641,6 +12248,32 @@
       "Revelation 3:4",
       "Revelation 3:5",
       "Revelation 3:18"
+    ]
+  },
+  {
+    "topic": "glorify",
+    "count": 7,
+    "verses": [
+      "Matthew 5:16",
+      "John 8:54",
+      "John 12:28",
+      "John 13:32",
+      "John 16:14",
+      "John 17:1",
+      "John 17:5"
+    ]
+  },
+  {
+    "topic": "gone",
+    "count": 7,
+    "verses": [
+      "Matthew 10:23",
+      "Matthew 12:43",
+      "Matthew 18:12",
+      "Matthew 18:13",
+      "Mark 7:29",
+      "Luke 8:46",
+      "Luke 11:24"
     ]
   },
   {
@@ -12657,6 +12290,19 @@
     ]
   },
   {
+    "topic": "heal",
+    "count": 7,
+    "verses": [
+      "Matthew 8:7",
+      "Matthew 10:8",
+      "Matthew 13:15",
+      "Luke 4:18",
+      "Luke 4:23",
+      "Luke 10:9",
+      "Luke 14:3"
+    ]
+  },
+  {
     "topic": "heavenly",
     "count": 7,
     "verses": [
@@ -12670,7 +12316,7 @@
     ]
   },
   {
-    "topic": "hire-",
+    "topic": "hire",
     "count": 7,
     "verses": [
       "Matthew 20:1",
@@ -12680,19 +12326,6 @@
       "Luke 15:19",
       "John 10:12",
       "John 10:13"
-    ]
-  },
-  {
-    "topic": "knock-",
-    "count": 7,
-    "verses": [
-      "Matthew 7:7",
-      "Matthew 7:8",
-      "Luke 11:9",
-      "Luke 11:10",
-      "Luke 12:36",
-      "Luke 13:25",
-      "Revelation 3:20"
     ]
   },
   {
@@ -12709,7 +12342,20 @@
     ]
   },
   {
-    "topic": "measure-",
+    "topic": "looke",
+    "count": 7,
+    "verses": [
+      "Luke 2:49",
+      "Luke 9:62",
+      "Luke 13:7",
+      "John 1:38",
+      "John 18:4",
+      "John 18:7",
+      "John 20:15"
+    ]
+  },
+  {
+    "topic": "measure",
     "count": 7,
     "verses": [
       "Matthew 5:15",
@@ -12748,29 +12394,42 @@
     ]
   },
   {
-    "topic": "plant-",
+    "topic": "offer",
     "count": 7,
     "verses": [
-      "Matthew 15:13",
-      "Matthew 21:33",
-      "Mark 12:1",
-      "Luke 13:6",
-      "Luke 17:6",
-      "Luke 17:28",
-      "Luke 20:9"
+      "Matthew 5:24",
+      "Matthew 8:4",
+      "Matthew 19:18",
+      "Mark 1:44",
+      "Luke 5:14",
+      "Luke 6:29",
+      "John 16:2"
     ]
   },
   {
-    "topic": "proceed-",
+    "topic": "opene",
     "count": 7,
     "verses": [
-      "Matthew 4:4",
-      "Matthew 15:11",
-      "Matthew 15:18",
-      "Mark 7:15",
-      "Mark 7:20",
-      "Mark 7:21",
-      "John 15:26"
+      "Matthew 7:7",
+      "Matthew 7:8",
+      "Matthew 17:27",
+      "Mark 7:34",
+      "Luke 11:9",
+      "Luke 11:10",
+      "John 1:51"
+    ]
+  },
+  {
+    "topic": "reap",
+    "count": 7,
+    "verses": [
+      "Matthew 6:26",
+      "Matthew 25:26",
+      "Luke 12:24",
+      "Luke 19:21",
+      "John 4:36",
+      "John 4:37",
+      "John 4:38"
     ]
   },
   {
@@ -12800,32 +12459,6 @@
     ]
   },
   {
-    "topic": "season-",
-    "count": 7,
-    "verses": [
-      "Matthew 21:34",
-      "Matthew 24:45",
-      "Mark 9:49",
-      "Mark 9:50",
-      "Luke 14:34",
-      "Luke 20:10",
-      "Acts 1:7"
-    ]
-  },
-  {
-    "topic": "seat-",
-    "count": 7,
-    "verses": [
-      "Matthew 23:2",
-      "Matthew 23:6",
-      "Mark 12:39",
-      "Luke 11:43",
-      "Luke 14:8",
-      "Luke 20:46",
-      "Luke 22:69"
-    ]
-  },
-  {
     "topic": "sexual",
     "count": 7,
     "verses": [
@@ -12852,6 +12485,19 @@
     ]
   },
   {
+    "topic": "sowe",
+    "count": 7,
+    "verses": [
+      "Matthew 13:4",
+      "Matthew 13:24",
+      "Matthew 13:25",
+      "Matthew 13:31",
+      "Matthew 13:39",
+      "Mark 4:4",
+      "Luke 8:5"
+    ]
+  },
+  {
     "topic": "sun",
     "count": 7,
     "verses": [
@@ -12865,7 +12511,7 @@
     ]
   },
   {
-    "topic": "swear-",
+    "topic": "swear",
     "count": 7,
     "verses": [
       "Matthew 5:34",
@@ -12891,19 +12537,6 @@
     ]
   },
   {
-    "topic": "test-",
-    "count": 7,
-    "verses": [
-      "Matthew 4:7",
-      "Matthew 22:18",
-      "Mark 12:15",
-      "Luke 20:23",
-      "Revelation 2:2",
-      "Revelation 2:10",
-      "Revelation 3:10"
-    ]
-  },
-  {
     "topic": "thirsty",
     "count": 7,
     "verses": [
@@ -12917,7 +12550,7 @@
     ]
   },
   {
-    "topic": "throne-",
+    "topic": "throne",
     "count": 7,
     "verses": [
       "Matthew 5:34",
@@ -12943,16 +12576,16 @@
     ]
   },
   {
-    "topic": "wash-",
+    "topic": "wante",
     "count": 7,
     "verses": [
-      "Matthew 6:17",
-      "Mark 7:8",
-      "John 9:7",
-      "John 9:11",
-      "John 13:8",
-      "John 13:10",
-      "John 13:14"
+      "Matthew 17:12",
+      "Matthew 18:23",
+      "Mark 9:13",
+      "Luke 12:47",
+      "Luke 13:34",
+      "Luke 15:16",
+      "John 21:18"
     ]
   },
   {
@@ -12982,7 +12615,7 @@
     ]
   },
   {
-    "topic": "year-",
+    "topic": "year",
     "count": 7,
     "verses": [
       "Luke 4:19",
@@ -13004,6 +12637,18 @@
       "Luke 20:38",
       "Revelation 1:18",
       "Revelation 3:1"
+    ]
+  },
+  {
+    "topic": "allow",
+    "count": 6,
+    "verses": [
+      "Matthew 3:15",
+      "Matthew 19:14",
+      "Matthew 23:14",
+      "Mark 7:12",
+      "Mark 10:14",
+      "Luke 18:16"
     ]
   },
   {
@@ -13043,27 +12688,15 @@
     ]
   },
   {
-    "topic": "burden-",
+    "topic": "buy",
     "count": 6,
     "verses": [
-      "Matthew 11:28",
-      "Matthew 11:30",
-      "Matthew 20:12",
-      "Matthew 23:4",
-      "Luke 11:46",
-      "Revelation 2:24"
-    ]
-  },
-  {
-    "topic": "burn-",
-    "count": 6,
-    "verses": [
-      "Matthew 13:30",
-      "Matthew 13:40",
-      "Matthew 22:7",
-      "Luke 12:35",
-      "John 5:35",
-      "John 15:6"
+      "Matthew 13:44",
+      "Matthew 25:9",
+      "Matthew 25:10",
+      "Luke 22:36",
+      "John 6:5",
+      "Revelation 3:18"
     ]
   },
   {
@@ -13079,7 +12712,7 @@
     ]
   },
   {
-    "topic": "choke-",
+    "topic": "choke",
     "count": 6,
     "verses": [
       "Matthew 13:7",
@@ -13091,7 +12724,7 @@
     ]
   },
   {
-    "topic": "cloud-",
+    "topic": "cloud",
     "count": 6,
     "verses": [
       "Matthew 24:30",
@@ -13103,7 +12736,19 @@
     ]
   },
   {
-    "topic": "denarius",
+    "topic": "consider",
+    "count": 6,
+    "verses": [
+      "Matthew 6:28",
+      "Matthew 7:3",
+      "Luke 6:41",
+      "Luke 12:24",
+      "Luke 12:27",
+      "Luke 14:31"
+    ]
+  },
+  {
+    "topic": "denariu",
     "count": 6,
     "verses": [
       "Matthew 20:2",
@@ -13127,19 +12772,7 @@
     ]
   },
   {
-    "topic": "dig-",
-    "count": 6,
-    "verses": [
-      "Matthew 21:33",
-      "Matthew 25:18",
-      "Mark 12:1",
-      "Luke 6:48",
-      "Luke 13:8",
-      "Luke 16:3"
-    ]
-  },
-  {
-    "topic": "divorce-",
+    "topic": "divorce",
     "count": 6,
     "verses": [
       "Matthew 5:31",
@@ -13163,7 +12796,19 @@
     ]
   },
   {
-    "topic": "endure-",
+    "topic": "dwell",
+    "count": 6,
+    "verses": [
+      "Matthew 12:45",
+      "Luke 11:26",
+      "Luke 13:4",
+      "Luke 21:35",
+      "Revelation 2:13",
+      "Revelation 3:10"
+    ]
+  },
+  {
+    "topic": "endure",
     "count": 6,
     "verses": [
       "Matthew 10:22",
@@ -13187,7 +12832,7 @@
     ]
   },
   {
-    "topic": "exalt-",
+    "topic": "exalte",
     "count": 6,
     "verses": [
       "Matthew 11:23",
@@ -13199,15 +12844,15 @@
     ]
   },
   {
-    "topic": "fear-",
+    "topic": "faste",
     "count": 6,
     "verses": [
-      "Matthew 10:28",
-      "Luke 12:5",
-      "Luke 18:2",
-      "Luke 18:4",
-      "Luke 19:21",
-      "Luke 21:26"
+      "Matthew 6:16",
+      "Matthew 6:18",
+      "Matthew 15:32",
+      "Matthew 17:21",
+      "Mark 8:3",
+      "Mark 9:29"
     ]
   },
   {
@@ -13223,7 +12868,7 @@
     ]
   },
   {
-    "topic": "flood-",
+    "topic": "flood",
     "count": 6,
     "verses": [
       "Matthew 7:25",
@@ -13247,7 +12892,19 @@
     ]
   },
   {
-    "topic": "gate-",
+    "topic": "free",
+    "count": 6,
+    "verses": [
+      "Luke 6:37",
+      "Luke 13:15",
+      "John 8:32",
+      "John 8:33",
+      "John 8:36",
+      "John 11:44"
+    ]
+  },
+  {
+    "topic": "gate",
     "count": 6,
     "verses": [
       "Matthew 7:13",
@@ -13271,7 +12928,7 @@
     ]
   },
   {
-    "topic": "kind-",
+    "topic": "kind",
     "count": 6,
     "verses": [
       "Matthew 5:11",
@@ -13280,6 +12937,42 @@
       "Mark 9:29",
       "Luke 6:35",
       "Luke 9:55"
+    ]
+  },
+  {
+    "topic": "knock",
+    "count": 6,
+    "verses": [
+      "Matthew 7:7",
+      "Matthew 7:8",
+      "Luke 11:10",
+      "Luke 12:36",
+      "Luke 13:25",
+      "Revelation 3:20"
+    ]
+  },
+  {
+    "topic": "lift",
+    "count": 6,
+    "verses": [
+      "Matthew 12:11",
+      "Matthew 23:4",
+      "Luke 11:46",
+      "Luke 18:13",
+      "Luke 21:28",
+      "John 4:35"
+    ]
+  },
+  {
+    "topic": "lifte",
+    "count": 6,
+    "verses": [
+      "Luke 16:23",
+      "John 3:14",
+      "John 8:28",
+      "John 12:32",
+      "John 12:34",
+      "John 13:18"
     ]
   },
   {
@@ -13319,7 +13012,7 @@
     ]
   },
   {
-    "topic": "mina-",
+    "topic": "mina",
     "count": 6,
     "verses": [
       "Luke 19:13",
@@ -13331,7 +13024,7 @@
     ]
   },
   {
-    "topic": "mind-",
+    "topic": "mind",
     "count": 6,
     "verses": [
       "Matthew 16:23",
@@ -13343,19 +13036,7 @@
     ]
   },
   {
-    "topic": "mourn-",
-    "count": 6,
-    "verses": [
-      "Matthew 5:4",
-      "Matthew 9:15",
-      "Matthew 11:17",
-      "Matthew 24:30",
-      "Luke 6:25",
-      "Luke 7:32"
-    ]
-  },
-  {
-    "topic": "move-",
+    "topic": "move",
     "count": 6,
     "verses": [
       "Matthew 17:20",
@@ -13367,7 +13048,7 @@
     ]
   },
   {
-    "topic": "murder-",
+    "topic": "murder",
     "count": 6,
     "verses": [
       "Matthew 5:21",
@@ -13391,7 +13072,7 @@
     ]
   },
   {
-    "topic": "part-",
+    "topic": "part",
     "count": 6,
     "verses": [
       "Luke 10:42",
@@ -13415,7 +13096,19 @@
     ]
   },
   {
-    "topic": "please-",
+    "topic": "plante",
+    "count": 6,
+    "verses": [
+      "Matthew 21:33",
+      "Mark 12:1",
+      "Luke 13:6",
+      "Luke 17:6",
+      "Luke 17:28",
+      "Luke 20:9"
+    ]
+  },
+  {
+    "topic": "please",
     "count": 6,
     "verses": [
       "Matthew 11:26",
@@ -13427,19 +13120,31 @@
     ]
   },
   {
-    "topic": "pour-",
+    "topic": "praye",
     "count": 6,
     "verses": [
-      "Matthew 26:12",
-      "Matthew 26:28",
-      "Mark 2:22",
-      "Mark 14:24",
-      "Luke 10:34",
-      "Luke 22:20"
+      "Matthew 6:7",
+      "Mark 11:25",
+      "Luke 18:11",
+      "Luke 21:36",
+      "Luke 22:32",
+      "Acts 9:11"
     ]
   },
   {
-    "topic": "remove-",
+    "topic": "reason",
+    "count": 6,
+    "verses": [
+      "Matthew 16:8",
+      "Mark 1:38",
+      "Mark 2:8",
+      "Mark 8:17",
+      "Luke 4:43",
+      "John 18:37"
+    ]
+  },
+  {
+    "topic": "remove",
     "count": 6,
     "verses": [
       "Matthew 7:4",
@@ -13463,15 +13168,39 @@
     ]
   },
   {
-    "topic": "sanctify-",
+    "topic": "scatter",
     "count": 6,
     "verses": [
-      "Matthew 23:17",
-      "Matthew 23:19",
-      "John 10:36",
-      "John 17:17",
-      "John 17:19",
-      "Acts 26:18"
+      "Matthew 12:30",
+      "Matthew 21:44",
+      "Matthew 25:24",
+      "Matthew 25:26",
+      "Luke 11:23",
+      "John 10:12"
+    ]
+  },
+  {
+    "topic": "season",
+    "count": 6,
+    "verses": [
+      "Matthew 21:34",
+      "Matthew 24:45",
+      "Mark 9:50",
+      "Luke 14:34",
+      "Luke 20:10",
+      "Acts 1:7"
+    ]
+  },
+  {
+    "topic": "seat",
+    "count": 6,
+    "verses": [
+      "Matthew 23:2",
+      "Matthew 23:6",
+      "Mark 12:39",
+      "Luke 11:43",
+      "Luke 14:8",
+      "Luke 20:46"
     ]
   },
   {
@@ -13499,7 +13228,7 @@
     ]
   },
   {
-    "topic": "serpent-",
+    "topic": "serpent",
     "count": 6,
     "verses": [
       "Matthew 7:10",
@@ -13511,7 +13240,19 @@
     ]
   },
   {
-    "topic": "shine-",
+    "topic": "shaken",
+    "count": 6,
+    "verses": [
+      "Matthew 11:7",
+      "Matthew 24:29",
+      "Mark 13:25",
+      "Luke 6:38",
+      "Luke 7:24",
+      "Luke 21:26"
+    ]
+  },
+  {
+    "topic": "shine",
     "count": 6,
     "verses": [
       "Matthew 5:15",
@@ -13523,7 +13264,7 @@
     ]
   },
   {
-    "topic": "sister-",
+    "topic": "sister",
     "count": 6,
     "verses": [
       "Matthew 12:50",
@@ -13559,7 +13300,7 @@
     ]
   },
   {
-    "topic": "stranger-",
+    "topic": "stranger",
     "count": 6,
     "verses": [
       "Matthew 17:25",
@@ -13571,7 +13312,7 @@
     ]
   },
   {
-    "topic": "street-",
+    "topic": "street",
     "count": 6,
     "verses": [
       "Matthew 6:2",
@@ -13595,7 +13336,7 @@
     ]
   },
   {
-    "topic": "tear-",
+    "topic": "tear",
     "count": 6,
     "verses": [
       "Matthew 7:6",
@@ -13604,6 +13345,18 @@
       "Mark 2:21",
       "Luke 5:36",
       "Luke 7:44"
+    ]
+  },
+  {
+    "topic": "thief",
+    "count": 6,
+    "verses": [
+      "Matthew 24:43",
+      "Luke 12:33",
+      "Luke 12:39",
+      "John 10:1",
+      "John 10:10",
+      "Revelation 3:3"
     ]
   },
   {
@@ -13703,25 +13456,14 @@
     ]
   },
   {
-    "topic": "anoint-",
+    "topic": "accomplishe",
     "count": 5,
     "verses": [
-      "Matthew 6:17",
-      "Mark 14:8",
-      "Luke 4:18",
-      "Luke 7:46",
-      "Revelation 3:18"
-    ]
-  },
-  {
-    "topic": "appear-",
-    "count": 5,
-    "verses": [
-      "Matthew 13:26",
-      "Matthew 23:27",
-      "Matthew 23:28",
-      "Matthew 24:30",
-      "Acts 26:16"
+      "Matthew 5:18",
+      "Matthew 24:34",
+      "Luke 12:50",
+      "Luke 21:32",
+      "John 17:4"
     ]
   },
   {
@@ -13747,7 +13489,18 @@
     ]
   },
   {
-    "topic": "blasphemy-",
+    "topic": "betraye",
+    "count": 5,
+    "verses": [
+      "Matthew 26:24",
+      "Matthew 26:45",
+      "Mark 14:21",
+      "Mark 14:41",
+      "Luke 22:22"
+    ]
+  },
+  {
+    "topic": "blasphemy",
     "count": 5,
     "verses": [
       "Matthew 12:31",
@@ -13769,7 +13522,29 @@
     ]
   },
   {
-    "topic": "coin-",
+    "topic": "burden",
+    "count": 5,
+    "verses": [
+      "Matthew 11:30",
+      "Matthew 20:12",
+      "Matthew 23:4",
+      "Luke 11:46",
+      "Revelation 2:24"
+    ]
+  },
+  {
+    "topic": "burne",
+    "count": 5,
+    "verses": [
+      "Matthew 13:40",
+      "Matthew 22:7",
+      "Luke 12:35",
+      "John 5:35",
+      "John 15:6"
+    ]
+  },
+  {
+    "topic": "coin",
     "count": 5,
     "verses": [
       "Matthew 10:29",
@@ -13777,6 +13552,17 @@
       "Luke 12:6",
       "Luke 15:8",
       "Luke 19:13"
+    ]
+  },
+  {
+    "topic": "command",
+    "count": 5,
+    "verses": [
+      "Mark 9:25",
+      "Mark 10:3",
+      "John 15:14",
+      "John 15:17",
+      "Revelation 3:10"
     ]
   },
   {
@@ -13788,17 +13574,6 @@
       "Mark 8:2",
       "Luke 10:33",
       "Luke 15:20"
-    ]
-  },
-  {
-    "topic": "cry-",
-    "count": 5,
-    "verses": [
-      "Matthew 25:6",
-      "Luke 7:13",
-      "Luke 16:24",
-      "Luke 18:7",
-      "Luke 19:40"
     ]
   },
   {
@@ -13835,6 +13610,17 @@
     ]
   },
   {
+    "topic": "destroye",
+    "count": 5,
+    "verses": [
+      "Matthew 22:7",
+      "Mark 2:22",
+      "Luke 5:37",
+      "Luke 17:27",
+      "Luke 17:29"
+    ]
+  },
+  {
     "topic": "dog",
     "count": 5,
     "verses": [
@@ -13846,7 +13632,7 @@
     ]
   },
   {
-    "topic": "draw-",
+    "topic": "draw",
     "count": 5,
     "verses": [
       "Matthew 13:48",
@@ -13857,29 +13643,7 @@
     ]
   },
   {
-    "topic": "dress-",
-    "count": 5,
-    "verses": [
-      "Matthew 6:29",
-      "Luke 7:25",
-      "Luke 12:35",
-      "Luke 12:37",
-      "John 21:18"
-    ]
-  },
-  {
-    "topic": "expect-",
-    "count": 5,
-    "verses": [
-      "Matthew 24:44",
-      "Matthew 24:50",
-      "Luke 6:35",
-      "Luke 12:40",
-      "Luke 12:46"
-    ]
-  },
-  {
-    "topic": "face-",
+    "topic": "face",
     "count": 5,
     "verses": [
       "Matthew 6:16",
@@ -13890,7 +13654,7 @@
     ]
   },
   {
-    "topic": "famine-",
+    "topic": "famine",
     "count": 5,
     "verses": [
       "Matthew 24:7",
@@ -13898,6 +13662,17 @@
       "Luke 4:25",
       "Luke 15:14",
       "Luke 21:11"
+    ]
+  },
+  {
+    "topic": "fear",
+    "count": 5,
+    "verses": [
+      "Matthew 10:28",
+      "Luke 12:5",
+      "Luke 18:2",
+      "Luke 18:4",
+      "Luke 21:26"
     ]
   },
   {
@@ -13934,7 +13709,18 @@
     ]
   },
   {
-    "topic": "gnash",
+    "topic": "gaine",
+    "count": 5,
+    "verses": [
+      "Matthew 18:15",
+      "Matthew 25:17",
+      "Matthew 25:20",
+      "Matthew 25:22",
+      "Luke 19:15"
+    ]
+  },
+  {
+    "topic": "gnashe",
     "count": 5,
     "verses": [
       "Matthew 8:12",
@@ -13945,7 +13731,7 @@
     ]
   },
   {
-    "topic": "guide-",
+    "topic": "guide",
     "count": 5,
     "verses": [
       "Matthew 15:14",
@@ -13967,7 +13753,7 @@
     ]
   },
   {
-    "topic": "hair-",
+    "topic": "hair",
     "count": 5,
     "verses": [
       "Matthew 5:36",
@@ -13975,6 +13761,17 @@
       "Luke 7:44",
       "Luke 12:7",
       "Luke 21:18"
+    ]
+  },
+  {
+    "topic": "happene",
+    "count": 5,
+    "verses": [
+      "Matthew 26:56",
+      "Mark 9:21",
+      "Mark 11:23",
+      "Luke 21:31",
+      "John 15:25"
     ]
   },
   {
@@ -13989,7 +13786,7 @@
     ]
   },
   {
-    "topic": "housetop-",
+    "topic": "housetop",
     "count": 5,
     "verses": [
       "Matthew 10:27",
@@ -14011,7 +13808,7 @@
     ]
   },
   {
-    "topic": "humble-",
+    "topic": "humble",
     "count": 5,
     "verses": [
       "Matthew 11:29",
@@ -14022,7 +13819,7 @@
     ]
   },
   {
-    "topic": "husband-",
+    "topic": "husband",
     "count": 5,
     "verses": [
       "Mark 10:12",
@@ -14099,17 +13896,6 @@
     ]
   },
   {
-    "topic": "join-",
-    "count": 5,
-    "verses": [
-      "Matthew 19:5",
-      "Matthew 19:6",
-      "Mark 10:7",
-      "Mark 10:9",
-      "Luke 15:15"
-    ]
-  },
-  {
     "topic": "Judea",
     "count": 5,
     "verses": [
@@ -14118,17 +13904,6 @@
       "Luke 21:21",
       "John 11:7",
       "Acts 1:8"
-    ]
-  },
-  {
-    "topic": "justify-",
-    "count": 5,
-    "verses": [
-      "Matthew 11:19",
-      "Matthew 12:37",
-      "Luke 7:35",
-      "Luke 16:15",
-      "Luke 18:14"
     ]
   },
   {
@@ -14143,14 +13918,14 @@
     ]
   },
   {
-    "topic": "learn-",
+    "topic": "look",
     "count": 5,
     "verses": [
-      "Matthew 9:13",
-      "Matthew 11:29",
-      "Matthew 24:32",
-      "Mark 13:28",
-      "John 6:45"
+      "Mark 13:21",
+      "Luke 17:21",
+      "Luke 17:23",
+      "Luke 21:28",
+      "John 4:35"
     ]
   },
   {
@@ -14187,18 +13962,7 @@
     ]
   },
   {
-    "topic": "mock-",
-    "count": 5,
-    "verses": [
-      "Matthew 20:19",
-      "Mark 10:34",
-      "Luke 6:22",
-      "Luke 14:29",
-      "Luke 18:32"
-    ]
-  },
-  {
-    "topic": "morning",
+    "topic": "morne",
     "count": 5,
     "verses": [
       "Matthew 16:3",
@@ -14220,7 +13984,7 @@
     ]
   },
   {
-    "topic": "naked",
+    "topic": "nake",
     "count": 5,
     "verses": [
       "Matthew 25:36",
@@ -14242,7 +14006,7 @@
     ]
   },
   {
-    "topic": "nurse-",
+    "topic": "nurse",
     "count": 5,
     "verses": [
       "Matthew 21:16",
@@ -14264,17 +14028,6 @@
     ]
   },
   {
-    "topic": "perfect-",
-    "count": 5,
-    "verses": [
-      "Matthew 5:48",
-      "Matthew 19:21",
-      "Matthew 21:16",
-      "John 17:23",
-      "Revelation 3:2"
-    ]
-  },
-  {
     "topic": "person",
     "count": 5,
     "verses": [
@@ -14286,7 +14039,29 @@
     ]
   },
   {
-    "topic": "profit-",
+    "topic": "poure",
+    "count": 5,
+    "verses": [
+      "Matthew 26:12",
+      "Matthew 26:28",
+      "Mark 14:24",
+      "Luke 10:34",
+      "Luke 22:20"
+    ]
+  },
+  {
+    "topic": "preach",
+    "count": 5,
+    "verses": [
+      "Matthew 10:7",
+      "Mark 1:38",
+      "Mark 16:15",
+      "Luke 4:18",
+      "Luke 4:43"
+    ]
+  },
+  {
+    "topic": "profit",
     "count": 5,
     "verses": [
       "Matthew 16:26",
@@ -14297,7 +14072,18 @@
     ]
   },
   {
-    "topic": "release-",
+    "topic": "rejecte",
+    "count": 5,
+    "verses": [
+      "Matthew 21:42",
+      "Mark 12:10",
+      "Luke 9:22",
+      "Luke 17:25",
+      "Luke 20:17"
+    ]
+  },
+  {
+    "topic": "release",
     "count": 5,
     "verses": [
       "Matthew 16:19",
@@ -14308,7 +14094,7 @@
     ]
   },
   {
-    "topic": "repay-",
+    "topic": "repay",
     "count": 5,
     "verses": [
       "Matthew 18:26",
@@ -14330,6 +14116,17 @@
     ]
   },
   {
+    "topic": "repente",
+    "count": 5,
+    "verses": [
+      "Matthew 11:21",
+      "Matthew 12:41",
+      "Luke 10:13",
+      "Luke 11:32",
+      "Luke 15:10"
+    ]
+  },
+  {
     "topic": "respect",
     "count": 5,
     "verses": [
@@ -14341,7 +14138,7 @@
     ]
   },
   {
-    "topic": "ruler-",
+    "topic": "ruler",
     "count": 5,
     "verses": [
       "Matthew 20:25",
@@ -14352,7 +14149,7 @@
     ]
   },
   {
-    "topic": "sacrifice-",
+    "topic": "sacrifice",
     "count": 5,
     "verses": [
       "Matthew 9:13",
@@ -14396,7 +14193,7 @@
     ]
   },
   {
-    "topic": "something",
+    "topic": "somethe",
     "count": 5,
     "verses": [
       "Matthew 14:16",
@@ -14415,17 +14212,6 @@
       "Matthew 7:5",
       "Luke 6:41",
       "Luke 6:42"
-    ]
-  },
-  {
-    "topic": "spring-",
-    "count": 5,
-    "verses": [
-      "Matthew 13:5",
-      "Matthew 13:26",
-      "Mark 4:5",
-      "Mark 4:27",
-      "John 4:14"
     ]
   },
   {
@@ -14459,6 +14245,17 @@
       "Luke 9:27",
       "Luke 14:24",
       "John 8:52"
+    ]
+  },
+  {
+    "topic": "test",
+    "count": 5,
+    "verses": [
+      "Matthew 4:7",
+      "Matthew 22:18",
+      "Mark 12:15",
+      "Luke 20:23",
+      "Revelation 3:10"
     ]
   },
   {
@@ -14506,7 +14303,7 @@
     ]
   },
   {
-    "topic": "treat",
+    "topic": "treate",
     "count": 5,
     "verses": [
       "Matthew 21:36",
@@ -14528,7 +14325,7 @@
     ]
   },
   {
-    "topic": "war-",
+    "topic": "war",
     "count": 5,
     "verses": [
       "Matthew 24:6",
@@ -14539,7 +14336,18 @@
     ]
   },
   {
-    "topic": "wear-",
+    "topic": "wash",
+    "count": 5,
+    "verses": [
+      "Matthew 6:17",
+      "John 9:7",
+      "John 9:11",
+      "John 13:8",
+      "John 13:14"
+    ]
+  },
+  {
+    "topic": "wear",
     "count": 5,
     "verses": [
       "Matthew 6:25",
@@ -14550,7 +14358,7 @@
     ]
   },
   {
-    "topic": "willing",
+    "topic": "wil",
     "count": 5,
     "verses": [
       "Matthew 11:14",
@@ -14561,33 +14369,13 @@
     ]
   },
   {
-    "topic": "account-",
-    "count": 4,
-    "verses": [
-      "Matthew 12:36",
-      "Matthew 18:23",
-      "Matthew 25:19",
-      "Luke 16:2"
-    ]
-  },
-  {
-    "topic": "adversary-",
+    "topic": "adversary",
     "count": 4,
     "verses": [
       "Matthew 5:25",
       "Luke 12:58",
       "Luke 18:3",
       "Luke 21:15"
-    ]
-  },
-  {
-    "topic": "agree-",
-    "count": 4,
-    "verses": [
-      "Matthew 5:25",
-      "Matthew 18:19",
-      "Matthew 20:2",
-      "Matthew 20:13"
     ]
   },
   {
@@ -14601,17 +14389,7 @@
     ]
   },
   {
-    "topic": "appoint-",
-    "count": 4,
-    "verses": [
-      "Matthew 24:51",
-      "John 15:16",
-      "Acts 22:10",
-      "Acts 26:16"
-    ]
-  },
-  {
-    "topic": "ascend-",
+    "topic": "ascende",
     "count": 4,
     "verses": [
       "John 1:51",
@@ -14631,7 +14409,7 @@
     ]
   },
   {
-    "topic": "barn-",
+    "topic": "barn",
     "count": 4,
     "verses": [
       "Matthew 6:26",
@@ -14651,7 +14429,7 @@
     ]
   },
   {
-    "topic": "beg-",
+    "topic": "beg",
     "count": 4,
     "verses": [
       "Matthew 18:29",
@@ -14661,7 +14439,17 @@
     ]
   },
   {
-    "topic": "belong-",
+    "topic": "began",
+    "count": 4,
+    "verses": [
+      "Luke 14:18",
+      "Luke 14:30",
+      "Luke 15:14",
+      "Luke 15:24"
+    ]
+  },
+  {
+    "topic": "belong",
     "count": 4,
     "verses": [
       "Matthew 19:14",
@@ -14681,16 +14469,6 @@
     ]
   },
   {
-    "topic": "blow-",
-    "count": 4,
-    "verses": [
-      "Matthew 7:25",
-      "Matthew 7:27",
-      "Luke 12:55",
-      "John 3:8"
-    ]
-  },
-  {
     "topic": "bondservant",
     "count": 4,
     "verses": [
@@ -14701,13 +14479,13 @@
     ]
   },
   {
-    "topic": "bury-",
+    "topic": "bought",
     "count": 4,
     "verses": [
-      "Matthew 8:22",
-      "Mark 14:8",
-      "Luke 9:60",
-      "Luke 16:22"
+      "Matthew 13:46",
+      "Luke 14:18",
+      "Luke 14:19",
+      "Luke 17:28"
     ]
   },
   {
@@ -14718,6 +14496,16 @@
       "Matthew 23:24",
       "Mark 10:25",
       "Luke 18:25"
+    ]
+  },
+  {
+    "topic": "carry",
+    "count": 4,
+    "verses": [
+      "Luke 10:4",
+      "Luke 11:46",
+      "Luke 15:5",
+      "John 21:18"
     ]
   },
   {
@@ -14781,6 +14569,16 @@
     ]
   },
   {
+    "topic": "condemne",
+    "count": 4,
+    "verses": [
+      "Matthew 12:7",
+      "Matthew 12:37",
+      "Mark 16:16",
+      "Luke 6:37"
+    ]
+  },
+  {
     "topic": "counselor",
     "count": 4,
     "verses": [
@@ -14788,26 +14586,6 @@
       "John 14:26",
       "John 15:26",
       "John 16:7"
-    ]
-  },
-  {
-    "topic": "count-",
-    "count": 4,
-    "verses": [
-      "Luke 12:7",
-      "Luke 14:28",
-      "Luke 21:36",
-      "Luke 22:37"
-    ]
-  },
-  {
-    "topic": "cover-",
-    "count": 4,
-    "verses": [
-      "Matthew 10:26",
-      "Luke 8:16",
-      "Luke 12:2",
-      "Luke 23:30"
     ]
   },
   {
@@ -14831,7 +14609,7 @@
     ]
   },
   {
-    "topic": "despise-",
+    "topic": "despise",
     "count": 4,
     "verses": [
       "Matthew 6:24",
@@ -14841,7 +14619,17 @@
     ]
   },
   {
-    "topic": "dip-",
+    "topic": "devoure",
+    "count": 4,
+    "verses": [
+      "Matthew 13:4",
+      "Mark 4:4",
+      "Luke 8:5",
+      "Luke 15:30"
+    ]
+  },
+  {
+    "topic": "dip",
     "count": 4,
     "verses": [
       "Matthew 26:23",
@@ -14851,13 +14639,33 @@
     ]
   },
   {
-    "topic": "doubt-",
+    "topic": "doubt",
     "count": 4,
     "verses": [
       "Matthew 14:31",
       "Matthew 21:21",
       "Mark 11:23",
       "Luke 24:38"
+    ]
+  },
+  {
+    "topic": "dres",
+    "count": 4,
+    "verses": [
+      "Matthew 6:29",
+      "Luke 7:25",
+      "Luke 12:35",
+      "John 21:18"
+    ]
+  },
+  {
+    "topic": "dug",
+    "count": 4,
+    "verses": [
+      "Matthew 21:33",
+      "Matthew 25:18",
+      "Mark 12:1",
+      "Luke 6:48"
     ]
   },
   {
@@ -14931,7 +14739,7 @@
     ]
   },
   {
-    "topic": "grind",
+    "topic": "grinde",
     "count": 4,
     "verses": [
       "Matthew 22:13",
@@ -14941,7 +14749,7 @@
     ]
   },
   {
-    "topic": "guest-",
+    "topic": "guest",
     "count": 4,
     "verses": [
       "Matthew 22:10",
@@ -14961,16 +14769,6 @@
     ]
   },
   {
-    "topic": "harm-",
-    "count": 4,
-    "verses": [
-      "Mark 3:4",
-      "Luke 6:9",
-      "Acts 18:10",
-      "Revelation 2:11"
-    ]
-  },
-  {
     "topic": "help",
     "count": 4,
     "verses": [
@@ -14981,7 +14779,7 @@
     ]
   },
   {
-    "topic": "hole-",
+    "topic": "hole",
     "count": 4,
     "verses": [
       "Matthew 8:20",
@@ -14991,7 +14789,7 @@
     ]
   },
   {
-    "topic": "home-",
+    "topic": "home",
     "count": 4,
     "verses": [
       "Mark 8:3",
@@ -15011,6 +14809,16 @@
     ]
   },
   {
+    "topic": "joine",
+    "count": 4,
+    "verses": [
+      "Matthew 19:5",
+      "Matthew 19:6",
+      "Mark 10:9",
+      "Luke 15:15"
+    ]
+  },
+  {
     "topic": "journey",
     "count": 4,
     "verses": [
@@ -15021,13 +14829,33 @@
     ]
   },
   {
-    "topic": "key-",
+    "topic": "justifi",
+    "count": 4,
+    "verses": [
+      "Matthew 11:19",
+      "Matthew 12:37",
+      "Luke 7:35",
+      "Luke 18:14"
+    ]
+  },
+  {
+    "topic": "key",
     "count": 4,
     "verses": [
       "Matthew 16:19",
       "Luke 11:52",
       "Revelation 1:18",
       "Revelation 3:7"
+    ]
+  },
+  {
+    "topic": "learn",
+    "count": 4,
+    "verses": [
+      "Matthew 9:13",
+      "Matthew 11:29",
+      "Matthew 24:32",
+      "Mark 13:28"
     ]
   },
   {
@@ -15071,7 +14899,27 @@
     ]
   },
   {
-    "topic": "multitude-",
+    "topic": "mock",
+    "count": 4,
+    "verses": [
+      "Matthew 20:19",
+      "Mark 10:34",
+      "Luke 6:22",
+      "Luke 14:29"
+    ]
+  },
+  {
+    "topic": "mourn",
+    "count": 4,
+    "verses": [
+      "Matthew 5:4",
+      "Matthew 9:15",
+      "Matthew 24:30",
+      "Luke 6:25"
+    ]
+  },
+  {
+    "topic": "multitude",
     "count": 4,
     "verses": [
       "Matthew 15:32",
@@ -15081,7 +14929,7 @@
     ]
   },
   {
-    "topic": "mystery-",
+    "topic": "mystery",
     "count": 4,
     "verses": [
       "Matthew 13:11",
@@ -15131,7 +14979,7 @@
     ]
   },
   {
-    "topic": "occasion-",
+    "topic": "occasion",
     "count": 4,
     "verses": [
       "Matthew 11:6",
@@ -15141,7 +14989,7 @@
     ]
   },
   {
-    "topic": "offspring",
+    "topic": "offspre",
     "count": 4,
     "verses": [
       "Matthew 12:34",
@@ -15181,27 +15029,17 @@
     ]
   },
   {
-    "topic": "proclaim-",
+    "topic": "proceed",
     "count": 4,
     "verses": [
-      "Matthew 10:27",
-      "Luke 4:18",
-      "Luke 4:19",
-      "Luke 12:3"
+      "Matthew 4:4",
+      "Matthew 15:11",
+      "Mark 7:20",
+      "John 15:26"
     ]
   },
   {
-    "topic": "prophesy-",
-    "count": 4,
-    "verses": [
-      "Matthew 7:22",
-      "Matthew 11:13",
-      "Matthew 15:7",
-      "Mark 7:6"
-    ]
-  },
-  {
-    "topic": "purse-",
+    "topic": "purse",
     "count": 4,
     "verses": [
       "Luke 10:4",
@@ -15211,7 +15049,7 @@
     ]
   },
   {
-    "topic": "quench",
+    "topic": "quenche",
     "count": 4,
     "verses": [
       "Mark 9:44",
@@ -15221,23 +15059,13 @@
     ]
   },
   {
-    "topic": "question-",
+    "topic": "question",
     "count": 4,
     "verses": [
       "Matthew 21:24",
       "Mark 11:29",
       "Luke 20:3",
       "John 16:23"
-    ]
-  },
-  {
-    "topic": "rain-",
-    "count": 4,
-    "verses": [
-      "Matthew 5:45",
-      "Matthew 7:25",
-      "Matthew 7:27",
-      "Luke 17:29"
     ]
   },
   {
@@ -15248,6 +15076,16 @@
       "Luke 11:51",
       "Luke 12:20",
       "Luke 12:48"
+    ]
+  },
+  {
+    "topic": "reveal",
+    "count": 4,
+    "verses": [
+      "Matthew 11:27",
+      "Luke 10:22",
+      "John 14:21",
+      "Acts 26:16"
     ]
   },
   {
@@ -15271,13 +15109,23 @@
     ]
   },
   {
-    "topic": "salt-",
+    "topic": "salt",
     "count": 4,
     "verses": [
       "Matthew 5:13",
       "Mark 9:49",
       "Mark 9:50",
       "Luke 14:34"
+    ]
+  },
+  {
+    "topic": "sanctify",
+    "count": 4,
+    "verses": [
+      "Matthew 23:17",
+      "Matthew 23:19",
+      "John 17:17",
+      "John 17:19"
     ]
   },
   {
@@ -15301,7 +15149,7 @@
     ]
   },
   {
-    "topic": "scorch-",
+    "topic": "scorche",
     "count": 4,
     "verses": [
       "Matthew 13:6",
@@ -15311,13 +15159,23 @@
     ]
   },
   {
-    "topic": "settle-",
+    "topic": "settle",
     "count": 4,
     "verses": [
       "Matthew 18:23",
       "Matthew 18:24",
       "Matthew 25:19",
       "Luke 21:14"
+    ]
+  },
+  {
+    "topic": "shake",
+    "count": 4,
+    "verses": [
+      "Matthew 10:14",
+      "Mark 6:11",
+      "Luke 6:48",
+      "Luke 9:5"
     ]
   },
   {
@@ -15351,7 +15209,7 @@
     ]
   },
   {
-    "topic": "snatch-",
+    "topic": "snatch",
     "count": 4,
     "verses": [
       "Matthew 13:19",
@@ -15411,7 +15269,7 @@
     ]
   },
   {
-    "topic": "strike-",
+    "topic": "strike",
     "count": 4,
     "verses": [
       "Matthew 5:39",
@@ -15441,16 +15299,6 @@
     ]
   },
   {
-    "topic": "touch-",
-    "count": 4,
-    "verses": [
-      "Mark 5:30",
-      "Luke 8:45",
-      "Luke 8:46",
-      "Luke 24:39"
-    ]
-  },
-  {
     "topic": "tower",
     "count": 4,
     "verses": [
@@ -15458,16 +15306,6 @@
       "Mark 12:1",
       "Luke 13:4",
       "Luke 14:28"
-    ]
-  },
-  {
-    "topic": "travel-",
-    "count": 4,
-    "verses": [
-      "Matthew 23:15",
-      "Mark 13:34",
-      "Luke 10:33",
-      "Luke 15:13"
     ]
   },
   {
@@ -15491,23 +15329,13 @@
     ]
   },
   {
-    "topic": "unrighteous",
+    "topic": "unrighteou",
     "count": 4,
     "verses": [
       "Luke 16:9",
       "Luke 16:11",
       "Luke 18:6",
       "Luke 18:11"
-    ]
-  },
-  {
-    "topic": "untie",
-    "count": 4,
-    "verses": [
-      "Matthew 21:2",
-      "Mark 11:2",
-      "Luke 19:30",
-      "Luke 19:31"
     ]
   },
   {
@@ -15521,6 +15349,16 @@
     ]
   },
   {
+    "topic": "watche",
+    "count": 4,
+    "verses": [
+      "Matthew 24:43",
+      "Luke 12:36",
+      "Luke 12:37",
+      "Luke 12:39"
+    ]
+  },
+  {
     "topic": "west",
     "count": 4,
     "verses": [
@@ -15531,7 +15369,7 @@
     ]
   },
   {
-    "topic": "wicked",
+    "topic": "wicke",
     "count": 4,
     "verses": [
       "Matthew 13:49",
@@ -15551,23 +15389,13 @@
     ]
   },
   {
-    "topic": "wither",
+    "topic": "withere",
     "count": 4,
     "verses": [
       "Matthew 13:6",
       "Mark 4:6",
       "Luke 8:6",
       "John 15:6"
-    ]
-  },
-  {
-    "topic": "wolf-",
-    "count": 4,
-    "verses": [
-      "Matthew 7:15",
-      "Matthew 10:16",
-      "Luke 10:3",
-      "John 10:12"
     ]
   },
   {
@@ -15580,21 +15408,39 @@
     ]
   },
   {
-    "topic": "add-",
+    "topic": "account",
     "count": 3,
     "verses": [
-      "Matthew 6:27",
-      "Luke 12:25",
-      "Luke 12:31"
+      "Matthew 12:36",
+      "Matthew 18:23",
+      "Matthew 25:19"
     ]
   },
   {
-    "topic": "adulterous",
+    "topic": "adulterou",
     "count": 3,
     "verses": [
       "Matthew 12:39",
       "Matthew 16:4",
       "Mark 8:38"
+    ]
+  },
+  {
+    "topic": "agree",
+    "count": 3,
+    "verses": [
+      "Matthew 5:25",
+      "Matthew 18:19",
+      "Matthew 20:13"
+    ]
+  },
+  {
+    "topic": "allowe",
+    "count": 3,
+    "verses": [
+      "Matthew 19:8",
+      "Matthew 24:43",
+      "Luke 12:39"
     ]
   },
   {
@@ -15616,12 +15462,39 @@
     ]
   },
   {
+    "topic": "anoint",
+    "count": 3,
+    "verses": [
+      "Matthew 6:17",
+      "Luke 7:46",
+      "Revelation 3:18"
+    ]
+  },
+  {
+    "topic": "anointe",
+    "count": 3,
+    "verses": [
+      "Mark 14:8",
+      "Luke 4:18",
+      "Luke 7:46"
+    ]
+  },
+  {
     "topic": "apart",
     "count": 3,
     "verses": [
       "Matthew 10:29",
       "Matthew 19:6",
       "John 15:5"
+    ]
+  },
+  {
+    "topic": "appear",
+    "count": 3,
+    "verses": [
+      "Matthew 23:27",
+      "Matthew 23:28",
+      "Matthew 24:30"
     ]
   },
   {
@@ -15643,7 +15516,7 @@
     ]
   },
   {
-    "topic": "ashamed",
+    "topic": "ashame",
     "count": 3,
     "verses": [
       "Mark 8:38",
@@ -15676,6 +15549,15 @@
       "Matthew 10:10",
       "Luke 22:35",
       "Luke 22:36"
+    ]
+  },
+  {
+    "topic": "beaten",
+    "count": 3,
+    "verses": [
+      "Mark 13:9",
+      "Luke 12:47",
+      "Luke 12:48"
     ]
   },
   {
@@ -15751,15 +15633,6 @@
     ]
   },
   {
-    "topic": "catch-",
-    "count": 3,
-    "verses": [
-      "Luke 5:4",
-      "Luke 5:10",
-      "John 21:10"
-    ]
-  },
-  {
     "topic": "club",
     "count": 3,
     "verses": [
@@ -15769,7 +15642,7 @@
     ]
   },
   {
-    "topic": "coat-",
+    "topic": "coat",
     "count": 3,
     "verses": [
       "Matthew 5:40",
@@ -15778,7 +15651,7 @@
     ]
   },
   {
-    "topic": "complete-",
+    "topic": "complete",
     "count": 3,
     "verses": [
       "Luke 13:32",
@@ -15787,7 +15660,7 @@
     ]
   },
   {
-    "topic": "confess-",
+    "topic": "confess",
     "count": 3,
     "verses": [
       "Matthew 10:32",
@@ -15796,7 +15669,7 @@
     ]
   },
   {
-    "topic": "corner-",
+    "topic": "corner",
     "count": 3,
     "verses": [
       "Matthew 6:5",
@@ -15823,12 +15696,21 @@
     ]
   },
   {
-    "topic": "council-",
+    "topic": "council",
     "count": 3,
     "verses": [
       "Matthew 5:22",
       "Matthew 10:17",
       "Mark 13:9"
+    ]
+  },
+  {
+    "topic": "counte",
+    "count": 3,
+    "verses": [
+      "Luke 12:7",
+      "Luke 21:36",
+      "Luke 22:37"
     ]
   },
   {
@@ -15850,16 +15732,16 @@
     ]
   },
   {
-    "topic": "crucify-",
+    "topic": "cry",
     "count": 3,
     "verses": [
-      "Matthew 20:19",
-      "Matthew 23:34",
-      "Matthew 26:2"
+      "Matthew 25:6",
+      "Luke 7:13",
+      "Luke 19:40"
     ]
   },
   {
-    "topic": "curse-",
+    "topic": "curse",
     "count": 3,
     "verses": [
       "Matthew 5:44",
@@ -15868,7 +15750,7 @@
     ]
   },
   {
-    "topic": "dance-",
+    "topic": "dance",
     "count": 3,
     "verses": [
       "Matthew 11:17",
@@ -15886,7 +15768,7 @@
     ]
   },
   {
-    "topic": "debt-",
+    "topic": "debt",
     "count": 3,
     "verses": [
       "Matthew 6:12",
@@ -15913,15 +15795,6 @@
     ]
   },
   {
-    "topic": "delay-",
-    "count": 3,
-    "verses": [
-      "Matthew 24:48",
-      "Matthew 25:5",
-      "Luke 12:45"
-    ]
-  },
-  {
     "topic": "den",
     "count": 3,
     "verses": [
@@ -15940,12 +15813,30 @@
     ]
   },
   {
-    "topic": "depth-",
+    "topic": "depth",
     "count": 3,
     "verses": [
       "Matthew 13:5",
       "Matthew 18:6",
       "Mark 4:5"
+    ]
+  },
+  {
+    "topic": "devour",
+    "count": 3,
+    "verses": [
+      "Matthew 23:13",
+      "Mark 12:40",
+      "Luke 20:47"
+    ]
+  },
+  {
+    "topic": "died",
+    "count": 3,
+    "verses": [
+      "Luke 16:22",
+      "John 6:49",
+      "John 6:58"
     ]
   },
   {
@@ -15958,7 +15849,7 @@
     ]
   },
   {
-    "topic": "drunkard-",
+    "topic": "drunkard",
     "count": 3,
     "verses": [
       "Matthew 11:19",
@@ -15994,7 +15885,7 @@
     ]
   },
   {
-    "topic": "evening",
+    "topic": "evene",
     "count": 3,
     "verses": [
       "Matthew 16:2",
@@ -16003,7 +15894,7 @@
     ]
   },
   {
-    "topic": "everything",
+    "topic": "everythe",
     "count": 3,
     "verses": [
       "Matthew 23:20",
@@ -16012,7 +15903,16 @@
     ]
   },
   {
-    "topic": "excuse-",
+    "topic": "exalt",
+    "count": 3,
+    "verses": [
+      "Matthew 23:12",
+      "Luke 14:11",
+      "Luke 18:14"
+    ]
+  },
+  {
+    "topic": "excuse",
     "count": 3,
     "verses": [
       "Luke 14:18",
@@ -16021,7 +15921,7 @@
     ]
   },
   {
-    "topic": "exercise-",
+    "topic": "exercise",
     "count": 3,
     "verses": [
       "Matthew 20:25",
@@ -16030,12 +15930,12 @@
     ]
   },
   {
-    "topic": "exist-",
+    "topic": "expect",
     "count": 3,
     "verses": [
-      "Matthew 6:30",
-      "Luke 12:28",
-      "John 17:5"
+      "Matthew 24:44",
+      "Matthew 24:50",
+      "Luke 12:40"
     ]
   },
   {
@@ -16048,16 +15948,7 @@
     ]
   },
   {
-    "topic": "faint-",
-    "count": 3,
-    "verses": [
-      "Matthew 15:32",
-      "Mark 8:3",
-      "Luke 21:26"
-    ]
-  },
-  {
-    "topic": "fatten",
+    "topic": "fattene",
     "count": 3,
     "verses": [
       "Luke 15:23",
@@ -16075,21 +15966,21 @@
     ]
   },
   {
+    "topic": "fill",
+    "count": 3,
+    "verses": [
+      "Matthew 23:32",
+      "Luke 15:16",
+      "John 2:7"
+    ]
+  },
+  {
     "topic": "fine",
     "count": 3,
     "verses": [
       "Matthew 13:45",
       "Luke 13:9",
       "Luke 16:19"
-    ]
-  },
-  {
-    "topic": "finish-",
-    "count": 3,
-    "verses": [
-      "Luke 14:29",
-      "Luke 14:30",
-      "John 19:30"
     ]
   },
   {
@@ -16102,7 +15993,7 @@
     ]
   },
   {
-    "topic": "fit-",
+    "topic": "fit",
     "count": 3,
     "verses": [
       "Matthew 3:15",
@@ -16120,7 +16011,7 @@
     ]
   },
   {
-    "topic": "fool-",
+    "topic": "fool",
     "count": 3,
     "verses": [
       "Matthew 5:22",
@@ -16129,7 +16020,7 @@
     ]
   },
   {
-    "topic": "forfeit-",
+    "topic": "forfeit",
     "count": 3,
     "verses": [
       "Matthew 16:26",
@@ -16138,7 +16029,7 @@
     ]
   },
   {
-    "topic": "fox-",
+    "topic": "fox",
     "count": 3,
     "verses": [
       "Matthew 8:20",
@@ -16156,6 +16047,15 @@
     ]
   },
   {
+    "topic": "gain",
+    "count": 3,
+    "verses": [
+      "Matthew 16:26",
+      "Mark 8:36",
+      "Luke 9:25"
+    ]
+  },
+  {
     "topic": "Galilee",
     "count": 3,
     "verses": [
@@ -16165,7 +16065,7 @@
     ]
   },
   {
-    "topic": "goat-",
+    "topic": "goat",
     "count": 3,
     "verses": [
       "Matthew 25:32",
@@ -16174,7 +16074,7 @@
     ]
   },
   {
-    "topic": "grab-",
+    "topic": "grab",
     "count": 3,
     "verses": [
       "Matthew 12:11",
@@ -16210,16 +16110,34 @@
     ]
   },
   {
-    "topic": "hang",
+    "topic": "hande",
     "count": 3,
     "verses": [
-      "Matthew 18:6",
-      "Mark 9:42",
-      "Luke 17:2"
+      "Mark 7:13",
+      "Mark 9:31",
+      "Luke 21:16"
     ]
   },
   {
-    "topic": "hedge-",
+    "topic": "harm",
+    "count": 3,
+    "verses": [
+      "Mark 3:4",
+      "Luke 6:9",
+      "Acts 18:10"
+    ]
+  },
+  {
+    "topic": "heale",
+    "count": 3,
+    "verses": [
+      "Luke 8:50",
+      "Luke 17:19",
+      "Luke 18:42"
+    ]
+  },
+  {
+    "topic": "hedge",
     "count": 3,
     "verses": [
       "Matthew 21:33",
@@ -16246,7 +16164,7 @@
     ]
   },
   {
-    "topic": "herb-",
+    "topic": "herb",
     "count": 3,
     "verses": [
       "Matthew 13:32",
@@ -16270,6 +16188,15 @@
       "Matthew 22:9",
       "Matthew 22:10",
       "Luke 14:23"
+    ]
+  },
+  {
+    "topic": "hung",
+    "count": 3,
+    "verses": [
+      "Matthew 18:6",
+      "Mark 9:42",
+      "Luke 17:2"
     ]
   },
   {
@@ -16345,15 +16272,6 @@
     ]
   },
   {
-    "topic": "kiss-",
-    "count": 3,
-    "verses": [
-      "Luke 7:45",
-      "Luke 15:20",
-      "Luke 22:48"
-    ]
-  },
-  {
     "topic": "lack",
     "count": 3,
     "verses": [
@@ -16381,7 +16299,7 @@
     ]
   },
   {
-    "topic": "lightning",
+    "topic": "lightne",
     "count": 3,
     "verses": [
       "Matthew 24:27",
@@ -16444,7 +16362,7 @@
     ]
   },
   {
-    "topic": "mistake",
+    "topic": "mistaken",
     "count": 3,
     "verses": [
       "Matthew 22:29",
@@ -16471,7 +16389,7 @@
     ]
   },
   {
-    "topic": "murderer-",
+    "topic": "murderer",
     "count": 3,
     "verses": [
       "Matthew 22:7",
@@ -16516,7 +16434,7 @@
     ]
   },
   {
-    "topic": "owe-",
+    "topic": "owe",
     "count": 3,
     "verses": [
       "Matthew 18:28",
@@ -16543,6 +16461,15 @@
     ]
   },
   {
+    "topic": "pas",
+    "count": 3,
+    "verses": [
+      "Luke 10:31",
+      "Luke 10:32",
+      "John 5:24"
+    ]
+  },
+  {
     "topic": "patience",
     "count": 3,
     "verses": [
@@ -16552,7 +16479,7 @@
     ]
   },
   {
-    "topic": "pearl-",
+    "topic": "pearl",
     "count": 3,
     "verses": [
       "Matthew 7:6",
@@ -16561,7 +16488,16 @@
     ]
   },
   {
-    "topic": "persecution-",
+    "topic": "perfecte",
+    "count": 3,
+    "verses": [
+      "Matthew 21:16",
+      "John 17:23",
+      "Revelation 3:2"
+    ]
+  },
+  {
+    "topic": "persecution",
     "count": 3,
     "verses": [
       "Matthew 13:21",
@@ -16588,7 +16524,7 @@
     ]
   },
   {
-    "topic": "pitcher-",
+    "topic": "pitcher",
     "count": 3,
     "verses": [
       "Mark 7:8",
@@ -16633,21 +16569,12 @@
     ]
   },
   {
-    "topic": "preserve-",
+    "topic": "preserve",
     "count": 3,
     "verses": [
       "Matthew 9:17",
       "Luke 5:38",
       "Luke 17:33"
-    ]
-  },
-  {
-    "topic": "press-",
-    "count": 3,
-    "verses": [
-      "Matthew 21:33",
-      "Mark 12:1",
-      "Luke 6:38"
     ]
   },
   {
@@ -16669,6 +16596,33 @@
     ]
   },
   {
+    "topic": "proce",
+    "count": 3,
+    "verses": [
+      "Matthew 15:18",
+      "Mark 7:15",
+      "Mark 7:21"
+    ]
+  },
+  {
+    "topic": "proclaim",
+    "count": 3,
+    "verses": [
+      "Matthew 10:27",
+      "Luke 4:18",
+      "Luke 4:19"
+    ]
+  },
+  {
+    "topic": "prophesy",
+    "count": 3,
+    "verses": [
+      "Matthew 7:22",
+      "Matthew 15:7",
+      "Mark 7:6"
+    ]
+  },
+  {
     "topic": "prostitute",
     "count": 3,
     "verses": [
@@ -16678,12 +16632,39 @@
     ]
   },
   {
-    "topic": "refuse-",
+    "topic": "rain",
+    "count": 3,
+    "verses": [
+      "Matthew 5:45",
+      "Matthew 7:25",
+      "Matthew 7:27"
+    ]
+  },
+  {
+    "topic": "reasone",
+    "count": 3,
+    "verses": [
+      "Luke 5:22",
+      "Luke 12:17",
+      "Luke 20:14"
+    ]
+  },
+  {
+    "topic": "refuse",
     "count": 3,
     "verses": [
       "Matthew 18:17",
       "Luke 13:34",
       "Revelation 2:21"
+    ]
+  },
+  {
+    "topic": "reject",
+    "count": 3,
+    "verses": [
+      "Mark 7:9",
+      "Luke 10:16",
+      "John 12:48"
     ]
   },
   {
@@ -16696,12 +16677,21 @@
     ]
   },
   {
-    "topic": "robe-",
+    "topic": "robe",
     "count": 3,
     "verses": [
       "Mark 12:38",
       "Luke 15:22",
       "Luke 20:46"
+    ]
+  },
+  {
+    "topic": "sanctifi",
+    "count": 3,
+    "verses": [
+      "John 10:36",
+      "John 17:19",
+      "Acts 26:18"
     ]
   },
   {
@@ -16714,6 +16704,15 @@
     ]
   },
   {
+    "topic": "scattere",
+    "count": 3,
+    "verses": [
+      "Matthew 26:31",
+      "Mark 14:27",
+      "John 16:32"
+    ]
+  },
+  {
     "topic": "seize",
     "count": 3,
     "verses": [
@@ -16723,16 +16722,7 @@
     ]
   },
   {
-    "topic": "self-",
-    "count": 3,
-    "verses": [
-      "Luke 9:25",
-      "Luke 21:30",
-      "John 17:5"
-    ]
-  },
-  {
-    "topic": "separate-",
+    "topic": "separate",
     "count": 3,
     "verses": [
       "Matthew 13:49",
@@ -16777,12 +16767,12 @@
     ]
   },
   {
-    "topic": "spend-",
+    "topic": "sprang",
     "count": 3,
     "verses": [
-      "Matthew 20:12",
-      "Luke 10:35",
-      "Luke 15:14"
+      "Matthew 13:5",
+      "Matthew 13:26",
+      "Mark 4:5"
     ]
   },
   {
@@ -16795,6 +16785,15 @@
     ]
   },
   {
+    "topic": "suffere",
+    "count": 3,
+    "verses": [
+      "Matthew 24:21",
+      "Matthew 24:29",
+      "Luke 13:2"
+    ]
+  },
+  {
     "topic": "summer",
     "count": 3,
     "verses": [
@@ -16804,12 +16803,30 @@
     ]
   },
   {
-    "topic": "sweep-",
+    "topic": "teste",
     "count": 3,
     "verses": [
-      "Matthew 12:44",
-      "Luke 11:25",
-      "Luke 15:8"
+      "Revelation 2:2",
+      "Revelation 2:10",
+      "Revelation 3:10"
+    ]
+  },
+  {
+    "topic": "testifi",
+    "count": 3,
+    "verses": [
+      "John 5:33",
+      "John 5:37",
+      "Acts 23:11"
+    ]
+  },
+  {
+    "topic": "thieve",
+    "count": 3,
+    "verses": [
+      "Matthew 6:19",
+      "Matthew 6:20",
+      "John 10:8"
     ]
   },
   {
@@ -16831,7 +16848,7 @@
     ]
   },
   {
-    "topic": "tie",
+    "topic": "tied",
     "count": 3,
     "verses": [
       "Matthew 21:2",
@@ -16840,7 +16857,7 @@
     ]
   },
   {
-    "topic": "tithe-",
+    "topic": "tithe",
     "count": 3,
     "verses": [
       "Matthew 23:23",
@@ -16858,12 +16875,21 @@
     ]
   },
   {
-    "topic": "trample-",
+    "topic": "trample",
     "count": 3,
     "verses": [
       "Matthew 7:6",
       "Luke 8:5",
       "Luke 21:24"
+    ]
+  },
+  {
+    "topic": "travele",
+    "count": 3,
+    "verses": [
+      "Mark 13:34",
+      "Luke 10:33",
+      "Luke 15:13"
     ]
   },
   {
@@ -16876,21 +16902,30 @@
     ]
   },
   {
-    "topic": "trust-",
-    "count": 3,
-    "verses": [
-      "Mark 10:24",
-      "Luke 11:22",
-      "Luke 16:11"
-    ]
-  },
-  {
     "topic": "unclean",
     "count": 3,
     "verses": [
       "Matthew 12:43",
       "Mark 5:8",
       "Luke 11:24"
+    ]
+  },
+  {
+    "topic": "understande",
+    "count": 3,
+    "verses": [
+      "Matthew 11:25",
+      "Mark 7:18",
+      "Luke 10:21"
+    ]
+  },
+  {
+    "topic": "untie",
+    "count": 3,
+    "verses": [
+      "Matthew 21:2",
+      "Mark 11:2",
+      "Luke 19:30"
     ]
   },
   {
@@ -16903,7 +16938,7 @@
     ]
   },
   {
-    "topic": "various",
+    "topic": "variou",
     "count": 3,
     "verses": [
       "Matthew 24:7",
@@ -16930,12 +16965,30 @@
     ]
   },
   {
-    "topic": "waste-",
+    "topic": "washe",
+    "count": 3,
+    "verses": [
+      "Mark 7:8",
+      "John 13:10",
+      "John 13:14"
+    ]
+  },
+  {
+    "topic": "waste",
     "count": 3,
     "verses": [
       "Luke 13:7",
       "Luke 15:13",
       "Luke 16:1"
+    ]
+  },
+  {
+    "topic": "wolve",
+    "count": 3,
+    "verses": [
+      "Matthew 7:15",
+      "Matthew 10:16",
+      "Luke 10:3"
     ]
   },
   {
@@ -16957,16 +17010,7 @@
     ]
   },
   {
-    "topic": "wound-",
-    "count": 3,
-    "verses": [
-      "Mark 12:4",
-      "Luke 10:34",
-      "Luke 20:12"
-    ]
-  },
-  {
-    "topic": "yield",
+    "topic": "yielde",
     "count": 3,
     "verses": [
       "Matthew 13:8",
@@ -17026,6 +17070,22 @@
     ]
   },
   {
+    "topic": "accomplish",
+    "count": 2,
+    "verses": [
+      "John 4:34",
+      "John 5:36"
+    ]
+  },
+  {
+    "topic": "add",
+    "count": 2,
+    "verses": [
+      "Matthew 6:27",
+      "Luke 12:25"
+    ]
+  },
+  {
     "topic": "addition",
     "count": 2,
     "verses": [
@@ -17082,6 +17142,30 @@
     ]
   },
   {
+    "topic": "appeare",
+    "count": 2,
+    "verses": [
+      "Matthew 13:26",
+      "Acts 26:16"
+    ]
+  },
+  {
+    "topic": "appoint",
+    "count": 2,
+    "verses": [
+      "Matthew 24:51",
+      "Acts 26:16"
+    ]
+  },
+  {
+    "topic": "appointe",
+    "count": 2,
+    "verses": [
+      "John 15:16",
+      "Acts 22:10"
+    ]
+  },
+  {
     "topic": "army",
     "count": 2,
     "verses": [
@@ -17090,7 +17174,7 @@
     ]
   },
   {
-    "topic": "array",
+    "topic": "arraye",
     "count": 2,
     "verses": [
       "Luke 12:27",
@@ -17122,7 +17206,7 @@
     ]
   },
   {
-    "topic": "attack-",
+    "topic": "attack",
     "count": 2,
     "verses": [
       "Luke 11:22",
@@ -17146,6 +17230,14 @@
     ]
   },
   {
+    "topic": "became",
+    "count": 2,
+    "verses": [
+      "Luke 11:30",
+      "Luke 13:19"
+    ]
+  },
+  {
     "topic": "beggar",
     "count": 2,
     "verses": [
@@ -17154,7 +17246,7 @@
     ]
   },
   {
-    "topic": "beloved",
+    "topic": "belove",
     "count": 2,
     "verses": [
       "Mark 12:6",
@@ -17186,11 +17278,27 @@
     ]
   },
   {
+    "topic": "blew",
+    "count": 2,
+    "verses": [
+      "Matthew 7:25",
+      "Matthew 7:27"
+    ]
+  },
+  {
     "topic": "block",
     "count": 2,
     "verses": [
       "Matthew 16:23",
       "Revelation 2:14"
+    ]
+  },
+  {
+    "topic": "blow",
+    "count": 2,
+    "verses": [
+      "Luke 12:55",
+      "John 3:8"
     ]
   },
   {
@@ -17210,7 +17318,7 @@
     ]
   },
   {
-    "topic": "bother-",
+    "topic": "bother",
     "count": 2,
     "verses": [
       "Luke 11:7",
@@ -17258,6 +17366,14 @@
     ]
   },
   {
+    "topic": "bury",
+    "count": 2,
+    "verses": [
+      "Matthew 8:22",
+      "Luke 9:60"
+    ]
+  },
+  {
     "topic": "business",
     "count": 2,
     "verses": [
@@ -17274,11 +17390,19 @@
     ]
   },
   {
-    "topic": "captive-",
+    "topic": "captive",
     "count": 2,
     "verses": [
       "Luke 4:18",
       "Luke 21:24"
+    ]
+  },
+  {
+    "topic": "carrye",
+    "count": 2,
+    "verses": [
+      "Mark 14:13",
+      "Luke 22:10"
     ]
   },
   {
@@ -17303,6 +17427,14 @@
     "verses": [
       "Matthew 11:21",
       "Luke 10:13"
+    ]
+  },
+  {
+    "topic": "christ",
+    "count": 2,
+    "verses": [
+      "Matthew 24:24",
+      "Mark 13:22"
     ]
   },
   {
@@ -17346,7 +17478,7 @@
     ]
   },
   {
-    "topic": "comfort",
+    "topic": "comforte",
     "count": 2,
     "verses": [
       "Matthew 5:4",
@@ -17354,7 +17486,7 @@
     ]
   },
   {
-    "topic": "compel-",
+    "topic": "compel",
     "count": 2,
     "verses": [
       "Matthew 5:41",
@@ -17370,14 +17502,6 @@
     ]
   },
   {
-    "topic": "conduct-",
-    "count": 2,
-    "verses": [
-      "Luke 19:13",
-      "Luke 19:15"
-    ]
-  },
-  {
     "topic": "consume",
     "count": 2,
     "verses": [
@@ -17386,7 +17510,7 @@
     ]
   },
   {
-    "topic": "container-",
+    "topic": "container",
     "count": 2,
     "verses": [
       "Matthew 13:48",
@@ -17394,7 +17518,7 @@
     ]
   },
   {
-    "topic": "continue",
+    "topic": "continu",
     "count": 2,
     "verses": [
       "Matthew 15:32",
@@ -17402,11 +17526,27 @@
     ]
   },
   {
-    "topic": "convict-",
+    "topic": "convict",
     "count": 2,
     "verses": [
       "John 8:46",
       "John 16:8"
+    ]
+  },
+  {
+    "topic": "cover",
+    "count": 2,
+    "verses": [
+      "Luke 8:16",
+      "Luke 23:30"
+    ]
+  },
+  {
+    "topic": "covere",
+    "count": 2,
+    "verses": [
+      "Matthew 10:26",
+      "Luke 12:2"
     ]
   },
   {
@@ -17418,15 +17558,15 @@
     ]
   },
   {
-    "topic": "crush-",
+    "topic": "crucify",
     "count": 2,
     "verses": [
-      "Luke 4:18",
-      "Luke 20:18"
+      "Matthew 20:19",
+      "Matthew 23:34"
     ]
   },
   {
-    "topic": "cure-",
+    "topic": "cure",
     "count": 2,
     "verses": [
       "Mark 5:34",
@@ -17450,7 +17590,7 @@
     ]
   },
   {
-    "topic": "darken",
+    "topic": "darkene",
     "count": 2,
     "verses": [
       "Matthew 24:29",
@@ -17482,15 +17622,31 @@
     ]
   },
   {
-    "topic": "deposit-",
+    "topic": "delaye",
     "count": 2,
     "verses": [
-      "Matthew 25:27",
-      "Luke 19:23"
+      "Matthew 24:48",
+      "Matthew 25:5"
     ]
   },
   {
-    "topic": "descend-",
+    "topic": "deni",
+    "count": 2,
+    "verses": [
+      "Luke 12:9",
+      "John 13:38"
+    ]
+  },
+  {
+    "topic": "departe",
+    "count": 2,
+    "verses": [
+      "Luke 10:30",
+      "Luke 10:35"
+    ]
+  },
+  {
+    "topic": "descende",
     "count": 2,
     "verses": [
       "John 1:51",
@@ -17530,6 +17686,14 @@
     ]
   },
   {
+    "topic": "dig",
+    "count": 2,
+    "verses": [
+      "Luke 13:8",
+      "Luke 16:3"
+    ]
+  },
+  {
     "topic": "diligently",
     "count": 2,
     "verses": [
@@ -17562,23 +17726,7 @@
     ]
   },
   {
-    "topic": "disobey-",
-    "count": 2,
-    "verses": [
-      "Matthew 15:3",
-      "Luke 15:29"
-    ]
-  },
-  {
-    "topic": "distress-",
-    "count": 2,
-    "verses": [
-      "Luke 12:50",
-      "Luke 21:23"
-    ]
-  },
-  {
-    "topic": "doctrine-",
+    "topic": "doctrine",
     "count": 2,
     "verses": [
       "Matthew 15:9",
@@ -17594,6 +17742,14 @@
     ]
   },
   {
+    "topic": "dress",
+    "count": 2,
+    "verses": [
+      "Luke 12:37",
+      "John 21:18"
+    ]
+  },
+  {
     "topic": "dry",
     "count": 2,
     "verses": [
@@ -17602,7 +17758,7 @@
     ]
   },
   {
-    "topic": "edge-",
+    "topic": "edge",
     "count": 2,
     "verses": [
       "Luke 21:24",
@@ -17618,7 +17774,7 @@
     ]
   },
   {
-    "topic": "elder-",
+    "topic": "elder",
     "count": 2,
     "verses": [
       "Luke 9:22",
@@ -17642,7 +17798,7 @@
     ]
   },
   {
-    "topic": "entrust",
+    "topic": "entruste",
     "count": 2,
     "verses": [
       "Matthew 25:14",
@@ -17674,15 +17830,7 @@
     ]
   },
   {
-    "topic": "establish-",
-    "count": 2,
-    "verses": [
-      "Matthew 18:16",
-      "Luke 22:32"
-    ]
-  },
-  {
-    "topic": "exacting",
+    "topic": "exacte",
     "count": 2,
     "verses": [
       "Luke 19:21",
@@ -17698,11 +17846,35 @@
     ]
   },
   {
+    "topic": "exist",
+    "count": 2,
+    "verses": [
+      "Matthew 6:30",
+      "Luke 12:28"
+    ]
+  },
+  {
+    "topic": "expecte",
+    "count": 2,
+    "verses": [
+      "Luke 6:35",
+      "Luke 12:46"
+    ]
+  },
+  {
     "topic": "extortion",
     "count": 2,
     "verses": [
       "Matthew 23:25",
       "Luke 11:39"
+    ]
+  },
+  {
+    "topic": "faint",
+    "count": 2,
+    "verses": [
+      "Matthew 15:32",
+      "Mark 8:3"
     ]
   },
   {
@@ -17727,6 +17899,14 @@
     "verses": [
       "Matthew 19:4",
       "Mark 10:6"
+    ]
+  },
+  {
+    "topic": "finish",
+    "count": 2,
+    "verses": [
+      "Luke 14:29",
+      "Luke 14:30"
     ]
   },
   {
@@ -17770,7 +17950,7 @@
     ]
   },
   {
-    "topic": "force-",
+    "topic": "force",
     "count": 2,
     "verses": [
       "Matthew 11:12",
@@ -17778,7 +17958,7 @@
     ]
   },
   {
-    "topic": "forsake",
+    "topic": "forsaken",
     "count": 2,
     "verses": [
       "Matthew 27:46",
@@ -17786,11 +17966,27 @@
     ]
   },
   {
-    "topic": "found",
+    "topic": "founde",
     "count": 2,
     "verses": [
       "Matthew 7:25",
       "Luke 6:48"
+    ]
+  },
+  {
+    "topic": "fre",
+    "count": 2,
+    "verses": [
+      "Luke 13:12",
+      "Luke 13:16"
+    ]
+  },
+  {
+    "topic": "fulfill",
+    "count": 2,
+    "verses": [
+      "Matthew 3:15",
+      "Matthew 5:17"
     ]
   },
   {
@@ -17810,7 +18006,7 @@
     ]
   },
   {
-    "topic": "furnish",
+    "topic": "furnishe",
     "count": 2,
     "verses": [
       "Mark 14:15",
@@ -17831,6 +18027,14 @@
     "verses": [
       "Matthew 9:24",
       "Mark 5:41"
+    ]
+  },
+  {
+    "topic": "gods",
+    "count": 2,
+    "verses": [
+      "John 10:34",
+      "John 10:35"
     ]
   },
   {
@@ -17914,19 +18118,11 @@
     ]
   },
   {
-    "topic": "hill-",
+    "topic": "hill",
     "count": 2,
     "verses": [
       "Matthew 5:14",
       "Luke 23:30"
-    ]
-  },
-  {
-    "topic": "hinder-",
-    "count": 2,
-    "verses": [
-      "Luke 11:52",
-      "Luke 18:16"
     ]
   },
   {
@@ -18034,7 +18230,15 @@
     ]
   },
   {
-    "topic": "labor-",
+    "topic": "kiss",
+    "count": 2,
+    "verses": [
+      "Luke 7:45",
+      "Luke 22:48"
+    ]
+  },
+  {
+    "topic": "labor",
     "count": 2,
     "verses": [
       "Matthew 11:28",
@@ -18082,7 +18286,7 @@
     ]
   },
   {
-    "topic": "leaven",
+    "topic": "leavene",
     "count": 2,
     "verses": [
       "Matthew 13:33",
@@ -18098,7 +18302,7 @@
     ]
   },
   {
-    "topic": "lie-",
+    "topic": "lie",
     "count": 2,
     "verses": [
       "John 8:44",
@@ -18130,11 +18334,11 @@
     ]
   },
   {
-    "topic": "load-",
+    "topic": "lit",
     "count": 2,
     "verses": [
-      "Luke 11:46",
-      "Luke 21:34"
+      "Luke 8:16",
+      "Luke 11:33"
     ]
   },
   {
@@ -18154,7 +18358,7 @@
     ]
   },
   {
-    "topic": "lust-",
+    "topic": "lust",
     "count": 2,
     "verses": [
       "Matthew 5:28",
@@ -18170,7 +18374,15 @@
     ]
   },
   {
-    "topic": "marvelous",
+    "topic": "marri",
+    "count": 2,
+    "verses": [
+      "Luke 14:20",
+      "Luke 17:27"
+    ]
+  },
+  {
+    "topic": "marvelou",
     "count": 2,
     "verses": [
       "Matthew 21:42",
@@ -18234,11 +18446,11 @@
     ]
   },
   {
-    "topic": "murmur-",
+    "topic": "mourne",
     "count": 2,
     "verses": [
-      "Matthew 20:11",
-      "John 6:43"
+      "Matthew 11:17",
+      "Luke 7:32"
     ]
   },
   {
@@ -18258,7 +18470,7 @@
     ]
   },
   {
-    "topic": "net-",
+    "topic": "net",
     "count": 2,
     "verses": [
       "Luke 5:4",
@@ -18394,6 +18606,14 @@
     ]
   },
   {
+    "topic": "perfect",
+    "count": 2,
+    "verses": [
+      "Matthew 5:48",
+      "Matthew 19:21"
+    ]
+  },
+  {
     "topic": "perform",
     "count": 2,
     "verses": [
@@ -18450,7 +18670,7 @@
     ]
   },
   {
-    "topic": "pleasure-",
+    "topic": "pleasure",
     "count": 2,
     "verses": [
       "Luke 8:14",
@@ -18463,14 +18683,6 @@
     "verses": [
       "Matthew 9:37",
       "Luke 10:2"
-    ]
-  },
-  {
-    "topic": "plow-",
-    "count": 2,
-    "verses": [
-      "Luke 9:62",
-      "Luke 17:7"
     ]
   },
   {
@@ -18495,6 +18707,14 @@
     "verses": [
       "John 2:7",
       "Revelation 2:27"
+    ]
+  },
+  {
+    "topic": "press",
+    "count": 2,
+    "verses": [
+      "Matthew 21:33",
+      "Mark 12:1"
     ]
   },
   {
@@ -18530,7 +18750,7 @@
     ]
   },
   {
-    "topic": "prune-",
+    "topic": "prune",
     "count": 2,
     "verses": [
       "John 15:2",
@@ -18578,6 +18798,14 @@
     ]
   },
   {
+    "topic": "reape",
+    "count": 2,
+    "verses": [
+      "Matthew 25:24",
+      "Luke 19:22"
+    ]
+  },
+  {
     "topic": "reaper",
     "count": 2,
     "verses": [
@@ -18586,19 +18814,11 @@
     ]
   },
   {
-    "topic": "recognize-",
+    "topic": "recognize",
     "count": 2,
     "verses": [
       "Matthew 17:12",
       "Mark 10:42"
-    ]
-  },
-  {
-    "topic": "recover-",
-    "count": 2,
-    "verses": [
-      "Mark 16:18",
-      "Luke 4:18"
     ]
   },
   {
@@ -18634,7 +18854,7 @@
     ]
   },
   {
-    "topic": "rent",
+    "topic": "rente",
     "count": 2,
     "verses": [
       "Mark 12:1",
@@ -18642,7 +18862,7 @@
     ]
   },
   {
-    "topic": "restore-",
+    "topic": "restore",
     "count": 2,
     "verses": [
       "Matthew 17:11",
@@ -18658,15 +18878,7 @@
     ]
   },
   {
-    "topic": "ruin-",
-    "count": 2,
-    "verses": [
-      "Matthew 9:17",
-      "Luke 6:49"
-    ]
-  },
-  {
-    "topic": "rule-",
+    "topic": "rule",
     "count": 2,
     "verses": [
       "Matthew 15:9",
@@ -18682,7 +18894,7 @@
     ]
   },
   {
-    "topic": "run-",
+    "topic": "run",
     "count": 2,
     "verses": [
       "Luke 6:38",
@@ -18738,6 +18950,14 @@
     ]
   },
   {
+    "topic": "salte",
+    "count": 2,
+    "verses": [
+      "Matthew 5:13",
+      "Mark 9:49"
+    ]
+  },
+  {
     "topic": "salvation",
     "count": 2,
     "verses": [
@@ -18746,7 +18966,7 @@
     ]
   },
   {
-    "topic": "Samaritan-",
+    "topic": "Samaritan",
     "count": 2,
     "verses": [
       "Matthew 10:5",
@@ -18770,7 +18990,7 @@
     ]
   },
   {
-    "topic": "scorpion-",
+    "topic": "scorpion",
     "count": 2,
     "verses": [
       "Luke 10:19",
@@ -18778,11 +18998,19 @@
     ]
   },
   {
-    "topic": "search-",
+    "topic": "search",
     "count": 2,
     "verses": [
       "John 5:39",
       "Revelation 2:23"
+    ]
+  },
+  {
+    "topic": "self",
+    "count": 2,
+    "verses": [
+      "Luke 9:25",
+      "John 17:5"
     ]
   },
   {
@@ -18818,7 +19046,7 @@
     ]
   },
   {
-    "topic": "shorten",
+    "topic": "shortene",
     "count": 2,
     "verses": [
       "Matthew 24:22",
@@ -18831,14 +19059,6 @@
     "verses": [
       "Matthew 23:4",
       "Luke 15:5"
-    ]
-  },
-  {
-    "topic": "sink-",
-    "count": 2,
-    "verses": [
-      "Matthew 18:6",
-      "Luke 9:44"
     ]
   },
   {
@@ -18882,7 +19102,15 @@
     ]
   },
   {
-    "topic": "spill",
+    "topic": "spent",
+    "count": 2,
+    "verses": [
+      "Matthew 20:12",
+      "Luke 15:14"
+    ]
+  },
+  {
+    "topic": "spil",
     "count": 2,
     "verses": [
       "Matthew 9:17",
@@ -18906,7 +19134,7 @@
     ]
   },
   {
-    "topic": "staff-",
+    "topic": "staff",
     "count": 2,
     "verses": [
       "Matthew 10:10",
@@ -18978,11 +19206,11 @@
     ]
   },
   {
-    "topic": "surround-",
+    "topic": "swept",
     "count": 2,
     "verses": [
-      "Luke 19:43",
-      "Luke 21:20"
+      "Matthew 12:44",
+      "Luke 11:25"
     ]
   },
   {
@@ -19042,19 +19270,27 @@
     ]
   },
   {
+    "topic": "touch",
+    "count": 2,
+    "verses": [
+      "Luke 8:46",
+      "Luke 24:39"
+    ]
+  },
+  {
+    "topic": "touche",
+    "count": 2,
+    "verses": [
+      "Mark 5:30",
+      "Luke 8:45"
+    ]
+  },
+  {
     "topic": "transgression",
     "count": 2,
     "verses": [
       "Mark 11:25",
       "Mark 11:26"
-    ]
-  },
-  {
-    "topic": "tread-",
-    "count": 2,
-    "verses": [
-      "Matthew 5:13",
-      "Luke 10:19"
     ]
   },
   {
@@ -19074,6 +19310,14 @@
     ]
   },
   {
+    "topic": "trust",
+    "count": 2,
+    "verses": [
+      "Mark 10:24",
+      "Luke 16:11"
+    ]
+  },
+  {
     "topic": "try",
     "count": 2,
     "verses": [
@@ -19082,7 +19326,15 @@
     ]
   },
   {
-    "topic": "unbelieving",
+    "topic": "turne",
+    "count": 2,
+    "verses": [
+      "Luke 22:32",
+      "John 16:20"
+    ]
+  },
+  {
+    "topic": "unbelieve",
     "count": 2,
     "verses": [
       "Mark 9:19",
@@ -19130,7 +19382,7 @@
     ]
   },
   {
-    "topic": "uproot",
+    "topic": "uproote",
     "count": 2,
     "verses": [
       "Matthew 15:13",
@@ -19146,7 +19398,7 @@
     ]
   },
   {
-    "topic": "vessel-",
+    "topic": "vessel",
     "count": 2,
     "verses": [
       "Matthew 25:4",
@@ -19159,14 +19411,6 @@
     "verses": [
       "Matthew 12:34",
       "Matthew 23:33"
-    ]
-  },
-  {
-    "topic": "visit-",
-    "count": 2,
-    "verses": [
-      "Matthew 25:36",
-      "Matthew 25:43"
     ]
   },
   {
@@ -19242,7 +19486,7 @@
     ]
   },
   {
-    "topic": "wipe-",
+    "topic": "wipe",
     "count": 2,
     "verses": [
       "Luke 7:44",
@@ -19258,11 +19502,19 @@
     ]
   },
   {
-    "topic": "womb-",
+    "topic": "womb",
     "count": 2,
     "verses": [
       "Matthew 19:12",
       "Luke 23:29"
+    ]
+  },
+  {
+    "topic": "wounde",
+    "count": 2,
+    "verses": [
+      "Mark 12:4",
+      "Luke 20:12"
     ]
   },
   {
@@ -19309,6 +19561,13 @@
     ]
   },
   {
+    "topic": "accounte",
+    "count": 1,
+    "verses": [
+      "Luke 16:2"
+    ]
+  },
+  {
     "topic": "accusation",
     "count": 1,
     "verses": [
@@ -19316,7 +19575,7 @@
     ]
   },
   {
-    "topic": "accuse-",
+    "topic": "accuse",
     "count": 1,
     "verses": [
       "John 5:45"
@@ -19327,6 +19586,13 @@
     "count": 1,
     "verses": [
       "John 8:10"
+    ]
+  },
+  {
+    "topic": "ad",
+    "count": 1,
+    "verses": [
+      "Luke 12:31"
     ]
   },
   {
@@ -19348,6 +19614,13 @@
     "count": 1,
     "verses": [
       "John 16:7"
+    ]
+  },
+  {
+    "topic": "agre",
+    "count": 1,
+    "verses": [
+      "Matthew 20:2"
     ]
   },
   {
@@ -19421,14 +19694,14 @@
     ]
   },
   {
-    "topic": "argue",
+    "topic": "argu",
     "count": 1,
     "verses": [
       "Mark 9:33"
     ]
   },
   {
-    "topic": "arm",
+    "topic": "arme",
     "count": 1,
     "verses": [
       "Luke 11:21"
@@ -19568,10 +19841,24 @@
     ]
   },
   {
+    "topic": "beate",
+    "count": 1,
+    "verses": [
+      "Mark 12:5"
+    ]
+  },
+  {
     "topic": "beautiful",
     "count": 1,
     "verses": [
       "Matthew 23:27"
+    ]
+  },
+  {
+    "topic": "begun",
+    "count": 1,
+    "verses": [
+      "Matthew 18:24"
     ]
   },
   {
@@ -19659,13 +19946,6 @@
     ]
   },
   {
-    "topic": "broken-hearted",
-    "count": 1,
-    "verses": [
-      "Luke 4:18"
-    ]
-  },
-  {
     "topic": "brood",
     "count": 1,
     "verses": [
@@ -19694,10 +19974,38 @@
     ]
   },
   {
-    "topic": "burnish",
+    "topic": "burdene",
+    "count": 1,
+    "verses": [
+      "Matthew 11:28"
+    ]
+  },
+  {
+    "topic": "buri",
+    "count": 1,
+    "verses": [
+      "Luke 16:22"
+    ]
+  },
+  {
+    "topic": "burn",
+    "count": 1,
+    "verses": [
+      "Matthew 13:30"
+    ]
+  },
+  {
+    "topic": "burnishe",
     "count": 1,
     "verses": [
       "Revelation 2:18"
+    ]
+  },
+  {
+    "topic": "burye",
+    "count": 1,
+    "verses": [
+      "Mark 14:8"
     ]
   },
   {
@@ -19708,7 +20016,7 @@
     ]
   },
   {
-    "topic": "callous",
+    "topic": "callou",
     "count": 1,
     "verses": [
       "Matthew 13:15"
@@ -19729,10 +20037,38 @@
     ]
   },
   {
+    "topic": "carri",
+    "count": 1,
+    "verses": [
+      "Luke 16:22"
+    ]
+  },
+  {
+    "topic": "catch",
+    "count": 1,
+    "verses": [
+      "Luke 5:4"
+    ]
+  },
+  {
+    "topic": "catche",
+    "count": 1,
+    "verses": [
+      "Luke 5:10"
+    ]
+  },
+  {
     "topic": "cattle",
     "count": 1,
     "verses": [
       "Matthew 22:4"
+    ]
+  },
+  {
+    "topic": "caught",
+    "count": 1,
+    "verses": [
+      "John 21:10"
     ]
   },
   {
@@ -19841,7 +20177,7 @@
     ]
   },
   {
-    "topic": "commend",
+    "topic": "commende",
     "count": 1,
     "verses": [
       "Luke 16:8"
@@ -19869,7 +20205,21 @@
     ]
   },
   {
-    "topic": "confer-",
+    "topic": "conduct",
+    "count": 1,
+    "verses": [
+      "Luke 19:13"
+    ]
+  },
+  {
+    "topic": "conducte",
+    "count": 1,
+    "verses": [
+      "Luke 19:15"
+    ]
+  },
+  {
+    "topic": "confer",
     "count": 1,
     "verses": [
       "Luke 22:29"
@@ -19880,6 +20230,13 @@
     "count": 1,
     "verses": [
       "Luke 11:48"
+    ]
+  },
+  {
+    "topic": "considere",
+    "count": 1,
+    "verses": [
+      "Luke 20:35"
     ]
   },
   {
@@ -19967,6 +20324,13 @@
     ]
   },
   {
+    "topic": "count",
+    "count": 1,
+    "verses": [
+      "Luke 14:28"
+    ]
+  },
+  {
     "topic": "court",
     "count": 1,
     "verses": [
@@ -19995,6 +20359,13 @@
     ]
   },
   {
+    "topic": "cri",
+    "count": 1,
+    "verses": [
+      "Luke 16:24"
+    ]
+  },
+  {
     "topic": "cripple",
     "count": 1,
     "verses": [
@@ -20009,10 +20380,38 @@
     ]
   },
   {
+    "topic": "crucifi",
+    "count": 1,
+    "verses": [
+      "Matthew 26:2"
+    ]
+  },
+  {
     "topic": "crumb",
     "count": 1,
     "verses": [
       "Luke 16:21"
+    ]
+  },
+  {
+    "topic": "crush",
+    "count": 1,
+    "verses": [
+      "Luke 20:18"
+    ]
+  },
+  {
+    "topic": "crushe",
+    "count": 1,
+    "verses": [
+      "Luke 4:18"
+    ]
+  },
+  {
+    "topic": "crye",
+    "count": 1,
+    "verses": [
+      "Luke 18:7"
     ]
   },
   {
@@ -20086,6 +20485,13 @@
     ]
   },
   {
+    "topic": "delay",
+    "count": 1,
+    "verses": [
+      "Luke 12:45"
+    ]
+  },
+  {
     "topic": "delicately",
     "count": 1,
     "verses": [
@@ -20100,6 +20506,20 @@
     ]
   },
   {
+    "topic": "deposit",
+    "count": 1,
+    "verses": [
+      "Luke 19:23"
+    ]
+  },
+  {
+    "topic": "deposite",
+    "count": 1,
+    "verses": [
+      "Matthew 25:27"
+    ]
+  },
+  {
     "topic": "descendant",
     "count": 1,
     "verses": [
@@ -20107,7 +20527,7 @@
     ]
   },
   {
-    "topic": "desert",
+    "topic": "deserte",
     "count": 1,
     "verses": [
       "Mark 6:31"
@@ -20177,10 +20597,38 @@
     ]
   },
   {
+    "topic": "disobey",
+    "count": 1,
+    "verses": [
+      "Matthew 15:3"
+    ]
+  },
+  {
+    "topic": "disobeye",
+    "count": 1,
+    "verses": [
+      "Luke 15:29"
+    ]
+  },
+  {
     "topic": "disregard",
     "count": 1,
     "verses": [
       "Luke 14:26"
+    ]
+  },
+  {
+    "topic": "distres",
+    "count": 1,
+    "verses": [
+      "Luke 12:50"
+    ]
+  },
+  {
+    "topic": "distress",
+    "count": 1,
+    "verses": [
+      "Luke 21:23"
     ]
   },
   {
@@ -20275,6 +20723,20 @@
     ]
   },
   {
+    "topic": "dwel",
+    "count": 1,
+    "verses": [
+      "Luke 11:21"
+    ]
+  },
+  {
+    "topic": "dying",
+    "count": 1,
+    "verses": [
+      "Luke 15:17"
+    ]
+  },
+  {
     "topic": "early",
     "count": 1,
     "verses": [
@@ -20282,7 +20744,7 @@
     ]
   },
   {
-    "topic": "earn",
+    "topic": "earne",
     "count": 1,
     "verses": [
       "Luke 19:23"
@@ -20387,6 +20849,20 @@
     ]
   },
   {
+    "topic": "establish",
+    "count": 1,
+    "verses": [
+      "Luke 22:32"
+    ]
+  },
+  {
+    "topic": "establishe",
+    "count": 1,
+    "verses": [
+      "Matthew 18:16"
+    ]
+  },
+  {
     "topic": "eunuch",
     "count": 1,
     "verses": [
@@ -20436,6 +20912,13 @@
     ]
   },
   {
+    "topic": "existe",
+    "count": 1,
+    "verses": [
+      "John 17:5"
+    ]
+  },
+  {
     "topic": "existence",
     "count": 1,
     "verses": [
@@ -20461,6 +20944,13 @@
     "count": 1,
     "verses": [
       "Luke 18:11"
+    ]
+  },
+  {
+    "topic": "fainte",
+    "count": 1,
+    "verses": [
+      "Luke 21:26"
     ]
   },
   {
@@ -20513,6 +21003,13 @@
     ]
   },
   {
+    "topic": "feare",
+    "count": 1,
+    "verses": [
+      "Luke 19:21"
+    ]
+  },
+  {
     "topic": "fertilize",
     "count": 1,
     "verses": [
@@ -20534,6 +21031,13 @@
     ]
   },
   {
+    "topic": "finishe",
+    "count": 1,
+    "verses": [
+      "John 19:30"
+    ]
+  },
+  {
     "topic": "fishermen",
     "count": 1,
     "verses": [
@@ -20541,7 +21045,7 @@
     ]
   },
   {
-    "topic": "fix",
+    "topic": "fixe",
     "count": 1,
     "verses": [
       "Luke 16:26"
@@ -20590,6 +21094,13 @@
     ]
   },
   {
+    "topic": "followe",
+    "count": 1,
+    "verses": [
+      "Matthew 19:28"
+    ]
+  },
+  {
     "topic": "foolishness",
     "count": 1,
     "verses": [
@@ -20604,17 +21115,17 @@
     ]
   },
   {
-    "topic": "forget",
-    "count": 1,
-    "verses": [
-      "Luke 12:6"
-    ]
-  },
-  {
     "topic": "forgiveness",
     "count": 1,
     "verses": [
       "Mark 3:29"
+    ]
+  },
+  {
+    "topic": "forgotten",
+    "count": 1,
+    "verses": [
+      "Luke 12:6"
     ]
   },
   {
@@ -20667,7 +21178,7 @@
     ]
   },
   {
-    "topic": "gaze",
+    "topic": "gaz",
     "count": 1,
     "verses": [
       "Matthew 5:28"
@@ -20681,7 +21192,7 @@
     ]
   },
   {
-    "topic": "gluttonous",
+    "topic": "gluttonou",
     "count": 1,
     "verses": [
       "Matthew 11:19"
@@ -20709,7 +21220,7 @@
     ]
   },
   {
-    "topic": "govern",
+    "topic": "governe",
     "count": 1,
     "verses": [
       "Luke 22:26"
@@ -20730,7 +21241,7 @@
     ]
   },
   {
-    "topic": "grievous",
+    "topic": "grievou",
     "count": 1,
     "verses": [
       "Matthew 23:4"
@@ -20779,10 +21290,17 @@
     ]
   },
   {
-    "topic": "harden",
+    "topic": "hardene",
     "count": 1,
     "verses": [
       "Mark 8:17"
+    ]
+  },
+  {
+    "topic": "harme",
+    "count": 1,
+    "verses": [
+      "Revelation 2:11"
     ]
   },
   {
@@ -20790,6 +21308,13 @@
     "count": 1,
     "verses": [
       "Matthew 10:16"
+    ]
+  },
+  {
+    "topic": "hearte",
+    "count": 1,
+    "verses": [
+      "Luke 4:18"
     ]
   },
   {
@@ -20842,6 +21367,20 @@
     ]
   },
   {
+    "topic": "hinder",
+    "count": 1,
+    "verses": [
+      "Luke 18:16"
+    ]
+  },
+  {
+    "topic": "hindere",
+    "count": 1,
+    "verses": [
+      "Luke 11:52"
+    ]
+  },
+  {
     "topic": "honest",
     "count": 1,
     "verses": [
@@ -20853,6 +21392,13 @@
     "count": 1,
     "verses": [
       "Luke 14:8"
+    ]
+  },
+  {
+    "topic": "honore",
+    "count": 1,
+    "verses": [
+      "Luke 14:10"
     ]
   },
   {
@@ -20912,7 +21458,7 @@
     ]
   },
   {
-    "topic": "indebted",
+    "topic": "indebte",
     "count": 1,
     "verses": [
       "Luke 11:4"
@@ -20989,6 +21535,13 @@
     ]
   },
   {
+    "topic": "join",
+    "count": 1,
+    "verses": [
+      "Mark 10:7"
+    ]
+  },
+  {
     "topic": "Judah",
     "count": 1,
     "verses": [
@@ -21000,6 +21553,13 @@
     "count": 1,
     "verses": [
       "Luke 22:48"
+    ]
+  },
+  {
+    "topic": "justify",
+    "count": 1,
+    "verses": [
+      "Luke 16:15"
     ]
   },
   {
@@ -21024,10 +21584,24 @@
     ]
   },
   {
-    "topic": "kneel",
+    "topic": "kis",
+    "count": 1,
+    "verses": [
+      "Luke 15:20"
+    ]
+  },
+  {
+    "topic": "knelt",
     "count": 1,
     "verses": [
       "Matthew 18:26"
+    ]
+  },
+  {
+    "topic": "knocke",
+    "count": 1,
+    "verses": [
+      "Luke 11:9"
     ]
   },
   {
@@ -21035,6 +21609,13 @@
     "count": 1,
     "verses": [
       "Luke 11:52"
+    ]
+  },
+  {
+    "topic": "labore",
+    "count": 1,
+    "verses": [
+      "John 4:38"
     ]
   },
   {
@@ -21087,6 +21668,13 @@
     ]
   },
   {
+    "topic": "learne",
+    "count": 1,
+    "verses": [
+      "John 6:45"
+    ]
+  },
+  {
     "topic": "lease",
     "count": 1,
     "verses": [
@@ -21129,7 +21717,7 @@
     ]
   },
   {
-    "topic": "lick",
+    "topic": "licke",
     "count": 1,
     "verses": [
       "Luke 16:21"
@@ -21164,10 +21752,31 @@
     ]
   },
   {
+    "topic": "listene",
+    "count": 1,
+    "verses": [
+      "John 11:41"
+    ]
+  },
+  {
     "topic": "livelihood",
     "count": 1,
     "verses": [
       "Luke 15:12"
+    ]
+  },
+  {
+    "topic": "load",
+    "count": 1,
+    "verses": [
+      "Luke 11:46"
+    ]
+  },
+  {
+    "topic": "loade",
+    "count": 1,
+    "verses": [
+      "Luke 21:34"
     ]
   },
   {
@@ -21217,6 +21826,13 @@
     "count": 1,
     "verses": [
       "Luke 14:35"
+    ]
+  },
+  {
+    "topic": "marrye",
+    "count": 1,
+    "verses": [
+      "Matthew 24:38"
     ]
   },
   {
@@ -21332,6 +21948,13 @@
     ]
   },
   {
+    "topic": "mocke",
+    "count": 1,
+    "verses": [
+      "Luke 18:32"
+    ]
+  },
+  {
     "topic": "moisture",
     "count": 1,
     "verses": [
@@ -21353,10 +21976,24 @@
     ]
   },
   {
-    "topic": "multiply",
+    "topic": "multipli",
     "count": 1,
     "verses": [
       "Matthew 24:12"
+    ]
+  },
+  {
+    "topic": "murmur",
+    "count": 1,
+    "verses": [
+      "John 6:43"
+    ]
+  },
+  {
+    "topic": "murmure",
+    "count": 1,
+    "verses": [
+      "Matthew 20:11"
     ]
   },
   {
@@ -21402,7 +22039,7 @@
     ]
   },
   {
-    "topic": "need",
+    "topic": "neede",
     "count": 1,
     "verses": [
       "Luke 10:42"
@@ -21451,7 +22088,7 @@
     ]
   },
   {
-    "topic": "number",
+    "topic": "numbere",
     "count": 1,
     "verses": [
       "Matthew 10:30"
@@ -21490,6 +22127,13 @@
     "count": 1,
     "verses": [
       "Luke 13:4"
+    ]
+  },
+  {
+    "topic": "offere",
+    "count": 1,
+    "verses": [
+      "Matthew 5:23"
     ]
   },
   {
@@ -21563,6 +22207,13 @@
     ]
   },
   {
+    "topic": "perishe",
+    "count": 1,
+    "verses": [
+      "Luke 11:51"
+    ]
+  },
+  {
     "topic": "perplexity",
     "count": 1,
     "verses": [
@@ -21591,7 +22242,7 @@
     ]
   },
   {
-    "topic": "pick",
+    "topic": "picke",
     "count": 1,
     "verses": [
       "Mark 13:20"
@@ -21626,10 +22277,31 @@
     ]
   },
   {
-    "topic": "play",
+    "topic": "plant",
+    "count": 1,
+    "verses": [
+      "Matthew 15:13"
+    ]
+  },
+  {
+    "topic": "playe",
     "count": 1,
     "verses": [
       "Matthew 11:17"
+    ]
+  },
+  {
+    "topic": "plow",
+    "count": 1,
+    "verses": [
+      "Luke 9:62"
+    ]
+  },
+  {
+    "topic": "plowe",
+    "count": 1,
+    "verses": [
+      "Luke 17:7"
     ]
   },
   {
@@ -21658,6 +22330,13 @@
     "count": 1,
     "verses": [
       "Luke 16:1"
+    ]
+  },
+  {
+    "topic": "pour",
+    "count": 1,
+    "verses": [
+      "Mark 2:22"
     ]
   },
   {
@@ -21696,6 +22375,13 @@
     ]
   },
   {
+    "topic": "pres",
+    "count": 1,
+    "verses": [
+      "Luke 6:38"
+    ]
+  },
+  {
     "topic": "prevail",
     "count": 1,
     "verses": [
@@ -21717,6 +22403,13 @@
     ]
   },
   {
+    "topic": "proclaime",
+    "count": 1,
+    "verses": [
+      "Luke 12:3"
+    ]
+  },
+  {
     "topic": "profane",
     "count": 1,
     "verses": [
@@ -21735,6 +22428,13 @@
     "count": 1,
     "verses": [
       "Luke 17:8"
+    ]
+  },
+  {
+    "topic": "prophesi",
+    "count": 1,
+    "verses": [
+      "Matthew 11:13"
     ]
   },
   {
@@ -21808,6 +22508,13 @@
     ]
   },
   {
+    "topic": "raine",
+    "count": 1,
+    "verses": [
+      "Luke 17:29"
+    ]
+  },
+  {
     "topic": "raven",
     "count": 1,
     "verses": [
@@ -21815,7 +22522,7 @@
     ]
   },
   {
-    "topic": "ravening",
+    "topic": "ravene",
     "count": 1,
     "verses": [
       "Matthew 7:15"
@@ -21857,6 +22564,20 @@
     ]
   },
   {
+    "topic": "recover",
+    "count": 1,
+    "verses": [
+      "Mark 16:18"
+    ]
+  },
+  {
+    "topic": "recovere",
+    "count": 1,
+    "verses": [
+      "Luke 4:18"
+    ]
+  },
+  {
     "topic": "redemption",
     "count": 1,
     "verses": [
@@ -21878,6 +22599,13 @@
     ]
   },
   {
+    "topic": "remaine",
+    "count": 1,
+    "verses": [
+      "Matthew 11:23"
+    ]
+  },
+  {
     "topic": "remind",
     "count": 1,
     "verses": [
@@ -21889,6 +22617,13 @@
     "count": 1,
     "verses": [
       "Luke 14:33"
+    ]
+  },
+  {
+    "topic": "repaid",
+    "count": 1,
+    "verses": [
+      "Luke 14:14"
     ]
   },
   {
@@ -21934,17 +22669,38 @@
     ]
   },
   {
-    "topic": "restrict",
+    "topic": "reste",
+    "count": 1,
+    "verses": [
+      "Matthew 26:45"
+    ]
+  },
+  {
+    "topic": "restricte",
     "count": 1,
     "verses": [
       "Matthew 7:14"
     ]
   },
   {
-    "topic": "retain-",
+    "topic": "retain",
     "count": 1,
     "verses": [
       "John 20:23"
+    ]
+  },
+  {
+    "topic": "retaine",
+    "count": 1,
+    "verses": [
+      "John 20:23"
+    ]
+  },
+  {
+    "topic": "returne",
+    "count": 1,
+    "verses": [
+      "Luke 17:18"
     ]
   },
   {
@@ -21955,7 +22711,7 @@
     ]
   },
   {
-    "topic": "riotous",
+    "topic": "riotou",
     "count": 1,
     "verses": [
       "Luke 15:13"
@@ -21976,7 +22732,7 @@
     ]
   },
   {
-    "topic": "roar",
+    "topic": "roare",
     "count": 1,
     "verses": [
       "Luke 21:25"
@@ -22008,6 +22764,20 @@
     "count": 1,
     "verses": [
       "Luke 11:42"
+    ]
+  },
+  {
+    "topic": "ruin",
+    "count": 1,
+    "verses": [
+      "Luke 6:49"
+    ]
+  },
+  {
+    "topic": "ruine",
+    "count": 1,
+    "verses": [
+      "Matthew 9:17"
     ]
   },
   {
@@ -22046,10 +22816,24 @@
     ]
   },
   {
-    "topic": "seal",
+    "topic": "seale",
     "count": 1,
     "verses": [
       "John 6:27"
+    ]
+  },
+  {
+    "topic": "seasone",
+    "count": 1,
+    "verses": [
+      "Mark 9:49"
+    ]
+  },
+  {
+    "topic": "seate",
+    "count": 1,
+    "verses": [
+      "Luke 22:69"
     ]
   },
   {
@@ -22060,10 +22844,17 @@
     ]
   },
   {
-    "topic": "seem",
+    "topic": "seeme",
     "count": 1,
     "verses": [
       "Luke 10:36"
+    ]
+  },
+  {
+    "topic": "selve",
+    "count": 1,
+    "verses": [
+      "Luke 21:30"
     ]
   },
   {
@@ -22109,7 +22900,7 @@
     ]
   },
   {
-    "topic": "shatter",
+    "topic": "shattere",
     "count": 1,
     "verses": [
       "Revelation 2:27"
@@ -22130,10 +22921,24 @@
     ]
   },
   {
+    "topic": "showe",
+    "count": 1,
+    "verses": [
+      "Luke 20:37"
+    ]
+  },
+  {
     "topic": "shower",
     "count": 1,
     "verses": [
       "Luke 12:54"
+    ]
+  },
+  {
+    "topic": "shown",
+    "count": 1,
+    "verses": [
+      "John 10:32"
     ]
   },
   {
@@ -22179,6 +22984,13 @@
     ]
   },
   {
+    "topic": "sink",
+    "count": 1,
+    "verses": [
+      "Luke 9:44"
+    ]
+  },
+  {
     "topic": "six",
     "count": 1,
     "verses": [
@@ -22207,7 +23019,7 @@
     ]
   },
   {
-    "topic": "slumber",
+    "topic": "slumbere",
     "count": 1,
     "verses": [
       "Matthew 25:5"
@@ -22270,6 +23082,27 @@
     ]
   },
   {
+    "topic": "spend",
+    "count": 1,
+    "verses": [
+      "Luke 10:35"
+    ]
+  },
+  {
+    "topic": "spre",
+    "count": 1,
+    "verses": [
+      "Mark 4:27"
+    ]
+  },
+  {
+    "topic": "springe",
+    "count": 1,
+    "verses": [
+      "John 4:14"
+    ]
+  },
+  {
     "topic": "stall",
     "count": 1,
     "verses": [
@@ -22281,6 +23114,13 @@
     "count": 1,
     "verses": [
       "Matthew 17:27"
+    ]
+  },
+  {
+    "topic": "staye",
+    "count": 1,
+    "verses": [
+      "Mark 8:2"
     ]
   },
   {
@@ -22361,6 +23201,13 @@
     ]
   },
   {
+    "topic": "sunk",
+    "count": 1,
+    "verses": [
+      "Matthew 18:6"
+    ]
+  },
+  {
     "topic": "suppose",
     "count": 1,
     "verses": [
@@ -22389,10 +23236,31 @@
     ]
   },
   {
+    "topic": "surround",
+    "count": 1,
+    "verses": [
+      "Luke 19:43"
+    ]
+  },
+  {
+    "topic": "surrounde",
+    "count": 1,
+    "verses": [
+      "Luke 21:20"
+    ]
+  },
+  {
     "topic": "swallow",
     "count": 1,
     "verses": [
       "Matthew 23:24"
+    ]
+  },
+  {
+    "topic": "sweep",
+    "count": 1,
+    "verses": [
+      "Luke 15:8"
     ]
   },
   {
@@ -22424,7 +23292,7 @@
     ]
   },
   {
-    "topic": "talk",
+    "topic": "talke",
     "count": 1,
     "verses": [
       "Luke 24:17"
@@ -22466,7 +23334,7 @@
     ]
   },
   {
-    "topic": "terrify",
+    "topic": "terrifi",
     "count": 1,
     "verses": [
       "Luke 21:9"
@@ -22494,7 +23362,7 @@
     ]
   },
   {
-    "topic": "threaten",
+    "topic": "threatene",
     "count": 1,
     "verses": [
       "Matthew 16:3"
@@ -22550,7 +23418,7 @@
     ]
   },
   {
-    "topic": "train",
+    "topic": "traine",
     "count": 1,
     "verses": [
       "Luke 6:40"
@@ -22561,6 +23429,20 @@
     "count": 1,
     "verses": [
       "Luke 22:37"
+    ]
+  },
+  {
+    "topic": "travel",
+    "count": 1,
+    "verses": [
+      "Matthew 23:15"
+    ]
+  },
+  {
+    "topic": "tread",
+    "count": 1,
+    "verses": [
+      "Luke 10:19"
     ]
   },
   {
@@ -22589,6 +23471,20 @@
     "count": 1,
     "verses": [
       "Matthew 25:7"
+    ]
+  },
+  {
+    "topic": "trodden",
+    "count": 1,
+    "verses": [
+      "Matthew 5:13"
+    ]
+  },
+  {
+    "topic": "truste",
+    "count": 1,
+    "verses": [
+      "Luke 11:22"
     ]
   },
   {
@@ -22627,6 +23523,13 @@
     ]
   },
   {
+    "topic": "understood",
+    "count": 1,
+    "verses": [
+      "Matthew 13:51"
+    ]
+  },
+  {
     "topic": "unfaithful",
     "count": 1,
     "verses": [
@@ -22662,7 +23565,14 @@
     ]
   },
   {
-    "topic": "unwashed",
+    "topic": "untye",
+    "count": 1,
+    "verses": [
+      "Luke 19:31"
+    ]
+  },
+  {
+    "topic": "unwashe",
     "count": 1,
     "verses": [
       "Matthew 15:20"
@@ -22732,10 +23642,24 @@
     ]
   },
   {
+    "topic": "visit",
+    "count": 1,
+    "verses": [
+      "Matthew 25:43"
+    ]
+  },
+  {
     "topic": "visitation",
     "count": 1,
     "verses": [
       "Luke 19:44"
+    ]
+  },
+  {
+    "topic": "visite",
+    "count": 1,
+    "verses": [
+      "Matthew 25:36"
     ]
   },
   {
@@ -22764,6 +23688,13 @@
     "count": 1,
     "verses": [
       "Revelation 3:2"
+    ]
+  },
+  {
+    "topic": "walke",
+    "count": 1,
+    "verses": [
+      "John 21:18"
     ]
   },
   {
@@ -22830,14 +23761,14 @@
     ]
   },
   {
-    "topic": "whisper",
+    "topic": "whispere",
     "count": 1,
     "verses": [
       "Matthew 10:27"
     ]
   },
   {
-    "topic": "whiten",
+    "topic": "whitene",
     "count": 1,
     "verses": [
       "Matthew 23:27"
@@ -22893,6 +23824,27 @@
     ]
   },
   {
+    "topic": "wive",
+    "count": 1,
+    "verses": [
+      "Matthew 19:8"
+    ]
+  },
+  {
+    "topic": "wolf",
+    "count": 1,
+    "verses": [
+      "John 10:12"
+    ]
+  },
+  {
+    "topic": "worke",
+    "count": 1,
+    "verses": [
+      "John 5:17"
+    ]
+  },
+  {
     "topic": "worker",
     "count": 1,
     "verses": [
@@ -22907,6 +23859,13 @@
     ]
   },
   {
+    "topic": "wound",
+    "count": 1,
+    "verses": [
+      "Luke 10:34"
+    ]
+  },
+  {
     "topic": "wrath",
     "count": 1,
     "verses": [
@@ -22914,7 +23873,7 @@
     ]
   },
   {
-    "topic": "wretched",
+    "topic": "wretche",
     "count": 1,
     "verses": [
       "Revelation 3:17"
@@ -22949,7 +23908,7 @@
     ]
   },
   {
-    "topic": "zealous",
+    "topic": "zealou",
     "count": 1,
     "verses": [
       "Revelation 3:19"

@@ -42,6 +42,9 @@ npm run preview        # preview the production build locally
 npm run preview:pages  # serve dist/ the way GitHub Pages does (real 404 statuses)
 ```
 
+When changing `web.json` or the topic analyzer, run `npm run analyze` and commit
+the updated `public/topics.json`. CI checks that the generated file is current.
+
 ### Lint and Test
 
 ```bash
